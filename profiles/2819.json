@@ -22,6 +22,20 @@
         "リンゴ",
         "Ａ・ミクル"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20427",
+          "motorcycleName": "フォーン"
+        },
+        {
+          "motorcycleCode": "20742",
+          "motorcycleName": "リンゴ"
+        },
+        {
+          "motorcycleCode": "21371",
+          "motorcycleName": "Ａ・ミクル"
+        }
+      ],
       "height": "168.5",
       "weight": "61.3",
       "blood": "A",
@@ -68,7 +82,7 @@
     "totalResult": {
       "winCount": 23,
       "countOf1th": 605,
-      "countOf2th": 381,
+      "countOf2th": 382,
       "countOf3th": 353,
       "rate1": "20.9",
       "rate2": "34.0",
@@ -82,6 +96,48 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 2,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.39",
+        "raceTime": "3.448",
+        "st": "0.29"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/15",
+        "raceNo": 4,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.78",
+        "raceTime": "3.952",
+        "st": "0.20"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/14",
+        "raceNo": 5,
+        "raceType": "準決",
+        "order": "７着",
+        "traialTime": "3.37",
+        "raceTime": "3.484",
+        "st": "0.21"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -109,61 +165,19 @@
         "traialTime": "3.37",
         "raceTime": "3.465",
         "st": "0.13"
-      },
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/2",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "８着",
-        "traialTime": "3.34",
-        "raceTime": "3.516",
-        "st": "0.13"
-      },
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/1",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "８着",
-        "traialTime": "3.35",
-        "raceTime": "3.461",
-        "st": "0.16"
-      },
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "10/31",
-        "raceNo": 6,
-        "raceType": "予選",
-        "order": "７着",
-        "traialTime": "3.37",
-        "raceTime": "3.474",
-        "st": "0.15"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
-      "countOf2th": 0,
+      "countOf2th": 1,
       "countOf3th": 1,
       "countOfOther": 8,
-      "rate2": "0.0",
-      "rate3": "10.0"
+      "rate2": "10.0",
+      "rate3": "20.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.36",
-      "raceAveTime": "3.438",
+      "raceAveTime": "3.439",
       "raceBestTime": "3.396"
     },
     "thisYearResult": {
@@ -171,77 +185,53 @@
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 33,
+      "runCount": 32,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.452",
-        "stAve": "0.19"
+        "raceAveTime": "3.448",
+        "stAve": "0.18"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.72",
-        "raceAveTime": "3.808",
-        "stAve": "0.27"
+        "traialAveTime": "3.73",
+        "raceAveTime": "3.828",
+        "stAve": "0.26"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "29.3",
-          "winRatio": "12/41"
+          "winRate": "27.5",
+          "winRatio": "11/40"
         },
         "rate2": {
-          "winRate": "46.3",
-          "winRatio": "19/41"
+          "winRate": "45.0",
+          "winRatio": "18/40"
         },
         "rate3": {
-          "winRate": "61.0",
-          "winRatio": "25/41"
+          "winRate": "60.0",
+          "winRatio": "24/40"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/11"
+          "winRatio": "0/10"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/11"
+          "winRatio": "0/10"
         },
         "rate3": {
           "winRate": "0.0",
-          "winRatio": "0/11"
+          "winRatio": "0/10"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１１／１９～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-19",
-        "startDate": "11/19",
-        "endDate": "11/21",
-        "status": ""
-      },
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -276,6 +266,42 @@
         "periodStartDate": "2026-12-24",
         "startDate": "12/24",
         "endDate": "12/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　普通開催　１／１２～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-01-12",
+        "startDate": "01/12",
+        "endDate": "01/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡレース",
+        "title": "ＧⅡミッドナイトチャンピオンカップ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-01-18",
+        "startDate": "01/18",
+        "endDate": "01/22",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　普通開催　１／２４～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-01-24",
+        "startDate": "01/24",
+        "endDate": "01/26",
         "status": ""
       }
     ]

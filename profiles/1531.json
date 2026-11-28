@@ -21,6 +21,16 @@
         "ツインズ",
         "Ｓソウ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20860",
+          "motorcycleName": "ツインズ"
+        },
+        {
+          "motorcycleCode": "21295",
+          "motorcycleName": "Ｓソウ"
+        }
+      ],
       "height": "164.4",
       "weight": "66.2",
       "blood": "A",
@@ -52,6 +62,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "８着",
+        "traialTime": "3.49",
+        "raceTime": "3.590",
+        "st": "0.25"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/18",
+        "raceNo": 7,
+        "raceType": "一般",
+        "order": "８着",
+        "traialTime": "3.80",
+        "raceTime": "3.819",
+        "st": "0.21"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -93,34 +131,6 @@
         "traialTime": "3.48",
         "raceTime": "3.531",
         "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/5",
-        "raceNo": 6,
-        "raceType": "一般",
-        "order": "５着",
-        "traialTime": "3.74",
-        "raceTime": "3.891",
-        "st": "0.14"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/4",
-        "raceNo": 7,
-        "raceType": "予選",
-        "order": "不成立",
-        "traialTime": "3.43",
-        "raceTime": null,
-        "st": "0.23"
       }
     ],
     "latest10Result": {
@@ -141,19 +151,19 @@
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 37,
+      "runCount": 35,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.46",
-        "raceAveTime": "3.538",
-        "stAve": "0.22"
+        "raceAveTime": "3.534",
+        "stAve": "0.21"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.72",
-        "raceAveTime": "3.827",
+        "traialAveTime": "3.73",
+        "raceAveTime": "3.826",
         "stAve": "0.24"
       }
     },
@@ -161,45 +171,33 @@
       "goodTrack": {
         "rate1": {
           "winRate": "1.9",
-          "winRatio": "1/54"
+          "winRatio": "1/52"
         },
         "rate2": {
           "winRate": "1.9",
-          "winRatio": "1/54"
+          "winRatio": "1/52"
         },
         "rate3": {
           "winRate": "1.9",
-          "winRatio": "1/54"
+          "winRatio": "1/52"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/13"
+          "winRatio": "0/14"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/13"
+          "winRatio": "0/14"
         },
         "rate3": {
           "winRate": "0.0",
-          "winRatio": "0/13"
+          "winRatio": "0/14"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -222,6 +220,30 @@
         "periodStartDate": "2027-01-03",
         "startDate": "01/03",
         "endDate": "01/06",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　普通開催　１／１２～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-01-12",
+        "startDate": "01/12",
+        "endDate": "01/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　１／２３～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-01-23",
+        "startDate": "01/23",
+        "endDate": "01/26",
         "status": ""
       }
     ]

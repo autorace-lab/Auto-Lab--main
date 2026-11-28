@@ -23,6 +23,24 @@
         "マーベリック",
         "ケンゴウムサシ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20042",
+          "motorcycleName": "リョウマ"
+        },
+        {
+          "motorcycleCode": "21409",
+          "motorcycleName": "Ｔマスエンジン"
+        },
+        {
+          "motorcycleCode": "21546",
+          "motorcycleName": "マーベリック"
+        },
+        {
+          "motorcycleCode": "21706",
+          "motorcycleName": "ケンゴウムサシ"
+        }
+      ],
       "height": "168.5",
       "weight": "60.8",
       "blood": "A",
@@ -42,9 +60,9 @@
       "countOf1th": 147,
       "countOf2th": 137,
       "countOf3th": 128,
-      "rate1": "12.7",
+      "rate1": "12.6",
       "rate2": "24.4",
-      "rate3": "35.5"
+      "rate3": "35.4"
     },
     "characteristics": {
       "startPower": "3",
@@ -54,6 +72,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 6,
+        "raceType": "予選",
+        "order": "４着",
+        "traialTime": "3.43",
+        "raceTime": "3.495",
+        "st": "0.12"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/26",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "５着",
+        "traialTime": "3.37",
+        "raceTime": "3.466",
+        "st": "0.07"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/25",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "６着",
+        "traialTime": "3.38",
+        "raceTime": "3.482",
+        "st": "0.16"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -81,48 +141,6 @@
         "traialTime": "3.67",
         "raceTime": "3.716",
         "st": "0.07"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/14",
-        "raceNo": 2,
-        "raceType": "一般",
-        "order": "５着",
-        "traialTime": "3.66",
-        "raceTime": "3.738",
-        "st": "0.15"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/13",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.38",
-        "raceTime": "3.463",
-        "st": "0.15"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/12",
-        "raceNo": 5,
-        "raceType": "予選",
-        "order": "８着",
-        "traialTime": "3.39",
-        "raceTime": "3.497",
-        "st": "0.06"
       }
     ],
     "latest10Result": {
@@ -135,7 +153,7 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.38",
-      "raceAveTime": "3.462",
+      "raceAveTime": "3.467",
       "raceBestTime": "3.437"
     },
     "thisYearResult": {
@@ -143,14 +161,14 @@
       "advanceFinalCount": 1
     },
     "latest90Result": {
-      "runCount": 41,
+      "runCount": 42,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.38",
-        "raceAveTime": "3.465",
+        "raceAveTime": "3.462",
         "stAve": "0.14"
       },
       "wetTrackTime": {
@@ -162,16 +180,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "12.3",
-          "winRatio": "7/57"
+          "winRate": "12.1",
+          "winRatio": "7/58"
         },
         "rate2": {
-          "winRate": "29.8",
-          "winRatio": "17/57"
+          "winRate": "29.3",
+          "winRatio": "17/58"
         },
         "rate3": {
-          "winRate": "43.9",
-          "winRatio": "25/57"
+          "winRate": "43.1",
+          "winRatio": "25/58"
         }
       },
       "wetTrack": {
@@ -190,18 +208,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

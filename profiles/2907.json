@@ -22,6 +22,20 @@
         "ジェームズ３",
         "コシティ３"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "21010",
+          "motorcycleName": "シュート"
+        },
+        {
+          "motorcycleCode": "21725",
+          "motorcycleName": "ジェームズ３"
+        },
+        {
+          "motorcycleCode": "21744",
+          "motorcycleName": "コシティ３"
+        }
+      ],
       "height": "168.3",
       "weight": "66.5",
       "blood": "B",
@@ -74,7 +88,7 @@
     ],
     "totalResult": {
       "winCount": 11,
-      "countOf1th": 444,
+      "countOf1th": 445,
       "countOf2th": 400,
       "countOf3th": 426,
       "rate1": "15.7",
@@ -89,6 +103,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.37",
+        "raceTime": "3.462",
+        "st": "0.10"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 9,
+        "raceType": "特一",
+        "order": "５着",
+        "traialTime": "3.33",
+        "raceTime": "3.441",
+        "st": "0.14"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -130,39 +172,11 @@
         "traialTime": "3.34",
         "raceTime": "3.436",
         "st": "0.09"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 7,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.35",
-        "raceTime": "3.433",
-        "st": "0.20"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/9",
-        "raceNo": 10,
-        "raceType": "選抜",
-        "order": "７着",
-        "traialTime": "3.29",
-        "raceTime": "3.417",
-        "st": "0.11"
       }
     ],
     "latest10Result": {
-      "countOf1th": 0,
-      "countOf2th": 2,
+      "countOf1th": 1,
+      "countOf2th": 1,
       "countOf3th": 2,
       "countOfOther": 6,
       "rate2": "20.0",
@@ -185,7 +199,7 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.460",
+        "raceAveTime": "3.458",
         "stAve": "0.13"
       },
       "wetTrackTime": {
@@ -197,16 +211,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "11.6",
-          "winRatio": "5/43"
+          "winRate": "12.5",
+          "winRatio": "5/40"
         },
         "rate2": {
-          "winRate": "23.3",
-          "winRatio": "10/43"
+          "winRate": "25.0",
+          "winRatio": "10/40"
         },
         "rate3": {
-          "winRate": "34.9",
-          "winRatio": "15/43"
+          "winRate": "37.5",
+          "winRatio": "15/40"
         }
       },
       "wetTrack": {
@@ -225,18 +239,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

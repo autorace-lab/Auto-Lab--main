@@ -22,6 +22,20 @@
         "ミニヒーロー１",
         "タヌキツネ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19299",
+          "motorcycleName": "ナアーモ"
+        },
+        {
+          "motorcycleCode": "20699",
+          "motorcycleName": "ミニヒーロー１"
+        },
+        {
+          "motorcycleCode": "20761",
+          "motorcycleName": "タヌキツネ"
+        }
+      ],
       "height": "153.8",
       "weight": "47.3",
       "blood": "O",
@@ -53,7 +67,7 @@
     ],
     "totalResult": {
       "winCount": 14,
-      "countOf1th": 459,
+      "countOf1th": 460,
       "countOf2th": 293,
       "countOf3th": 238,
       "rate1": "25.4",
@@ -68,6 +82,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 10,
+        "raceType": "予選",
+        "order": "４着",
+        "traialTime": "3.31",
+        "raceTime": "3.427",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 10,
+        "raceType": "選抜",
+        "order": "１着",
+        "traialTime": "3.30",
+        "raceTime": "3.399",
+        "st": "0.09"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -109,47 +151,19 @@
         "traialTime": "3.34",
         "raceTime": "3.442",
         "st": "0.20"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 4,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.32",
-        "raceTime": "3.436",
-        "st": "0.15"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 9,
-        "raceType": "特一",
-        "order": "３着",
-        "traialTime": "3.56",
-        "raceTime": "3.601",
-        "st": "0.11"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 2,
+      "countOf2th": 1,
       "countOf3th": 3,
-      "countOfOther": 4,
-      "rate2": "30.0",
-      "rate3": "60.0"
+      "countOfOther": 5,
+      "rate2": "20.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.430",
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.423",
       "raceBestTime": "3.395"
     },
     "thisYearResult": {
@@ -164,8 +178,8 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.441",
-        "stAve": "0.16"
+        "raceAveTime": "3.436",
+        "stAve": "0.15"
       },
       "wetTrackTime": {
         "traialAveTime": "3.62",
@@ -176,16 +190,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "43.5",
-          "winRatio": "20/46"
+          "winRate": "44.2",
+          "winRatio": "19/43"
         },
         "rate2": {
-          "winRate": "60.9",
-          "winRatio": "28/46"
+          "winRate": "60.5",
+          "winRatio": "26/43"
         },
         "rate3": {
-          "winRate": "71.7",
-          "winRatio": "33/46"
+          "winRate": "72.1",
+          "winRatio": "31/43"
         }
       },
       "wetTrack": {
@@ -204,18 +218,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -250,18 +252,6 @@
         "periodStartDate": "2026-12-27",
         "startDate": "12/27",
         "endDate": "12/31",
-        "status": ""
-      },
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　普通開催　１／２～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2027-01-02",
-        "startDate": "01/02",
-        "endDate": "01/04",
         "status": ""
       },
       {

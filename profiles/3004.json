@@ -23,6 +23,24 @@
         "サクラフブキ４",
         "サクラフブキ５"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20157",
+          "motorcycleName": "フブキザクラ１"
+        },
+        {
+          "motorcycleCode": "20733",
+          "motorcycleName": "サクラフブキ３"
+        },
+        {
+          "motorcycleCode": "20841",
+          "motorcycleName": "サクラフブキ４"
+        },
+        {
+          "motorcycleCode": "21383",
+          "motorcycleName": "サクラフブキ５"
+        }
+      ],
       "height": "166.2",
       "weight": "62.0",
       "blood": "O",
@@ -43,8 +61,8 @@
       "countOf2th": 324,
       "countOf3th": 353,
       "rate1": "12.5",
-      "rate2": "26.1",
-      "rate3": "40.9"
+      "rate2": "26.0",
+      "rate3": "40.8"
     },
     "characteristics": {
       "startPower": "3",
@@ -54,6 +72,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "４着",
+        "traialTime": "3.38",
+        "raceTime": "3.475",
+        "st": "0.16"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "４着",
+        "traialTime": "3.34",
+        "raceTime": "3.449",
+        "st": "0.16"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -95,47 +141,19 @@
         "traialTime": "3.36",
         "raceTime": "3.486",
         "st": "0.06"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 4,
-        "raceType": "予選",
-        "order": "８着",
-        "traialTime": "3.36",
-        "raceTime": "3.502",
-        "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/6",
-        "raceNo": 12,
-        "raceType": "優勝",
-        "order": "他落",
-        "traialTime": "3.37",
-        "raceTime": null,
-        "st": "0.05"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 3,
-      "countOf3th": 2,
-      "countOfOther": 4,
+      "countOf3th": 1,
+      "countOfOther": 5,
       "rate2": "30.0",
-      "rate3": "50.0"
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.464",
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.463",
       "raceBestTime": "3.434"
     },
     "thisYearResult": {
@@ -143,14 +161,14 @@
       "advanceFinalCount": 6
     },
     "latest90Result": {
-      "runCount": 48,
+      "runCount": 47,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.37",
-        "raceAveTime": "3.472",
+        "raceAveTime": "3.467",
         "stAve": "0.14"
       },
       "wetTrackTime": {
@@ -190,18 +208,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

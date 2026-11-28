@@ -25,6 +25,32 @@
         "ジミン",
         "ジェット"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19069",
+          "motorcycleName": "リンカーベル"
+        },
+        {
+          "motorcycleCode": "21124",
+          "motorcycleName": "ローレンス"
+        },
+        {
+          "motorcycleCode": "21126",
+          "motorcycleName": "チェイス"
+        },
+        {
+          "motorcycleCode": "21129",
+          "motorcycleName": "アーミー"
+        },
+        {
+          "motorcycleCode": "21227",
+          "motorcycleName": "ジミン"
+        },
+        {
+          "motorcycleCode": "21709",
+          "motorcycleName": "ジェット"
+        }
+      ],
       "height": "168.7",
       "weight": "60.7",
       "blood": "O",
@@ -44,7 +70,7 @@
       "countOf1th": 279,
       "countOf2th": 311,
       "countOf3th": 290,
-      "rate1": "14.5",
+      "rate1": "14.4",
       "rate2": "30.6",
       "rate3": "45.6"
     },
@@ -56,6 +82,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/28",
+        "raceNo": 6,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.39",
+        "raceTime": "3.487",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "８着",
+        "traialTime": "3.36",
+        "raceTime": "3.481",
+        "st": "0.12"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -97,34 +151,6 @@
         "traialTime": "3.38",
         "raceTime": "3.476",
         "st": "0.12"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 2,
-        "raceType": "予選",
-        "order": "７着",
-        "traialTime": "3.33",
-        "raceTime": "3.585",
-        "st": "0.11"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/9",
-        "raceNo": 12,
-        "raceType": "優勝",
-        "order": "７着",
-        "traialTime": "3.46",
-        "raceTime": "3.441",
-        "st": "0.09"
       }
     ],
     "latest10Result": {
@@ -137,7 +163,7 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.36",
-      "raceAveTime": "3.463",
+      "raceAveTime": "3.464",
       "raceBestTime": "3.418"
     },
     "thisYearResult": {
@@ -152,7 +178,7 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.38",
-        "raceAveTime": "3.483",
+        "raceAveTime": "3.481",
         "stAve": "0.20"
       },
       "wetTrackTime": {
@@ -164,16 +190,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "9.8",
-          "winRatio": "5/51"
+          "winRate": "10.0",
+          "winRatio": "5/50"
         },
         "rate2": {
-          "winRate": "25.5",
-          "winRatio": "13/51"
+          "winRate": "24.0",
+          "winRatio": "12/50"
         },
         "rate3": {
-          "winRate": "43.1",
-          "winRatio": "22/51"
+          "winRate": "42.0",
+          "winRatio": "21/50"
         }
       },
       "wetTrack": {
@@ -192,18 +218,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　普通開催　１１／２８～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-11-28",
-        "startDate": "11/28",
-        "endDate": "12/01",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
