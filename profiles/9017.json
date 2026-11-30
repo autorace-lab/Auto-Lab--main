@@ -22,6 +22,20 @@
         "ピリカ",
         "チェ・ホンダン"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20515",
+          "motorcycleName": "ミヤビ"
+        },
+        {
+          "motorcycleCode": "20781",
+          "motorcycleName": "ピリカ"
+        },
+        {
+          "motorcycleCode": "21012",
+          "motorcycleName": "チェ・ホンダン"
+        }
+      ],
       "height": "167.9",
       "weight": "56.2",
       "blood": "B",
@@ -41,9 +55,9 @@
       "countOf1th": 94,
       "countOf2th": 111,
       "countOf3th": 93,
-      "rate1": "10.4",
-      "rate2": "22.6",
-      "rate3": "32.8"
+      "rate1": "10.3",
+      "rate2": "22.5",
+      "rate3": "32.7"
     },
     "characteristics": {
       "startPower": "3",
@@ -53,6 +67,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 6,
+        "raceType": "予選",
+        "order": "５着",
+        "traialTime": "3.40",
+        "raceTime": "3.490",
+        "st": "0.21"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 4,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.37",
+        "raceTime": "3.484",
+        "st": "0.21"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -94,47 +136,19 @@
         "traialTime": "3.39",
         "raceTime": "3.506",
         "st": "0.19"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 8,
-        "raceType": "一般",
-        "order": "４着",
-        "traialTime": "3.59",
-        "raceTime": "3.642",
-        "st": "0.22"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/14",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.58",
-        "raceTime": "3.687",
-        "st": "0.17"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 0,
       "countOf2th": 1,
-      "countOf3th": 1,
-      "countOfOther": 7,
-      "rate2": "20.0",
-      "rate3": "30.0"
+      "countOf3th": 0,
+      "countOfOther": 9,
+      "rate2": "10.0",
+      "rate3": "10.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.39",
-      "raceAveTime": "3.479",
+      "raceAveTime": "3.477",
       "raceBestTime": "3.450"
     },
     "thisYearResult": {
@@ -148,13 +162,13 @@
       "latestWinDate": "2026-09-28",
       "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
-        "traialAveTime": "3.40",
+        "traialAveTime": "3.39",
         "raceAveTime": "3.483",
         "stAve": "0.15"
       },
       "wetTrackTime": {
         "traialAveTime": "3.72",
-        "raceAveTime": "3.786",
+        "raceAveTime": "3.788",
         "stAve": "0.16"
       }
     },
@@ -189,18 +203,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

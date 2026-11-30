@@ -22,6 +22,20 @@
         "アスラーダ",
         "リラード"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20327",
+          "motorcycleName": "コールトリクル"
+        },
+        {
+          "motorcycleCode": "21045",
+          "motorcycleName": "アスラーダ"
+        },
+        {
+          "motorcycleCode": "21512",
+          "motorcycleName": "リラード"
+        }
+      ],
       "height": "162.2",
       "weight": "56.0",
       "blood": "A",
@@ -38,7 +52,7 @@
     "winTitleList": [],
     "totalResult": {
       "winCount": 5,
-      "countOf1th": 348,
+      "countOf1th": 349,
       "countOf2th": 389,
       "countOf3th": 423,
       "rate1": "12.8",
@@ -53,6 +67,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 6,
+        "raceType": "予選",
+        "order": "４着",
+        "traialTime": "3.34",
+        "raceTime": "3.395",
+        "st": "0.16"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 2,
+        "raceType": "一般",
+        "order": "１着",
+        "traialTime": "3.33",
+        "raceTime": "3.406",
+        "st": "0.16"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -94,62 +136,34 @@
         "traialTime": "3.35",
         "raceTime": "3.411",
         "st": "0.13"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/18",
-        "raceNo": 10,
-        "raceType": "選抜",
-        "order": "１着",
-        "traialTime": "3.42",
-        "raceTime": "3.606",
-        "st": "0.12"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/17",
-        "raceNo": 9,
-        "raceType": "準決",
-        "order": "６着",
-        "traialTime": "3.69",
-        "raceTime": "3.776",
-        "st": "0.12"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 2,
       "countOf2th": 1,
       "countOf3th": 2,
-      "countOfOther": 6,
-      "rate2": "20.0",
-      "rate3": "40.0"
+      "countOfOther": 5,
+      "rate2": "30.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.441",
-      "raceBestTime": "3.411"
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.430",
+      "raceBestTime": "3.395"
     },
     "thisYearResult": {
       "winCount": "0",
       "advanceFinalCount": 5
     },
     "latest90Result": {
-      "runCount": 36,
+      "runCount": 34,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.38",
-        "raceAveTime": "3.453",
+        "traialAveTime": "3.37",
+        "raceAveTime": "3.440",
         "stAve": "0.12"
       },
       "wetTrackTime": {
@@ -161,16 +175,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "7.7",
-          "winRatio": "4/52"
+          "winRate": "9.4",
+          "winRatio": "5/53"
         },
         "rate2": {
-          "winRate": "23.1",
-          "winRatio": "12/52"
+          "winRate": "22.6",
+          "winRatio": "12/53"
         },
         "rate3": {
-          "winRate": "36.5",
-          "winRatio": "19/52"
+          "winRate": "35.8",
+          "winRatio": "19/53"
         }
       },
       "wetTrack": {
@@ -189,18 +203,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

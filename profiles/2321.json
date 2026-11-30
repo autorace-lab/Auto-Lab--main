@@ -24,6 +24,28 @@
         "ユーモレスク３",
         "スプーク１"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "16966",
+          "motorcycleName": "アラシ"
+        },
+        {
+          "motorcycleCode": "18092",
+          "motorcycleName": "カグラ"
+        },
+        {
+          "motorcycleCode": "20229",
+          "motorcycleName": "フロッグ"
+        },
+        {
+          "motorcycleCode": "20818",
+          "motorcycleName": "ユーモレスク３"
+        },
+        {
+          "motorcycleCode": "21205",
+          "motorcycleName": "スプーク１"
+        }
+      ],
       "height": "167.2",
       "weight": "62.0",
       "blood": "B",
@@ -76,6 +98,34 @@
         "placeCode": 2,
         "placeKey": "kawaguchi",
         "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "５着",
+        "traialTime": "3.35",
+        "raceTime": "3.425",
+        "st": "0.24"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 8,
+        "raceType": "優勝",
+        "order": "７着",
+        "traialTime": "3.36",
+        "raceTime": "3.435",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
         "raceDate": "11/24",
         "raceNo": 7,
         "raceType": "準決",
@@ -111,34 +161,6 @@
         "traialTime": "3.35",
         "raceTime": "3.419",
         "st": "0.26"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/18",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "６着",
-        "traialTime": "3.38",
-        "raceTime": "3.478",
-        "st": "0.09"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/17",
-        "raceNo": 2,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.67",
-        "raceTime": "3.731",
-        "st": "0.32"
       }
     ],
     "latest10Result": {
@@ -150,8 +172,8 @@
       "rate3": "60.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.463",
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.452",
       "raceBestTime": "3.410"
     },
     "thisYearResult": {
@@ -159,14 +181,14 @@
       "advanceFinalCount": 1
     },
     "latest90Result": {
-      "runCount": 31,
-      "advanceFinalCount": 0,
+      "runCount": 33,
+      "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.38",
-        "raceAveTime": "3.475",
+        "raceAveTime": "3.471",
         "stAve": "0.21"
       },
       "wetTrackTime": {
@@ -206,18 +228,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

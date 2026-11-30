@@ -24,6 +24,28 @@
         "アマリン",
         "スミエ９７"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20810",
+          "motorcycleName": "Ｐタン３"
+        },
+        {
+          "motorcycleCode": "21564",
+          "motorcycleName": "アオハル"
+        },
+        {
+          "motorcycleCode": "21625",
+          "motorcycleName": "ベニタマ"
+        },
+        {
+          "motorcycleCode": "21626",
+          "motorcycleName": "アマリン"
+        },
+        {
+          "motorcycleCode": "21708",
+          "motorcycleName": "スミエ９７"
+        }
+      ],
       "height": "151.4",
       "weight": "46.7",
       "blood": "B",
@@ -83,12 +105,12 @@
     ],
     "totalResult": {
       "winCount": 17,
-      "countOf1th": 446,
+      "countOf1th": 447,
       "countOf2th": 350,
       "countOf3th": 298,
-      "rate1": "22.0",
+      "rate1": "22.1",
       "rate2": "39.3",
-      "rate3": "54.1"
+      "rate3": "54.0"
     },
     "characteristics": {
       "startPower": "5",
@@ -98,6 +120,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 6,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.30",
+        "raceTime": "3.376",
+        "st": "0.23"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "６着",
+        "traialTime": "3.33",
+        "raceTime": "3.428",
+        "st": "0.13"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -139,62 +189,34 @@
         "traialTime": "3.38",
         "raceTime": "3.423",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 6,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.33",
-        "raceTime": "3.396",
-        "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/15",
-        "raceNo": 8,
-        "raceType": "優勝",
-        "order": "５着",
-        "traialTime": "3.69",
-        "raceTime": "3.723",
-        "st": "0.14"
       }
     ],
     "latest10Result": {
       "countOf1th": 5,
-      "countOf2th": 3,
+      "countOf2th": 2,
       "countOf3th": 1,
-      "countOfOther": 1,
-      "rate2": "80.0",
-      "rate3": "90.0"
+      "countOfOther": 2,
+      "rate2": "70.0",
+      "rate3": "80.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.33",
-      "raceAveTime": "3.403",
-      "raceBestTime": "3.378"
+      "raceAveTime": "3.404",
+      "raceBestTime": "3.376"
     },
     "thisYearResult": {
       "winCount": "1",
       "advanceFinalCount": 15
     },
     "latest90Result": {
-      "runCount": 37,
-      "advanceFinalCount": 8,
+      "runCount": 38,
+      "advanceFinalCount": 7,
       "winCount": 1,
       "latestWinDate": "2026-10-20",
       "latestWinPlace": "山　陽",
       "goodTrackTime": {
         "traialAveTime": "3.34",
-        "raceAveTime": "3.412",
+        "raceAveTime": "3.411",
         "stAve": "0.17"
       },
       "wetTrackTime": {
@@ -206,16 +228,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "42.6",
-          "winRatio": "20/47"
+          "winRate": "41.7",
+          "winRatio": "20/48"
         },
         "rate2": {
-          "winRate": "63.8",
-          "winRatio": "30/47"
+          "winRate": "62.5",
+          "winRatio": "30/48"
         },
         "rate3": {
-          "winRate": "72.3",
-          "winRatio": "34/47"
+          "winRate": "70.8",
+          "winRatio": "34/48"
         }
       },
       "wetTrack": {

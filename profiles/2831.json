@@ -51,8 +51,8 @@
       "countOf2th": 339,
       "countOf3th": 273,
       "rate1": "15.2",
-      "rate2": "28.1",
-      "rate3": "38.4"
+      "rate2": "28.0",
+      "rate3": "38.3"
     },
     "characteristics": {
       "startPower": "3",
@@ -62,6 +62,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/30",
+        "raceNo": 7,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.43",
+        "raceTime": "3.535",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/30",
+        "raceNo": 2,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.37",
+        "raceTime": "3.486",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/29",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "７着",
+        "traialTime": "3.38",
+        "raceTime": "3.466",
+        "st": "0.22"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -89,76 +131,34 @@
         "traialTime": "3.44",
         "raceTime": null,
         "st": null
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/22",
-        "raceNo": 2,
-        "raceType": "一般",
-        "order": "３着",
-        "traialTime": "3.40",
-        "raceTime": "3.482",
-        "st": "0.14"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/21",
-        "raceNo": 9,
-        "raceType": "準々",
-        "order": "８着",
-        "traialTime": "3.40",
-        "raceTime": "3.500",
-        "st": "0.19"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/20",
-        "raceNo": 1,
-        "raceType": "予選",
-        "order": "７着",
-        "traialTime": "3.40",
-        "raceTime": "3.503",
-        "st": "0.27"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 0,
       "countOf2th": 1,
-      "countOf3th": 2,
-      "countOfOther": 5,
-      "rate2": "22.2",
-      "rate3": "44.4"
+      "countOf3th": 1,
+      "countOfOther": 7,
+      "rate2": "11.1",
+      "rate3": "22.2"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.39",
-      "raceAveTime": "3.483",
-      "raceBestTime": "3.470"
+      "raceAveTime": "3.488",
+      "raceBestTime": "3.466"
     },
     "thisYearResult": {
       "winCount": "0",
       "advanceFinalCount": 3
     },
     "latest90Result": {
-      "runCount": 39,
+      "runCount": 40,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.40",
-        "raceAveTime": "3.487",
+        "traialAveTime": "3.39",
+        "raceAveTime": "3.485",
         "stAve": "0.17"
       },
       "wetTrackTime": {
@@ -170,16 +170,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "20.4",
-          "winRatio": "11/54"
+          "winRate": "19.3",
+          "winRatio": "11/57"
         },
         "rate2": {
-          "winRate": "31.5",
-          "winRatio": "17/54"
+          "winRate": "29.8",
+          "winRatio": "17/57"
         },
         "rate3": {
-          "winRate": "50.0",
-          "winRatio": "27/54"
+          "winRate": "47.4",
+          "winRatio": "27/57"
         }
       },
       "wetTrack": {

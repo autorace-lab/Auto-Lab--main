@@ -22,6 +22,20 @@
         "オニガカリ",
         "ムーンサウンド"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20957",
+          "motorcycleName": "Ａハーデス"
+        },
+        {
+          "motorcycleCode": "21469",
+          "motorcycleName": "オニガカリ"
+        },
+        {
+          "motorcycleCode": "21664",
+          "motorcycleName": "ムーンサウンド"
+        }
+      ],
       "height": "166.1",
       "weight": "61.8",
       "blood": "O",
@@ -53,12 +67,12 @@
     ],
     "totalResult": {
       "winCount": 7,
-      "countOf1th": 383,
-      "countOf2th": 437,
+      "countOf1th": 384,
+      "countOf2th": 438,
       "countOf3th": 447,
-      "rate1": "12.0",
+      "rate1": "12.1",
       "rate2": "25.8",
-      "rate3": "39.8"
+      "rate3": "39.9"
     },
     "characteristics": {
       "startPower": "3",
@@ -68,6 +82,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 3,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.31",
+        "raceTime": "3.398",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 6,
+        "raceType": "選抜",
+        "order": "１着",
+        "traialTime": "3.27",
+        "raceTime": "3.383",
+        "st": "0.04"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -109,62 +151,34 @@
         "traialTime": "3.29",
         "raceTime": "3.385",
         "st": "0.20"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/18",
-        "raceNo": 7,
-        "raceType": "特選",
-        "order": "２着",
-        "traialTime": "3.30",
-        "raceTime": "3.396",
-        "st": "0.01"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/17",
-        "raceNo": 6,
-        "raceType": "準決",
-        "order": "３着",
-        "traialTime": "3.60",
-        "raceTime": "3.679",
-        "st": "0.11"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
-      "countOf2th": 2,
-      "countOf3th": 3,
-      "countOfOther": 4,
-      "rate2": "30.0",
-      "rate3": "60.0"
+      "countOf1th": 2,
+      "countOf2th": 3,
+      "countOf3th": 2,
+      "countOfOther": 3,
+      "rate2": "50.0",
+      "rate3": "70.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.33",
-      "raceAveTime": "3.426",
-      "raceBestTime": "3.385"
+      "traialAveTime": "3.32",
+      "raceAveTime": "3.419",
+      "raceBestTime": "3.383"
     },
     "thisYearResult": {
       "winCount": "0",
       "advanceFinalCount": 5
     },
     "latest90Result": {
-      "runCount": 36,
+      "runCount": 38,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.34",
-        "raceAveTime": "3.440",
+        "traialAveTime": "3.33",
+        "raceAveTime": "3.435",
         "stAve": "0.12"
       },
       "wetTrackTime": {
@@ -204,18 +218,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

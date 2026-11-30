@@ -21,6 +21,16 @@
         "イットウセイ",
         "ゴクサイシキ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20995",
+          "motorcycleName": "イットウセイ"
+        },
+        {
+          "motorcycleCode": "21716",
+          "motorcycleName": "ゴクサイシキ"
+        }
+      ],
       "height": "160.4",
       "weight": "53.0",
       "blood": "O",
@@ -148,11 +158,11 @@
     ],
     "totalResult": {
       "winCount": 43,
-      "countOf1th": 495,
+      "countOf1th": 497,
       "countOf2th": 195,
       "countOf3th": 165,
-      "rate1": "37.6",
-      "rate2": "52.4",
+      "rate1": "37.7",
+      "rate2": "52.5",
       "rate3": "65.0"
     },
     "characteristics": {
@@ -163,6 +173,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 7,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.26",
+        "raceTime": "3.338",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "１着",
+        "traialTime": "3.29",
+        "raceTime": "3.363",
+        "st": "0.08"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -204,34 +242,6 @@
         "traialTime": "3.34",
         "raceTime": "3.423",
         "st": "0.08"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 10,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.34",
-        "raceTime": "3.394",
-        "st": "0.08"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 10,
-        "raceType": "選抜",
-        "order": "２着",
-        "traialTime": "3.54",
-        "raceTime": "3.576",
-        "st": "0.04"
       }
     ],
     "latest10Result": {
@@ -244,22 +254,22 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.30",
-      "raceAveTime": "3.392",
-      "raceBestTime": "3.361"
+      "raceAveTime": "3.380",
+      "raceBestTime": "3.338"
     },
     "thisYearResult": {
       "winCount": "10",
       "advanceFinalCount": 23
     },
     "latest90Result": {
-      "runCount": 37,
-      "advanceFinalCount": 4,
-      "winCount": 3,
+      "runCount": 38,
+      "advanceFinalCount": 3,
+      "winCount": 2,
       "latestWinDate": "2026-10-15",
       "latestWinPlace": "川　口",
       "goodTrackTime": {
-        "traialAveTime": "3.31",
-        "raceAveTime": "3.397",
+        "traialAveTime": "3.30",
+        "raceAveTime": "3.392",
         "stAve": "0.10"
       },
       "wetTrackTime": {
@@ -271,16 +281,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "69.2",
-          "winRatio": "36/52"
+          "winRate": "69.8",
+          "winRatio": "37/53"
         },
         "rate2": {
-          "winRate": "73.1",
-          "winRatio": "38/52"
+          "winRate": "73.6",
+          "winRatio": "39/53"
         },
         "rate3": {
-          "winRate": "86.5",
-          "winRatio": "45/52"
+          "winRate": "86.8",
+          "winRatio": "46/53"
         }
       },
       "wetTrack": {
@@ -299,18 +309,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

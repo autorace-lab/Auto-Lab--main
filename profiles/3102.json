@@ -24,6 +24,28 @@
         "シシマル",
         "５５ガンデン"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19853",
+          "motorcycleName": "プラスワン５５"
+        },
+        {
+          "motorcycleCode": "19867",
+          "motorcycleName": "キャラ"
+        },
+        {
+          "motorcycleCode": "20943",
+          "motorcycleName": "リュウセイグン"
+        },
+        {
+          "motorcycleCode": "20944",
+          "motorcycleName": "シシマル"
+        },
+        {
+          "motorcycleCode": " 6010",
+          "motorcycleName": "５５ガンデン"
+        }
+      ],
       "height": "167.3",
       "weight": "55.9",
       "blood": "A",
@@ -41,7 +63,7 @@
     "totalResult": {
       "winCount": 5,
       "countOf1th": 281,
-      "countOf2th": 284,
+      "countOf2th": 285,
       "countOf3th": 315,
       "rate1": "14.5",
       "rate2": "29.1",
@@ -55,6 +77,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.31",
+        "raceTime": "3.392",
+        "st": "0.20"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "４着",
+        "traialTime": "3.31",
+        "raceTime": "3.381",
+        "st": "0.11"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -96,83 +146,55 @@
         "traialTime": "3.29",
         "raceTime": "3.385",
         "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/15",
-        "raceNo": 5,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.72",
-        "raceTime": "3.797",
-        "st": "0.22"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/14",
-        "raceNo": 5,
-        "raceType": "準決",
-        "order": "６着",
-        "traialTime": "3.32",
-        "raceTime": "3.403",
-        "st": "0.19"
       }
     ],
     "latest10Result": {
-      "countOf1th": 2,
+      "countOf1th": 1,
       "countOf2th": 3,
       "countOf3th": 1,
-      "countOfOther": 4,
-      "rate2": "50.0",
-      "rate3": "60.0"
+      "countOfOther": 5,
+      "rate2": "40.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.430",
-      "raceBestTime": "3.385"
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.419",
+      "raceBestTime": "3.381"
     },
     "thisYearResult": {
       "winCount": "2",
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 41,
+      "runCount": 40,
       "advanceFinalCount": 2,
       "winCount": 1,
       "latestWinDate": "2026-09-09",
       "latestWinPlace": "川　口",
       "goodTrackTime": {
         "traialAveTime": "3.34",
-        "raceAveTime": "3.441",
+        "raceAveTime": "3.436",
         "stAve": "0.17"
       },
       "wetTrackTime": {
         "traialAveTime": "3.65",
-        "raceAveTime": "3.733",
-        "stAve": "0.14"
+        "raceAveTime": "3.740",
+        "stAve": "0.15"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "6.4",
-          "winRatio": "3/47"
+          "winRate": "6.3",
+          "winRatio": "3/48"
         },
         "rate2": {
-          "winRate": "17.0",
-          "winRatio": "8/47"
+          "winRate": "18.8",
+          "winRatio": "9/48"
         },
         "rate3": {
-          "winRate": "38.3",
-          "winRatio": "18/47"
+          "winRate": "37.5",
+          "winRatio": "18/48"
         }
       },
       "wetTrack": {
@@ -191,18 +213,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",

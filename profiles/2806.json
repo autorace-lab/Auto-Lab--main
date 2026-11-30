@@ -23,6 +23,24 @@
         "Ｒプロセス３",
         "Ｒプロセス４"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19651",
+          "motorcycleName": "ウミヘビ"
+        },
+        {
+          "motorcycleCode": "20993",
+          "motorcycleName": "ピカリン３"
+        },
+        {
+          "motorcycleCode": "21470",
+          "motorcycleName": "Ｒプロセス３"
+        },
+        {
+          "motorcycleCode": "21605",
+          "motorcycleName": "Ｒプロセス４"
+        }
+      ],
       "height": "165.6",
       "weight": "67.4",
       "blood": "O",
@@ -54,7 +72,7 @@
     ],
     "totalResult": {
       "winCount": 10,
-      "countOf1th": 677,
+      "countOf1th": 678,
       "countOf2th": 519,
       "countOf3th": 407,
       "rate1": "21.8",
@@ -69,6 +87,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 3,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.28",
+        "raceTime": "3.389",
+        "st": "0.10"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "７着",
+        "traialTime": "3.30",
+        "raceTime": "3.420",
+        "st": "0.12"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -110,47 +156,19 @@
         "traialTime": "3.29",
         "raceTime": "3.379",
         "st": "0.12"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/15",
-        "raceNo": 6,
-        "raceType": "選抜",
-        "order": "１着",
-        "traialTime": "3.73",
-        "raceTime": "3.724",
-        "st": "0.14"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/14",
-        "raceNo": 8,
-        "raceType": "準決",
-        "order": "５着",
-        "traialTime": "3.31",
-        "raceTime": "3.404",
-        "st": "0.07"
       }
     ],
     "latest10Result": {
-      "countOf1th": 4,
-      "countOf2th": 1,
+      "countOf1th": 5,
+      "countOf2th": 0,
       "countOf3th": 3,
       "countOfOther": 2,
       "rate2": "50.0",
       "rate3": "80.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.431",
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.421",
       "raceBestTime": "3.379"
     },
     "thisYearResult": {
@@ -158,20 +176,20 @@
       "advanceFinalCount": 3
     },
     "latest90Result": {
-      "runCount": 41,
+      "runCount": 40,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.34",
-        "raceAveTime": "3.438",
-        "stAve": "0.15"
+        "raceAveTime": "3.435",
+        "stAve": "0.14"
       },
       "wetTrackTime": {
         "traialAveTime": "3.66",
         "raceAveTime": "3.724",
-        "stAve": "0.16"
+        "stAve": "0.15"
       }
     },
     "latest180Result": {
@@ -205,18 +223,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -299,6 +305,18 @@
         "periodStartDate": "2027-01-12",
         "startDate": "01/12",
         "endDate": "01/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡレース",
+        "title": "ＧⅡミッドナイトチャンピオンカップ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-01-18",
+        "startDate": "01/18",
+        "endDate": "01/22",
         "status": ""
       },
       {

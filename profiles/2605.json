@@ -22,6 +22,20 @@
         "ポロス",
         "フランケンＡ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20320",
+          "motorcycleName": "マイヤン"
+        },
+        {
+          "motorcycleCode": "21078",
+          "motorcycleName": "ポロス"
+        },
+        {
+          "motorcycleCode": "21441",
+          "motorcycleName": "フランケンＡ"
+        }
+      ],
       "height": "164.1",
       "weight": "57.3",
       "blood": "AB",
@@ -38,12 +52,12 @@
     "winTitleList": [],
     "totalResult": {
       "winCount": 2,
-      "countOf1th": 378,
-      "countOf2th": 350,
+      "countOf1th": 379,
+      "countOf2th": 351,
       "countOf3th": 370,
       "rate1": "12.2",
-      "rate2": "23.5",
-      "rate3": "35.5"
+      "rate2": "23.6",
+      "rate3": "35.6"
     },
     "characteristics": {
       "startPower": "2",
@@ -53,6 +67,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/30",
+        "raceNo": 2,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.34",
+        "raceTime": "3.399",
+        "st": "0.22"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 2,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.37",
+        "raceTime": "3.420",
+        "st": "0.16"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -94,47 +136,19 @@
         "traialTime": "3.38",
         "raceTime": "3.431",
         "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/10",
-        "raceNo": 6,
-        "raceType": "一般",
-        "order": "５着",
-        "traialTime": "3.74",
-        "raceTime": "3.770",
-        "st": "0.21"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/9",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "６着",
-        "traialTime": "3.79",
-        "raceTime": "3.847",
-        "st": "0.21"
       }
     ],
     "latest10Result": {
-      "countOf1th": 0,
-      "countOf2th": 0,
+      "countOf1th": 1,
+      "countOf2th": 1,
       "countOf3th": 0,
-      "countOfOther": 10,
-      "rate2": "0.0",
-      "rate3": "0.0"
+      "countOfOther": 8,
+      "rate2": "20.0",
+      "rate3": "20.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.440",
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.435",
       "raceBestTime": "3.414"
     },
     "thisYearResult": {
@@ -149,7 +163,7 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.37",
-        "raceAveTime": "3.449",
+        "raceAveTime": "3.444",
         "stAve": "0.17"
       },
       "wetTrackTime": {
@@ -161,16 +175,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "16.7",
-          "winRatio": "8/48"
+          "winRate": "18.8",
+          "winRatio": "9/48"
         },
         "rate2": {
-          "winRate": "33.3",
-          "winRatio": "16/48"
+          "winRate": "37.5",
+          "winRatio": "18/48"
         },
         "rate3": {
-          "winRate": "47.9",
-          "winRatio": "23/48"
+          "winRate": "50.0",
+          "winRatio": "24/48"
         }
       },
       "wetTrack": {
@@ -189,18 +203,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１１／３０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-11-30",
-        "startDate": "11/30",
-        "endDate": "12/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
