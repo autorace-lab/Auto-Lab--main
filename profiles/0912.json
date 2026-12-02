@@ -23,6 +23,24 @@
         "Ｇミツミネ",
         "ムゲンシビック"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "18330",
+          "motorcycleName": "ゴッドブレス"
+        },
+        {
+          "motorcycleCode": "21510",
+          "motorcycleName": "ヤサトＧ"
+        },
+        {
+          "motorcycleCode": "21536",
+          "motorcycleName": "Ｇミツミネ"
+        },
+        {
+          "motorcycleCode": "21668",
+          "motorcycleName": "ムゲンシビック"
+        }
+      ],
       "height": "161.0",
       "weight": "54.5",
       "blood": "B",
@@ -159,6 +177,34 @@
     },
     "latest5ResultList": [
       {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 12,
+        "raceType": "選予",
+        "order": "８着",
+        "traialTime": "3.36",
+        "raceTime": "3.455",
+        "st": "0.08"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 8,
+        "raceType": "優勝",
+        "order": "６着",
+        "traialTime": "3.35",
+        "raceTime": "3.415",
+        "st": "0.17"
+      },
+      {
         "gradeCode": 4,
         "gradeName": "普通",
         "placeCode": 2,
@@ -199,47 +245,19 @@
         "traialTime": "3.36",
         "raceTime": "3.424",
         "st": "0.14"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/15",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.76",
-        "raceTime": "3.825",
-        "st": "0.14"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/14",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.39",
-        "raceTime": "3.439",
-        "st": "0.12"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
       "countOf2th": 2,
-      "countOf3th": 3,
-      "countOfOther": 3,
+      "countOf3th": 1,
+      "countOfOther": 5,
       "rate2": "40.0",
-      "rate3": "70.0"
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.37",
-      "raceAveTime": "3.429",
+      "raceAveTime": "3.430",
       "raceBestTime": "3.390"
     },
     "thisYearResult": {
@@ -247,14 +265,14 @@
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 31,
-      "advanceFinalCount": 1,
+      "runCount": 33,
+      "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.37",
-        "raceAveTime": "3.444",
+        "raceAveTime": "3.443",
         "stAve": "0.15"
       },
       "wetTrackTime": {
@@ -266,16 +284,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "8.2",
-          "winRatio": "4/49"
+          "winRate": "6.0",
+          "winRatio": "3/50"
         },
         "rate2": {
-          "winRate": "30.6",
-          "winRatio": "15/49"
+          "winRate": "28.0",
+          "winRatio": "14/50"
         },
         "rate3": {
-          "winRate": "49.0",
-          "winRatio": "24/49"
+          "winRate": "46.0",
+          "winRatio": "23/50"
         }
       },
       "wetTrack": {
@@ -294,18 +312,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",

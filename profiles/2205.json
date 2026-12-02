@@ -25,6 +25,32 @@
         "ラフロイグ",
         "ウーノ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19977",
+          "motorcycleName": "シャロー"
+        },
+        {
+          "motorcycleCode": "20709",
+          "motorcycleName": "ザラ・スプーク"
+        },
+        {
+          "motorcycleCode": "20710",
+          "motorcycleName": "コネリー"
+        },
+        {
+          "motorcycleCode": "21286",
+          "motorcycleName": "ディープ"
+        },
+        {
+          "motorcycleCode": "21309",
+          "motorcycleName": "ラフロイグ"
+        },
+        {
+          "motorcycleCode": "21556",
+          "motorcycleName": "ウーノ"
+        }
+      ],
       "height": "165.8",
       "weight": "56.4",
       "blood": "AB",
@@ -56,12 +82,12 @@
     ],
     "totalResult": {
       "winCount": 21,
-      "countOf1th": 763,
-      "countOf2th": 655,
+      "countOf1th": 764,
+      "countOf2th": 656,
       "countOf3th": 674,
       "rate1": "16.7",
       "rate2": "31.0",
-      "rate3": "45.7"
+      "rate3": "45.8"
     },
     "characteristics": {
       "startPower": "4",
@@ -71,6 +97,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.34",
+        "raceTime": "3.417",
+        "st": "0.06"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "２着",
+        "traialTime": "3.34",
+        "raceTime": "3.399",
+        "st": "0.12"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -112,62 +166,34 @@
         "traialTime": "3.36",
         "raceTime": "3.429",
         "st": "0.08"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 11,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.35",
-        "raceTime": "3.423",
-        "st": "0.10"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/9",
-        "raceNo": 10,
-        "raceType": "選抜",
-        "order": "４着",
-        "traialTime": "3.33",
-        "raceTime": "3.407",
-        "st": "0.05"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 2,
       "countOf2th": 3,
-      "countOf3th": 3,
+      "countOf3th": 2,
       "countOfOther": 3,
-      "rate2": "40.0",
+      "rate2": "50.0",
       "rate3": "70.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.35",
-      "raceAveTime": "3.434",
-      "raceBestTime": "3.407"
+      "raceAveTime": "3.422",
+      "raceBestTime": "3.399"
     },
     "thisYearResult": {
       "winCount": "1",
       "advanceFinalCount": 5
     },
     "latest90Result": {
-      "runCount": 46,
+      "runCount": 45,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.447",
+        "raceAveTime": "3.443",
         "stAve": "0.09"
       },
       "wetTrackTime": {
@@ -179,58 +205,34 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "28.8",
-          "winRatio": "15/52"
+          "winRate": "31.4",
+          "winRatio": "16/51"
         },
         "rate2": {
-          "winRate": "42.3",
-          "winRatio": "22/52"
+          "winRate": "45.1",
+          "winRatio": "23/51"
         },
         "rate3": {
-          "winRate": "57.7",
-          "winRatio": "30/52"
+          "winRate": "58.8",
+          "winRatio": "30/51"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/17"
+          "winRatio": "0/16"
         },
         "rate2": {
-          "winRate": "11.8",
-          "winRatio": "2/17"
+          "winRate": "12.5",
+          "winRatio": "2/16"
         },
         "rate3": {
-          "winRate": "35.3",
-          "winRatio": "6/17"
+          "winRate": "31.3",
+          "winRatio": "5/16"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度伊勢崎市営　普通開催　１１／２６～",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-11-26",
-        "startDate": "11/26",
-        "endDate": "11/29",
-        "status": ""
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",
@@ -265,18 +267,6 @@
         "periodStartDate": "2027-01-04",
         "startDate": "01/04",
         "endDate": "01/06",
-        "status": ""
-      },
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　飯塚ミッドナイト　１／１４～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2027-01-14",
-        "startDate": "01/14",
-        "endDate": "01/17",
         "status": ""
       },
       {

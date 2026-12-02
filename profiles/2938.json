@@ -21,6 +21,16 @@
         "マイキー",
         "ブヒマイキー"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19737",
+          "motorcycleName": "マイキー"
+        },
+        {
+          "motorcycleCode": "21027",
+          "motorcycleName": "ブヒマイキー"
+        }
+      ],
       "height": "163.9",
       "weight": "60.5",
       "blood": "A",
@@ -38,10 +48,10 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 334,
-      "countOf2th": 321,
+      "countOf2th": 323,
       "countOf3th": 295,
       "rate1": "14.3",
-      "rate2": "28.0",
+      "rate2": "28.1",
       "rate3": "40.7"
     },
     "characteristics": {
@@ -52,6 +62,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 9,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.36",
+        "raceTime": "3.457",
+        "st": "0.12"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/18",
+        "raceNo": 12,
+        "raceType": "優勝",
+        "order": "２着",
+        "traialTime": "3.37",
+        "raceTime": "3.419",
+        "st": "0.13"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -93,47 +131,19 @@
         "traialTime": "3.33",
         "raceTime": "3.419",
         "st": "0.28"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/11",
-        "raceNo": 7,
-        "raceType": "準決",
-        "order": "５着",
-        "traialTime": "3.32",
-        "raceTime": "3.417",
-        "st": "0.32"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/10",
-        "raceNo": 5,
-        "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.34",
-        "raceTime": "3.430",
-        "st": "0.28"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 1,
+      "countOf2th": 3,
       "countOf3th": 1,
-      "countOfOther": 7,
-      "rate2": "20.0",
-      "rate3": "30.0"
+      "countOfOther": 5,
+      "rate2": "40.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.36",
-      "raceAveTime": "3.440",
+      "raceAveTime": "3.439",
       "raceBestTime": "3.412"
     },
     "thisYearResult": {
@@ -141,15 +151,15 @@
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 40,
-      "advanceFinalCount": 1,
+      "runCount": 36,
+      "advanceFinalCount": 2,
       "winCount": 1,
       "latestWinDate": "2026-09-28",
       "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
-        "traialAveTime": "3.37",
-        "raceAveTime": "3.456",
-        "stAve": "0.22"
+        "traialAveTime": "3.36",
+        "raceAveTime": "3.442",
+        "stAve": "0.24"
       },
       "wetTrackTime": {
         "traialAveTime": "3.64",
@@ -161,15 +171,15 @@
       "goodTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/49"
+          "winRatio": "0/45"
         },
         "rate2": {
-          "winRate": "12.2",
-          "winRatio": "6/49"
+          "winRate": "13.3",
+          "winRatio": "6/45"
         },
         "rate3": {
-          "winRate": "28.6",
-          "winRatio": "14/49"
+          "winRate": "31.1",
+          "winRatio": "14/45"
         }
       },
       "wetTrack": {
@@ -188,18 +198,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -234,6 +232,18 @@
         "periodStartDate": "2027-01-07",
         "startDate": "01/07",
         "endDate": "01/11",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　１／１５～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-01-15",
+        "startDate": "01/15",
+        "endDate": "01/17",
         "status": ""
       }
     ]

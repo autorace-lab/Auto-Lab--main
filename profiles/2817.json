@@ -74,7 +74,7 @@
       "winCount": 11,
       "countOf1th": 519,
       "countOf2th": 525,
-      "countOf3th": 426,
+      "countOf3th": 427,
       "rate1": "16.7",
       "rate2": "33.6",
       "rate3": "47.3"
@@ -87,6 +87,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "３着",
+        "traialTime": "3.31",
+        "raceTime": "3.423",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "11/29",
+        "raceNo": 9,
+        "raceType": "特一",
+        "order": "６着",
+        "traialTime": "3.30",
+        "raceTime": "3.399",
+        "st": "0.12"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -128,48 +156,20 @@
         "traialTime": "3.31",
         "raceTime": "3.414",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/18",
-        "raceNo": 8,
-        "raceType": "優勝",
-        "order": "７着",
-        "traialTime": "3.33",
-        "raceTime": "3.424",
-        "st": "0.14"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/17",
-        "raceNo": 5,
-        "raceType": "準決",
-        "order": "１着",
-        "traialTime": "3.59",
-        "raceTime": "3.674",
-        "st": "0.16"
       }
     ],
     "latest10Result": {
-      "countOf1th": 3,
+      "countOf1th": 2,
       "countOf2th": 1,
-      "countOf3th": 2,
+      "countOf3th": 3,
       "countOfOther": 4,
-      "rate2": "40.0",
+      "rate2": "30.0",
       "rate3": "60.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.426",
-      "raceBestTime": "3.404"
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.425",
+      "raceBestTime": "3.399"
     },
     "thisYearResult": {
       "winCount": "0",
@@ -183,8 +183,8 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.437",
-        "stAve": "0.14"
+        "raceAveTime": "3.431",
+        "stAve": "0.13"
       },
       "wetTrackTime": {
         "traialAveTime": "3.65",
@@ -195,16 +195,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "17.8",
-          "winRatio": "8/45"
+          "winRate": "17.0",
+          "winRatio": "8/47"
         },
         "rate2": {
-          "winRate": "37.8",
-          "winRatio": "17/45"
+          "winRate": "36.2",
+          "winRatio": "17/47"
         },
         "rate3": {
           "winRate": "48.9",
-          "winRatio": "22/45"
+          "winRatio": "23/47"
         }
       },
       "wetTrack": {
@@ -223,18 +223,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

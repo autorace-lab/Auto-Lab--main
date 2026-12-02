@@ -21,6 +21,16 @@
         "チャージ",
         "タティス"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19278",
+          "motorcycleName": "チャージ"
+        },
+        {
+          "motorcycleCode": "20792",
+          "motorcycleName": "タティス"
+        }
+      ],
       "height": "169.4",
       "weight": "56.1",
       "blood": "B",
@@ -89,7 +99,7 @@
       "winCount": 54,
       "countOf1th": 1281,
       "countOf2th": 697,
-      "countOf3th": 569,
+      "countOf3th": 571,
       "rate1": "32.8",
       "rate2": "50.7",
       "rate3": "65.3"
@@ -102,6 +112,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 12,
+        "raceType": "選予",
+        "order": "３着",
+        "traialTime": "3.30",
+        "raceTime": "3.399",
+        "st": "0.02"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "３着",
+        "traialTime": "3.33",
+        "raceTime": "3.415",
+        "st": "0.11"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -143,62 +181,34 @@
         "traialTime": "3.34",
         "raceTime": "3.426",
         "st": "0.14"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 3,
-        "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.33",
-        "raceTime": "3.435",
-        "st": "0.27"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/9",
-        "raceNo": 10,
-        "raceType": "選抜",
-        "order": "５着",
-        "traialTime": "3.31",
-        "raceTime": "3.410",
-        "st": "0.13"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
       "countOf2th": 1,
-      "countOf3th": 4,
-      "countOfOther": 3,
+      "countOf3th": 5,
+      "countOfOther": 2,
       "rate2": "30.0",
-      "rate3": "70.0"
+      "rate3": "80.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.35",
-      "raceAveTime": "3.425",
-      "raceBestTime": "3.401"
+      "traialAveTime": "3.34",
+      "raceAveTime": "3.418",
+      "raceBestTime": "3.399"
     },
     "thisYearResult": {
       "winCount": "2",
       "advanceFinalCount": 16
     },
     "latest90Result": {
-      "runCount": 48,
-      "advanceFinalCount": 4,
+      "runCount": 45,
+      "advanceFinalCount": 3,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.35",
-        "raceAveTime": "3.431",
+        "traialAveTime": "3.34",
+        "raceAveTime": "3.424",
         "stAve": "0.14"
       },
       "wetTrackTime": {
@@ -210,16 +220,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "36.2",
-          "winRatio": "25/69"
+          "winRate": "37.3",
+          "winRatio": "25/67"
         },
         "rate2": {
           "winRate": "52.2",
-          "winRatio": "36/69"
+          "winRatio": "35/67"
         },
         "rate3": {
-          "winRate": "66.7",
-          "winRatio": "46/69"
+          "winRate": "70.1",
+          "winRatio": "47/67"
         }
       },
       "wetTrack": {
@@ -238,18 +248,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

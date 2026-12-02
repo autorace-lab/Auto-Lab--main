@@ -22,6 +22,20 @@
         "セプテンバー",
         "ビンテージ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "18124",
+          "motorcycleName": "ダビド・ビジャ"
+        },
+        {
+          "motorcycleCode": "20326",
+          "motorcycleName": "セプテンバー"
+        },
+        {
+          "motorcycleCode": "21079",
+          "motorcycleName": "ビンテージ"
+        }
+      ],
       "height": "169.8",
       "weight": "50.1",
       "blood": "O",
@@ -273,9 +287,9 @@
     ],
     "totalResult": {
       "winCount": 114,
-      "countOf1th": 1476,
+      "countOf1th": 1477,
       "countOf2th": 656,
-      "countOf3th": 497,
+      "countOf3th": 498,
       "rate1": "37.1",
       "rate2": "53.6",
       "rate3": "66.1"
@@ -288,6 +302,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 9,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.28",
+        "raceTime": "3.442",
+        "st": "0.09"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 6,
+        "raceType": "選抜",
+        "order": "３着",
+        "traialTime": "3.28",
+        "raceTime": "3.389",
+        "st": "0.07"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -329,47 +371,19 @@
         "traialTime": "3.29",
         "raceTime": "3.392",
         "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/18",
-        "raceNo": 12,
-        "raceType": "優勝",
-        "order": "７着",
-        "traialTime": "3.33",
-        "raceTime": "3.437",
-        "st": "0.15"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/17",
-        "raceNo": 12,
-        "raceType": "準決",
-        "order": "２着",
-        "traialTime": "3.64",
-        "raceTime": "3.674",
-        "st": "0.17"
       }
     ],
     "latest10Result": {
-      "countOf1th": 4,
+      "countOf1th": 3,
       "countOf2th": 1,
-      "countOf3th": 2,
+      "countOf3th": 3,
       "countOfOther": 3,
-      "rate2": "50.0",
+      "rate2": "40.0",
       "rate3": "70.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.32",
-      "raceAveTime": "3.418",
+      "raceAveTime": "3.416",
       "raceBestTime": "3.389"
     },
     "thisYearResult": {
@@ -377,7 +391,7 @@
       "advanceFinalCount": 13
     },
     "latest90Result": {
-      "runCount": 36,
+      "runCount": 38,
       "advanceFinalCount": 3,
       "winCount": 0,
       "latestWinDate": null,
@@ -385,7 +399,7 @@
       "goodTrackTime": {
         "traialAveTime": "3.32",
         "raceAveTime": "3.415",
-        "stAve": "0.15"
+        "stAve": "0.14"
       },
       "wetTrackTime": {
         "traialAveTime": "3.61",
@@ -396,16 +410,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "39.5",
-          "winRatio": "17/43"
+          "winRate": "41.9",
+          "winRatio": "18/43"
         },
         "rate2": {
-          "winRate": "53.5",
-          "winRatio": "23/43"
+          "winRate": "55.8",
+          "winRatio": "24/43"
         },
         "rate3": {
-          "winRate": "67.4",
-          "winRatio": "29/43"
+          "winRate": "72.1",
+          "winRatio": "31/43"
         }
       },
       "wetTrack": {
@@ -424,18 +438,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",

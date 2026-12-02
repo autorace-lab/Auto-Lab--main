@@ -23,6 +23,24 @@
         "ブイシュガ",
         "フジサン"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "21353",
+          "motorcycleName": "カツパ"
+        },
+        {
+          "motorcycleCode": "21354",
+          "motorcycleName": "マリールカ"
+        },
+        {
+          "motorcycleCode": "21623",
+          "motorcycleName": "ブイシュガ"
+        },
+        {
+          "motorcycleCode": "21624",
+          "motorcycleName": "フジサン"
+        }
+      ],
       "height": "168.5",
       "weight": "53.4",
       "blood": "O",
@@ -91,6 +109,34 @@
     },
     "latest5ResultList": [
       {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/2",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.34",
+        "raceTime": "3.433",
+        "st": "0.11"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/25",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "４着",
+        "traialTime": "3.32",
+        "raceTime": "3.416",
+        "st": "0.27"
+      },
+      {
         "gradeCode": 4,
         "gradeName": "普通",
         "placeCode": 2,
@@ -131,47 +177,19 @@
         "traialTime": "3.31",
         "raceTime": "3.411",
         "st": "0.22"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/15",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "６着",
-        "traialTime": "3.80",
-        "raceTime": "3.886",
-        "st": "0.32"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/14",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "反妨",
-        "traialTime": "3.32",
-        "raceTime": null,
-        "st": "0.16"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 1,
-      "countOf3th": 1,
-      "countOfOther": 7,
+      "countOf3th": 0,
+      "countOfOther": 8,
       "rate2": "10.0",
-      "rate3": "20.0"
+      "rate3": "10.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.36",
-      "raceAveTime": "3.439",
+      "traialAveTime": "3.35",
+      "raceAveTime": "3.438",
       "raceBestTime": "3.395"
     },
     "thisYearResult": {
@@ -179,14 +197,14 @@
       "advanceFinalCount": 5
     },
     "latest90Result": {
-      "runCount": 26,
+      "runCount": 28,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.36",
-        "raceAveTime": "3.442",
+        "traialAveTime": "3.35",
+        "raceAveTime": "3.439",
         "stAve": "0.17"
       },
       "wetTrackTime": {
@@ -199,15 +217,15 @@
       "goodTrack": {
         "rate1": {
           "winRate": "2.0",
-          "winRatio": "1/50"
+          "winRatio": "1/49"
         },
         "rate2": {
-          "winRate": "20.0",
-          "winRatio": "10/50"
+          "winRate": "18.4",
+          "winRatio": "9/49"
         },
         "rate3": {
-          "winRate": "42.0",
-          "winRatio": "21/50"
+          "winRate": "36.7",
+          "winRatio": "18/49"
         }
       },
       "wetTrack": {
@@ -226,18 +244,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡレジェンドカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-02",
-        "startDate": "12/02",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",
