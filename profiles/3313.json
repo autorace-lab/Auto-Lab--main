@@ -21,6 +21,16 @@
         "ビバラッシュ",
         "ルイマル"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20503",
+          "motorcycleName": "ビバラッシュ"
+        },
+        {
+          "motorcycleCode": "21534",
+          "motorcycleName": "ルイマル"
+        }
+      ],
       "height": "168.0",
       "weight": "60.6",
       "blood": "B",
@@ -37,12 +47,12 @@
     "winTitleList": [],
     "totalResult": {
       "winCount": 7,
-      "countOf1th": 167,
-      "countOf2th": 136,
+      "countOf1th": 168,
+      "countOf2th": 137,
       "countOf3th": 144,
       "rate1": "14.9",
-      "rate2": "27.0",
-      "rate3": "39.8"
+      "rate2": "27.1",
+      "rate3": "39.9"
     },
     "characteristics": {
       "startPower": "4",
@@ -52,6 +62,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/4",
+        "raceNo": 2,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.31",
+        "raceTime": "3.411",
+        "st": "0.22"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/26",
+        "raceNo": 12,
+        "raceType": "優勝",
+        "order": "５着",
+        "traialTime": "3.30",
+        "raceTime": "3.405",
+        "st": "0.14"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/25",
+        "raceNo": 10,
+        "raceType": "準決",
+        "order": "１着",
+        "traialTime": "3.30",
+        "raceTime": "3.389",
+        "st": "0.14"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -79,97 +131,55 @@
         "traialTime": "3.76",
         "raceTime": "3.692",
         "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/20",
-        "raceNo": 8,
-        "raceType": "準決",
-        "order": "３着",
-        "traialTime": "3.54",
-        "raceTime": "3.559",
-        "st": "0.18"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/19",
-        "raceNo": 5,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.59",
-        "raceTime": "3.675",
-        "st": "0.16"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 9,
-        "raceType": "特一",
-        "order": "２着",
-        "traialTime": "3.51",
-        "raceTime": "3.598",
-        "st": "0.11"
       }
     ],
     "latest10Result": {
-      "countOf1th": 0,
+      "countOf1th": 1,
       "countOf2th": 2,
       "countOf3th": 2,
-      "countOfOther": 6,
-      "rate2": "20.0",
-      "rate3": "40.0"
+      "countOfOther": 5,
+      "rate2": "30.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.35",
-      "raceAveTime": "3.436",
-      "raceBestTime": "3.401"
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.421",
+      "raceBestTime": "3.389"
     },
     "thisYearResult": {
       "winCount": "2",
-      "advanceFinalCount": 8
+      "advanceFinalCount": 9
     },
     "latest90Result": {
-      "runCount": 41,
-      "advanceFinalCount": 3,
+      "runCount": 40,
+      "advanceFinalCount": 4,
       "winCount": 1,
       "latestWinDate": "2026-09-15",
       "latestWinPlace": "飯　塚",
       "goodTrackTime": {
-        "traialAveTime": "3.36",
-        "raceAveTime": "3.451",
+        "traialAveTime": "3.35",
+        "raceAveTime": "3.444",
         "stAve": "0.15"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.63",
-        "raceAveTime": "3.683",
+        "traialAveTime": "3.62",
+        "raceAveTime": "3.675",
         "stAve": "0.15"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "7.4",
-          "winRatio": "4/54"
+          "winRate": "7.3",
+          "winRatio": "4/55"
         },
         "rate2": {
-          "winRate": "20.4",
-          "winRatio": "11/54"
+          "winRate": "20.0",
+          "winRatio": "11/55"
         },
         "rate3": {
-          "winRate": "35.2",
-          "winRatio": "19/54"
+          "winRate": "34.5",
+          "winRatio": "19/55"
         }
       },
       "wetTrack": {
@@ -191,25 +201,13 @@
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　オーバーミッドナイト　１１／２７～",
+        "title": "令和８年度飯塚市営　普通開催　１２／１０～",
         "placeCode": 5,
         "placeKey": "iizuka",
         "placeName": "飯　塚",
-        "periodStartDate": "2026-11-27",
-        "startDate": "11/27",
-        "endDate": "11/29",
-        "status": ""
-      },
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　飯塚ミッドナイト　１２／４～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-04",
-        "startDate": "12/04",
-        "endDate": "12/06",
+        "periodStartDate": "2026-12-10",
+        "startDate": "12/10",
+        "endDate": "12/12",
         "status": ""
       },
       {

@@ -48,7 +48,7 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 334,
-      "countOf2th": 323,
+      "countOf2th": 324,
       "countOf3th": 295,
       "rate1": "14.3",
       "rate2": "28.1",
@@ -62,6 +62,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/4",
+        "raceNo": 12,
+        "raceType": "準々",
+        "order": "７着",
+        "traialTime": "3.33",
+        "raceTime": "3.421",
+        "st": "0.22"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/3",
+        "raceNo": 10,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.36",
+        "raceTime": "3.426",
+        "st": "0.14"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -103,47 +131,19 @@
         "traialTime": "3.66",
         "raceTime": "3.702",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/16",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.36",
-        "raceTime": "3.438",
-        "st": "0.13"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/12",
-        "raceNo": 6,
-        "raceType": "選抜",
-        "order": "４着",
-        "traialTime": "3.33",
-        "raceTime": "3.419",
-        "st": "0.28"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 3,
+      "countOf2th": 4,
       "countOf3th": 1,
-      "countOfOther": 5,
-      "rate2": "40.0",
-      "rate3": "50.0"
+      "countOfOther": 4,
+      "rate2": "50.0",
+      "rate3": "60.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.36",
-      "raceAveTime": "3.439",
+      "traialAveTime": "3.35",
+      "raceAveTime": "3.435",
       "raceBestTime": "3.412"
     },
     "thisYearResult": {
@@ -158,42 +158,42 @@
       "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.442",
+        "raceAveTime": "3.441",
         "stAve": "0.24"
       },
       "wetTrackTime": {
         "traialAveTime": "3.64",
-        "raceAveTime": "3.698",
-        "stAve": "0.21"
+        "raceAveTime": "3.708",
+        "stAve": "0.22"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/45"
+          "winRatio": "0/47"
         },
         "rate2": {
-          "winRate": "13.3",
-          "winRatio": "6/45"
+          "winRate": "14.9",
+          "winRatio": "7/47"
         },
         "rate3": {
-          "winRate": "31.1",
-          "winRatio": "14/45"
+          "winRate": "31.9",
+          "winRatio": "15/47"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "60.0",
-          "winRatio": "12/20"
+          "winRate": "57.9",
+          "winRatio": "11/19"
         },
         "rate2": {
-          "winRate": "80.0",
-          "winRatio": "16/20"
+          "winRate": "78.9",
+          "winRatio": "15/19"
         },
         "rate3": {
-          "winRate": "85.0",
-          "winRatio": "17/20"
+          "winRate": "84.2",
+          "winRatio": "16/19"
         }
       }
     },
@@ -208,6 +208,18 @@
         "periodStartDate": "2026-12-13",
         "startDate": "12/13",
         "endDate": "12/15",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　１２／２４～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2026-12-24",
+        "startDate": "12/24",
+        "endDate": "12/26",
         "status": ""
       },
       {

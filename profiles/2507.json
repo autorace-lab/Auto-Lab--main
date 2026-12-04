@@ -21,6 +21,16 @@
         "ソニックＳ",
         "サマーソルト"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20271",
+          "motorcycleName": "ソニックＳ"
+        },
+        {
+          "motorcycleCode": "20918",
+          "motorcycleName": "サマーソルト"
+        }
+      ],
       "height": "170.9",
       "weight": "57.1",
       "blood": "O",
@@ -54,7 +64,7 @@
       "winCount": 23,
       "countOf1th": 614,
       "countOf2th": 576,
-      "countOf3th": 545,
+      "countOf3th": 546,
       "rate1": "16.0",
       "rate2": "30.9",
       "rate3": "45.1"
@@ -67,6 +77,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/4",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.36",
+        "raceTime": "3.432",
+        "st": "0.26"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 9,
+        "raceType": "特一",
+        "order": "３着",
+        "traialTime": "3.33",
+        "raceTime": "3.437",
+        "st": "0.05"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -108,47 +146,19 @@
         "traialTime": "3.37",
         "raceTime": "3.433",
         "st": "0.14"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 3,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.35",
-        "raceTime": "3.454",
-        "st": "0.18"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/9",
-        "raceNo": 11,
-        "raceType": "特選",
-        "order": "８着",
-        "traialTime": "3.31",
-        "raceTime": "3.578",
-        "st": "0.29"
       }
     ],
     "latest10Result": {
-      "countOf1th": 2,
-      "countOf2th": 2,
-      "countOf3th": 0,
-      "countOfOther": 6,
-      "rate2": "40.0",
-      "rate3": "40.0"
+      "countOf1th": 1,
+      "countOf2th": 1,
+      "countOf3th": 1,
+      "countOfOther": 7,
+      "rate2": "20.0",
+      "rate3": "30.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.35",
-      "raceAveTime": "3.436",
+      "traialAveTime": "3.34",
+      "raceAveTime": "3.431",
       "raceBestTime": "3.413"
     },
     "thisYearResult": {
@@ -156,35 +166,35 @@
       "advanceFinalCount": 1
     },
     "latest90Result": {
-      "runCount": 41,
+      "runCount": 35,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.37",
-        "raceAveTime": "3.455",
-        "stAve": "0.19"
+        "traialAveTime": "3.36",
+        "raceAveTime": "3.452",
+        "stAve": "0.20"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.62",
-        "raceAveTime": "3.728",
-        "stAve": "0.20"
+        "traialAveTime": "3.65",
+        "raceAveTime": "3.722",
+        "stAve": "0.18"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "18.6",
-          "winRatio": "11/59"
+          "winRate": "19.6",
+          "winRatio": "11/56"
         },
         "rate2": {
-          "winRate": "30.5",
-          "winRatio": "18/59"
+          "winRate": "30.4",
+          "winRatio": "17/56"
         },
         "rate3": {
-          "winRate": "40.7",
-          "winRatio": "24/59"
+          "winRate": "39.3",
+          "winRatio": "22/56"
         }
       },
       "wetTrack": {
@@ -203,18 +213,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　飯塚ミッドナイト　１２／４～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-04",
-        "startDate": "12/04",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

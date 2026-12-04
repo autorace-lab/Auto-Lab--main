@@ -70,7 +70,7 @@
     "totalResult": {
       "winCount": 13,
       "countOf1th": 390,
-      "countOf2th": 430,
+      "countOf2th": 431,
       "countOf3th": 406,
       "rate1": "12.3",
       "rate2": "25.8",
@@ -84,6 +84,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/4",
+        "raceNo": 9,
+        "raceType": "準々",
+        "order": "８着",
+        "traialTime": "3.32",
+        "raceTime": "3.479",
+        "st": "0.09"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/3",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.34",
+        "raceTime": "3.403",
+        "st": "0.08"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -125,48 +153,20 @@
         "traialTime": "3.37",
         "raceTime": "3.452",
         "st": "0.26"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/27",
-        "raceNo": 11,
-        "raceType": "予選",
-        "order": "７着",
-        "traialTime": "3.32",
-        "raceTime": "3.435",
-        "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/26",
-        "raceNo": 8,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.35",
-        "raceTime": "3.438",
-        "st": "0.22"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 0,
+      "countOf2th": 1,
       "countOf3th": 2,
-      "countOfOther": 7,
-      "rate2": "10.0",
-      "rate3": "30.0"
+      "countOfOther": 6,
+      "rate2": "20.0",
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
-      "raceAveTime": "3.423",
-      "raceBestTime": "3.413"
+      "raceAveTime": "3.428",
+      "raceBestTime": "3.403"
     },
     "thisYearResult": {
       "winCount": "1",
@@ -179,43 +179,43 @@
       "latestWinDate": "2026-10-07",
       "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
-        "traialAveTime": "3.35",
+        "traialAveTime": "3.34",
         "raceAveTime": "3.437",
-        "stAve": "0.22"
+        "stAve": "0.21"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.66",
-        "raceAveTime": "3.728",
-        "stAve": "0.15"
+        "traialAveTime": "3.67",
+        "raceAveTime": "3.734",
+        "stAve": "0.16"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "10.9",
-          "winRatio": "5/46"
+          "winRate": "10.4",
+          "winRatio": "5/48"
         },
         "rate2": {
-          "winRate": "32.6",
-          "winRatio": "15/46"
+          "winRate": "33.3",
+          "winRatio": "16/48"
         },
         "rate3": {
-          "winRate": "47.8",
-          "winRatio": "22/46"
+          "winRate": "47.9",
+          "winRatio": "23/48"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "30.0",
-          "winRatio": "6/20"
+          "winRate": "26.3",
+          "winRatio": "5/19"
         },
         "rate2": {
-          "winRate": "30.0",
-          "winRatio": "6/20"
+          "winRate": "26.3",
+          "winRatio": "5/19"
         },
         "rate3": {
-          "winRate": "50.0",
-          "winRatio": "10/20"
+          "winRate": "47.4",
+          "winRatio": "9/19"
         }
       }
     },
@@ -230,6 +230,18 @@
         "periodStartDate": "2026-12-13",
         "startDate": "12/13",
         "endDate": "12/15",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　１２／２４～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2026-12-24",
+        "startDate": "12/24",
+        "endDate": "12/26",
         "status": ""
       },
       {

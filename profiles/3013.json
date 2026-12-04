@@ -21,6 +21,16 @@
         "マースツー",
         "リュウガマル"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "21557",
+          "motorcycleName": "マースツー"
+        },
+        {
+          "motorcycleCode": "21698",
+          "motorcycleName": "リュウガマル"
+        }
+      ],
       "height": "175.1",
       "weight": "62.2",
       "blood": "O",
@@ -39,10 +49,10 @@
       "winCount": 1,
       "countOf1th": 289,
       "countOf2th": 293,
-      "countOf3th": 314,
+      "countOf3th": 316,
       "rate1": "13.3",
       "rate2": "26.8",
-      "rate3": "41.2"
+      "rate3": "41.3"
     },
     "characteristics": {
       "startPower": "3",
@@ -52,6 +62,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/4",
+        "raceNo": 3,
+        "raceType": "予選",
+        "order": "３着",
+        "traialTime": "3.34",
+        "raceTime": "3.441",
+        "st": "0.30"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 8,
+        "raceType": "一般",
+        "order": "３着",
+        "traialTime": "3.35",
+        "raceTime": "3.460",
+        "st": "0.15"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -93,47 +131,19 @@
         "traialTime": "3.36",
         "raceTime": "3.466",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 10,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.33",
-        "raceTime": "3.447",
-        "st": "0.16"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/3",
-        "raceNo": 6,
-        "raceType": "準決",
-        "order": "欠責",
-        "traialTime": null,
-        "raceTime": null,
-        "st": null
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 0,
-      "countOf3th": 1,
-      "countOfOther": 7,
+      "countOf3th": 2,
+      "countOfOther": 6,
       "rate2": "0.0",
-      "rate3": "11.1"
+      "rate3": "22.2"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.476",
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.473",
       "raceBestTime": "3.437"
     },
     "thisYearResult": {
@@ -141,15 +151,15 @@
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 29,
+      "runCount": 26,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.38",
-        "raceAveTime": "3.484",
-        "stAve": "0.20"
+        "traialAveTime": "3.37",
+        "raceAveTime": "3.472",
+        "stAve": "0.19"
       },
       "wetTrackTime": {
         "traialAveTime": "3.66",
@@ -160,16 +170,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "14.3",
-          "winRatio": "7/49"
+          "winRate": "12.8",
+          "winRatio": "6/47"
         },
         "rate2": {
-          "winRate": "20.4",
-          "winRatio": "10/49"
+          "winRate": "19.1",
+          "winRatio": "9/47"
         },
         "rate3": {
-          "winRate": "40.8",
-          "winRatio": "20/49"
+          "winRate": "42.6",
+          "winRatio": "20/47"
         }
       },
       "wetTrack": {
@@ -188,18 +198,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　飯塚ミッドナイト　１２／４～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-04",
-        "startDate": "12/04",
-        "endDate": "12/06",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
