@@ -48,11 +48,11 @@
     "totalResult": {
       "winCount": 5,
       "countOf1th": 340,
-      "countOf2th": 452,
+      "countOf2th": 453,
       "countOf3th": 492,
       "rate1": "10.6",
       "rate2": "24.7",
-      "rate3": "40.0"
+      "rate3": "40.1"
     },
     "characteristics": {
       "startPower": "3",
@@ -62,6 +62,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/1",
+        "raceNo": 6,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.37",
+        "raceTime": "3.463",
+        "st": "0.15"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -117,33 +131,19 @@
         "traialTime": "3.43",
         "raceTime": "3.532",
         "st": "0.09"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/23",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "７着",
-        "traialTime": "3.35",
-        "raceTime": "3.482",
-        "st": "0.06"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
-      "countOf2th": 0,
+      "countOf2th": 1,
       "countOf3th": 1,
-      "countOfOther": 7,
-      "rate2": "20.0",
-      "rate3": "30.0"
+      "countOfOther": 6,
+      "rate2": "30.0",
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.454",
+      "traialAveTime": "3.35",
+      "raceAveTime": "3.456",
       "raceBestTime": "3.415"
     },
     "thisYearResult": {
@@ -151,27 +151,27 @@
       "advanceFinalCount": 2
     },
     "latest90Result": {
-      "runCount": 45,
+      "runCount": 41,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.466",
-        "stAve": "0.14"
+        "raceAveTime": "3.465",
+        "stAve": "0.15"
       },
       "wetTrackTime": {
         "traialAveTime": "3.65",
-        "raceAveTime": "3.748",
+        "raceAveTime": "3.745",
         "stAve": "0.16"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "21.3",
-          "winRatio": "13/61"
+          "winRate": "19.7",
+          "winRatio": "12/61"
         },
         "rate2": {
           "winRate": "31.1",
@@ -184,32 +184,20 @@
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "11.8",
-          "winRatio": "2/17"
+          "winRate": "6.7",
+          "winRatio": "1/15"
         },
         "rate2": {
-          "winRate": "47.1",
-          "winRatio": "8/17"
+          "winRate": "46.7",
+          "winRatio": "7/15"
         },
         "rate3": {
-          "winRate": "58.8",
-          "winRatio": "10/17"
+          "winRate": "60.0",
+          "winRatio": "9/15"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１２／７～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-07",
-        "startDate": "12/07",
-        "endDate": "12/09",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",

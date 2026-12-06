@@ -23,8 +23,26 @@
         "クリリン",
         "ノーザン１９"
       ],
-      "height": "168.4",
-      "weight": "57.5",
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "17728",
+          "motorcycleName": "キエンザン"
+        },
+        {
+          "motorcycleCode": "19503",
+          "motorcycleName": "Ｒ・クリリン"
+        },
+        {
+          "motorcycleCode": "20778",
+          "motorcycleName": "クリリン"
+        },
+        {
+          "motorcycleCode": "20785",
+          "motorcycleName": "ノーザン１９"
+        }
+      ],
+      "height": "168.1",
+      "weight": "58.1",
       "blood": "A",
       "constellation": "双子座",
       "hobbyList": [
@@ -54,11 +72,11 @@
     ],
     "totalResult": {
       "winCount": 8,
-      "countOf1th": 156,
+      "countOf1th": 157,
       "countOf2th": 209,
       "countOf3th": 223,
-      "rate1": "9.9",
-      "rate2": "23.2",
+      "rate1": "10.0",
+      "rate2": "23.3",
       "rate3": "37.4"
     },
     "characteristics": {
@@ -69,6 +87,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "11/18",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "１着",
+        "traialTime": "3.31",
+        "raceTime": "3.407",
+        "st": "0.20"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -124,99 +156,73 @@
         "traialTime": "3.33",
         "raceTime": "3.433",
         "st": "0.22"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/10",
-        "raceNo": 6,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.36",
-        "raceTime": "3.450",
-        "st": "0.19"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 2,
       "countOf2th": 2,
       "countOf3th": 4,
-      "countOfOther": 3,
-      "rate2": "30.0",
-      "rate3": "70.0"
+      "countOfOther": 2,
+      "rate2": "40.0",
+      "rate3": "80.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
-      "raceAveTime": "3.436",
-      "raceBestTime": "3.417"
+      "raceAveTime": "3.432",
+      "raceBestTime": "3.407"
     },
     "thisYearResult": {
       "winCount": "1",
       "advanceFinalCount": 3
     },
     "latest90Result": {
-      "runCount": 43,
+      "runCount": 36,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.461",
+        "raceAveTime": "3.459",
         "stAve": "0.15"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.63",
-        "raceAveTime": "3.768",
-        "stAve": "0.13"
+        "traialAveTime": "3.66",
+        "raceAveTime": "3.763",
+        "stAve": "0.14"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "0.0",
-          "winRatio": "0/52"
+          "winRate": "2.2",
+          "winRatio": "1/46"
         },
         "rate2": {
-          "winRate": "7.7",
-          "winRatio": "4/52"
+          "winRate": "10.9",
+          "winRatio": "5/46"
         },
         "rate3": {
-          "winRate": "23.1",
-          "winRatio": "12/52"
+          "winRate": "28.3",
+          "winRatio": "13/46"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/19"
+          "winRatio": "0/18"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/19"
+          "winRatio": "0/18"
         },
         "rate3": {
-          "winRate": "26.3",
-          "winRatio": "5/19"
+          "winRate": "27.8",
+          "winRatio": "5/18"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　普通開催　１２／７～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-07",
-        "startDate": "12/07",
-        "endDate": "12/09",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -263,6 +269,30 @@
         "periodStartDate": "2027-01-07",
         "startDate": "01/07",
         "endDate": "01/11",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　１／１５～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-01-15",
+        "startDate": "01/15",
+        "endDate": "01/17",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "ＧⅠスピード王決定戦",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-01-27",
+        "startDate": "01/27",
+        "endDate": "01/31",
         "status": ""
       }
     ]

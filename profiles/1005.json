@@ -21,6 +21,16 @@
         "タンブール２",
         "ＯＶシーズ２"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19969",
+          "motorcycleName": "タンブール２"
+        },
+        {
+          "motorcycleCode": "20208",
+          "motorcycleName": "ＯＶシーズ２"
+        }
+      ],
       "height": "161.4",
       "weight": "56.3",
       "blood": "B",
@@ -88,6 +98,20 @@
         "placeCode": 2,
         "placeKey": "kawaguchi",
         "placeName": "川　口",
+        "raceDate": "11/10",
+        "raceNo": 6,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.77",
+        "raceTime": "3.839",
+        "st": "0.23"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
         "raceDate": "11/9",
         "raceNo": 3,
         "raceType": "一般",
@@ -137,20 +161,6 @@
         "traialTime": "3.45",
         "raceTime": "3.519",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "10/14",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "８着",
-        "traialTime": "3.42",
-        "raceTime": "3.552",
-        "st": "0.30"
       }
     ],
     "latest10Result": {
@@ -182,9 +192,9 @@
         "stAve": "0.22"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.83",
-        "raceAveTime": "3.921",
-        "stAve": "0.30"
+        "traialAveTime": "3.80",
+        "raceAveTime": "3.869",
+        "stAve": "0.28"
       }
     },
     "latest180Result": {
@@ -205,15 +215,15 @@
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/4"
+          "winRatio": "0/5"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/4"
+          "winRatio": "0/5"
         },
         "rate3": {
           "winRate": "0.0",
-          "winRatio": "0/4"
+          "winRatio": "0/5"
         }
       }
     },
@@ -221,13 +231,13 @@
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度川口市営　普通開催　１２／７～",
+        "title": "令和８年度川口市営　普通開催　１／１８～",
         "placeCode": 2,
         "placeKey": "kawaguchi",
         "placeName": "川　口",
-        "periodStartDate": "2026-12-07",
-        "startDate": "12/07",
-        "endDate": "12/09",
+        "periodStartDate": "2027-01-18",
+        "startDate": "01/18",
+        "endDate": "01/20",
         "status": ""
       }
     ]

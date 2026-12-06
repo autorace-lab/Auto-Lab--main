@@ -8,7 +8,7 @@
       "playerNameKana": "ミヤケ　マオ",
       "playerNameEn": "MAO　MIYAKE",
       "hometown": "香川県",
-      "age": 29,
+      "age": 30,
       "graduationCode": "36",
       "graduation": "36期",
       "birthday": "1996-12-03",
@@ -20,6 +20,16 @@
       "motorcycleList": [
         "マオペース",
         "ハニー"
+      ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "21530",
+          "motorcycleName": "マオペース"
+        },
+        {
+          "motorcycleCode": "21633",
+          "motorcycleName": "ハニー"
+        }
       ],
       "height": "154.3",
       "weight": "47.5",
@@ -39,10 +49,10 @@
       "winCount": 1,
       "countOf1th": 43,
       "countOf2th": 38,
-      "countOf3th": 36,
+      "countOf3th": 38,
       "rate1": "9.8",
-      "rate2": "18.5",
-      "rate3": "26.8"
+      "rate2": "18.4",
+      "rate3": "27.0"
     },
     "characteristics": {
       "startPower": "3",
@@ -52,6 +62,48 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/21",
+        "raceNo": 7,
+        "raceType": "選抜",
+        "order": "３着",
+        "traialTime": "3.69",
+        "raceTime": "3.700",
+        "st": "0.14"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/21",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "４着",
+        "traialTime": "3.43",
+        "raceTime": "3.518",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "11/20",
+        "raceNo": 4,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.63",
+        "raceTime": "3.644",
+        "st": "0.12"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -79,56 +131,14 @@
         "traialTime": "3.62",
         "raceTime": "3.629",
         "st": "0.13"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/14",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "４着",
-        "traialTime": "3.62",
-        "raceTime": "3.690",
-        "st": "0.16"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/13",
-        "raceNo": 8,
-        "raceType": "予選",
-        "order": "５着",
-        "traialTime": "3.37",
-        "raceTime": "3.445",
-        "st": "0.05"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/12",
-        "raceNo": 8,
-        "raceType": "予選",
-        "order": "５着",
-        "traialTime": "3.40",
-        "raceTime": "3.460",
-        "st": "0.03"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
-      "countOf2th": 3,
-      "countOf3th": 2,
+      "countOf2th": 1,
+      "countOf3th": 4,
       "countOfOther": 5,
-      "rate2": "30.0",
+      "rate2": "10.0",
       "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
@@ -141,35 +151,35 @@
       "advanceFinalCount": 5
     },
     "latest90Result": {
-      "runCount": 36,
+      "runCount": 30,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.39",
-        "raceAveTime": "3.471",
-        "stAve": "0.15"
+        "traialAveTime": "3.38",
+        "raceAveTime": "3.456",
+        "stAve": "0.17"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.68",
-        "raceAveTime": "3.725",
-        "stAve": "0.17"
+        "traialAveTime": "3.67",
+        "raceAveTime": "3.715",
+        "stAve": "0.16"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "16.4",
-          "winRatio": "10/61"
+          "winRate": "17.5",
+          "winRatio": "10/57"
         },
         "rate2": {
-          "winRate": "34.4",
-          "winRatio": "21/61"
+          "winRate": "35.1",
+          "winRatio": "20/57"
         },
         "rate3": {
-          "winRate": "49.2",
-          "winRatio": "30/61"
+          "winRate": "49.1",
+          "winRatio": "28/57"
         }
       },
       "wetTrack": {
@@ -182,24 +192,12 @@
           "winRatio": "3/17"
         },
         "rate3": {
-          "winRate": "35.3",
-          "winRatio": "6/17"
+          "winRate": "47.1",
+          "winRatio": "8/17"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１２／７～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-07",
-        "startDate": "12/07",
-        "endDate": "12/09",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -222,6 +220,42 @@
         "periodStartDate": "2027-01-03",
         "startDate": "01/03",
         "endDate": "01/06",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　普通開催　１／１８～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-01-18",
+        "startDate": "01/18",
+        "endDate": "01/20",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　普通開催　１／２４～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-01-24",
+        "startDate": "01/24",
+        "endDate": "01/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　飯塚ミッドナイト　１／２７～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-01-27",
+        "startDate": "01/27",
+        "endDate": "01/29",
         "status": ""
       }
     ]

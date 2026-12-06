@@ -23,6 +23,24 @@
         "ブラッキー",
         "ワニクン"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20280",
+          "motorcycleName": "ワオンチュー"
+        },
+        {
+          "motorcycleCode": "20281",
+          "motorcycleName": "マシンヘッド"
+        },
+        {
+          "motorcycleCode": "20789",
+          "motorcycleName": "ブラッキー"
+        },
+        {
+          "motorcycleCode": "20790",
+          "motorcycleName": "ワニクン"
+        }
+      ],
       "height": "172.6",
       "weight": "60.1",
       "blood": "B",
@@ -69,6 +87,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/10",
+        "raceNo": 7,
+        "raceType": "一般",
+        "order": "５着",
+        "traialTime": "3.68",
+        "raceTime": "3.755",
+        "st": "0.26"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -124,20 +156,6 @@
         "traialTime": "3.48",
         "raceTime": "3.548",
         "st": "0.30"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "10/18",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.44",
-        "raceTime": "3.529",
-        "st": "0.12"
       }
     ],
     "latest10Result": {
@@ -158,35 +176,35 @@
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 34,
+      "runCount": 21,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.43",
-        "raceAveTime": "3.538",
+        "raceAveTime": "3.533",
         "stAve": "0.23"
       },
       "wetTrackTime": {
         "traialAveTime": "3.70",
-        "raceAveTime": "3.783",
-        "stAve": "0.28"
+        "raceAveTime": "3.780",
+        "stAve": "0.26"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/45"
+          "winRatio": "0/38"
         },
         "rate2": {
-          "winRate": "22.2",
-          "winRatio": "10/45"
+          "winRate": "23.7",
+          "winRatio": "9/38"
         },
         "rate3": {
-          "winRate": "35.6",
-          "winRatio": "16/45"
+          "winRate": "39.5",
+          "winRatio": "15/38"
         }
       },
       "wetTrack": {
@@ -208,25 +226,49 @@
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度川口市営　普通開催　１２／７～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-07",
-        "startDate": "12/07",
-        "endDate": "12/09",
+        "title": "令和８年度浜松市営　普通開催　１２／２１～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2026-12-21",
+        "startDate": "12/21",
+        "endDate": "12/23",
         "status": ""
       },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１２／１０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
+        "title": "令和８年度浜松市営　普通開催　１／１～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-01-01",
+        "startDate": "01/01",
+        "endDate": "01/03",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　１／１５～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-01-15",
+        "startDate": "01/15",
+        "endDate": "01/17",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　普通開催　１／２４～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-01-24",
+        "startDate": "01/24",
+        "endDate": "01/26",
         "status": ""
       }
     ]
