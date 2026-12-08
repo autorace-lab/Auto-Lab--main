@@ -71,12 +71,41 @@
       "wetTrackSkill": "1",
       "course": "1"
     },
-    "latest5ResultList": [],
+    "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/8",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "４着",
+        "traialTime": "3.63",
+        "raceTime": "3.737",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/7",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.63",
+        "raceTime": "3.855",
+        "st": "0.18"
+      }
+    ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 0,
       "countOf3th": 0,
-      "countOfOther": 0,
+      "countOfOther": 2,
       "rate2": "0.0",
       "rate3": "0.0"
     },
@@ -90,7 +119,7 @@
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 0,
+      "runCount": 2,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
@@ -101,9 +130,9 @@
         "stAve": null
       },
       "wetTrackTime": {
-        "traialAveTime": "0.00",
-        "raceAveTime": "0.000",
-        "stAve": null
+        "traialAveTime": "3.63",
+        "raceAveTime": "3.796",
+        "stAve": "0.18"
       }
     },
     "latest180Result": {
@@ -124,15 +153,15 @@
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/0"
+          "winRatio": "0/2"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/0"
+          "winRatio": "0/2"
         },
         "rate3": {
           "winRate": "0.0",
-          "winRatio": "0/0"
+          "winRatio": "0/2"
         }
       }
     },

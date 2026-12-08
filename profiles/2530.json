@@ -72,11 +72,11 @@
     ],
     "totalResult": {
       "winCount": 8,
-      "countOf1th": 458,
+      "countOf1th": 459,
       "countOf2th": 424,
-      "countOf3th": 418,
+      "countOf3th": 419,
       "rate1": "13.3",
-      "rate2": "25.6",
+      "rate2": "25.7",
       "rate3": "37.8"
     },
     "characteristics": {
@@ -87,6 +87,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/8",
+        "raceNo": 12,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.35",
+        "raceTime": "3.419",
+        "st": "0.06"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/7",
+        "raceNo": 1,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.73",
+        "raceTime": "3.785",
+        "st": "0.14"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -128,39 +156,11 @@
         "traialTime": "3.34",
         "raceTime": "3.422",
         "st": "0.07"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/30",
-        "raceNo": 5,
-        "raceType": "予選",
-        "order": "５着",
-        "traialTime": "3.34",
-        "raceTime": "3.435",
-        "st": "0.20"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/25",
-        "raceNo": 7,
-        "raceType": "特選",
-        "order": "２着",
-        "traialTime": "3.36",
-        "raceTime": "3.397",
-        "st": "0.01"
       }
     ],
     "latest10Result": {
-      "countOf1th": 2,
-      "countOf2th": 3,
+      "countOf1th": 3,
+      "countOf2th": 2,
       "countOf3th": 2,
       "countOfOther": 3,
       "rate2": "50.0",
@@ -188,37 +188,37 @@
       },
       "wetTrackTime": {
         "traialAveTime": "3.72",
-        "raceAveTime": "3.773",
+        "raceAveTime": "3.775",
         "stAve": "0.13"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "10.2",
-          "winRatio": "5/49"
+          "winRate": "10.6",
+          "winRatio": "5/47"
         },
         "rate2": {
-          "winRate": "22.4",
-          "winRatio": "11/49"
+          "winRate": "21.3",
+          "winRatio": "10/47"
         },
         "rate3": {
-          "winRate": "38.8",
-          "winRatio": "19/49"
+          "winRate": "38.3",
+          "winRatio": "18/47"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "0.0",
-          "winRatio": "0/11"
+          "winRate": "8.3",
+          "winRatio": "1/12"
         },
         "rate2": {
-          "winRate": "18.2",
-          "winRatio": "2/11"
+          "winRate": "25.0",
+          "winRatio": "3/12"
         },
         "rate3": {
-          "winRate": "27.3",
-          "winRatio": "3/11"
+          "winRate": "33.3",
+          "winRatio": "4/12"
         }
       }
     },
