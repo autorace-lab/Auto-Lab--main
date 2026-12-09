@@ -21,6 +21,7 @@
         "ノリックＷ３１",
         "ノリックＮ８１",
         "ノリックＰ４０",
+        "ノリックＪ４７",
         "Ｎエストレーラ"
       ],
       "motorcycleInfo": [
@@ -35,6 +36,10 @@
         {
           "motorcycleCode": "21627",
           "motorcycleName": "ノリックＰ４０"
+        },
+        {
+          "motorcycleCode": "21786",
+          "motorcycleName": "ノリックＪ４７"
         },
         {
           "motorcycleCode": " 6280",
@@ -62,7 +67,7 @@
       "countOf3th": 179,
       "rate1": "18.8",
       "rate2": "35.2",
-      "rate3": "52.4"
+      "rate3": "52.3"
     },
     "characteristics": {
       "startPower": "4",
@@ -72,6 +77,20 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/9",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "６着",
+        "traialTime": "3.78",
+        "raceTime": "3.782",
+        "st": "0.15"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -127,20 +146,6 @@
         "traialTime": "3.62",
         "raceTime": "3.686",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/23",
-        "raceNo": 3,
-        "raceType": "予選",
-        "order": "５着",
-        "traialTime": "3.34",
-        "raceTime": "3.410",
-        "st": "0.23"
       }
     ],
     "latest10Result": {
@@ -161,7 +166,7 @@
       "advanceFinalCount": 3
     },
     "latest90Result": {
-      "runCount": 34,
+      "runCount": 35,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
@@ -172,8 +177,8 @@
         "stAve": "0.14"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.63",
-        "raceAveTime": "3.667",
+        "traialAveTime": "3.64",
+        "raceAveTime": "3.678",
         "stAve": "0.14"
       }
     },
@@ -194,32 +199,20 @@
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "29.4",
-          "winRatio": "5/17"
+          "winRate": "27.8",
+          "winRatio": "5/18"
         },
         "rate2": {
-          "winRate": "35.3",
-          "winRatio": "6/17"
+          "winRate": "33.3",
+          "winRatio": "6/18"
         },
         "rate3": {
-          "winRate": "70.6",
-          "winRatio": "12/17"
+          "winRate": "66.7",
+          "winRatio": "12/18"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１２／１０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -242,6 +235,18 @@
         "periodStartDate": "2026-12-27",
         "startDate": "12/27",
         "endDate": "12/31",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　普通開催　１／２～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-01-02",
+        "startDate": "01/02",
+        "endDate": "01/04",
         "status": ""
       },
       {

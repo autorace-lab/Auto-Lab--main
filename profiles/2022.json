@@ -53,7 +53,7 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 468,
-      "countOf2th": 513,
+      "countOf2th": 514,
       "countOf3th": 498,
       "rate1": "11.0",
       "rate2": "23.1",
@@ -67,6 +67,20 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/3",
+        "raceNo": 5,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.41",
+        "raceTime": "3.481",
+        "st": "0.24"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -122,33 +136,19 @@
         "traialTime": "3.39",
         "raceTime": "3.468",
         "st": "0.28"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/24",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "４着",
-        "traialTime": "3.79",
-        "raceTime": "3.855",
-        "st": "0.24"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
-      "countOf2th": 0,
+      "countOf2th": 1,
       "countOf3th": 0,
-      "countOfOther": 10,
-      "rate2": "0.0",
-      "rate3": "0.0"
+      "countOfOther": 9,
+      "rate2": "10.0",
+      "rate3": "10.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.41",
-      "raceAveTime": "3.485",
+      "raceAveTime": "3.484",
       "raceBestTime": "3.461"
     },
     "thisYearResult": {
@@ -156,19 +156,19 @@
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 31,
+      "runCount": 29,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.42",
-        "raceAveTime": "3.496",
-        "stAve": "0.25"
+        "raceAveTime": "3.495",
+        "stAve": "0.24"
       },
       "wetTrackTime": {
         "traialAveTime": "3.83",
-        "raceAveTime": "3.899",
+        "raceAveTime": "3.900",
         "stAve": "0.27"
       }
     },
@@ -179,12 +179,12 @@
           "winRatio": "4/42"
         },
         "rate2": {
-          "winRate": "16.7",
-          "winRatio": "7/42"
+          "winRate": "19.0",
+          "winRatio": "8/42"
         },
         "rate3": {
-          "winRate": "31.0",
-          "winRatio": "13/42"
+          "winRate": "33.3",
+          "winRatio": "14/42"
         }
       },
       "wetTrack": {
@@ -203,18 +203,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１２／１０～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

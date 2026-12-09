@@ -22,6 +22,20 @@
         "サーガ０１",
         "ファウスト０２"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19543",
+          "motorcycleName": "メビウス１"
+        },
+        {
+          "motorcycleCode": "20971",
+          "motorcycleName": "サーガ０１"
+        },
+        {
+          "motorcycleCode": "21505",
+          "motorcycleName": "ファウスト０２"
+        }
+      ],
       "height": "166.9",
       "weight": "66.3",
       "blood": "O",
@@ -55,7 +69,7 @@
       "winCount": 8,
       "countOf1th": 498,
       "countOf2th": 588,
-      "countOf3th": 559,
+      "countOf3th": 560,
       "rate1": "11.5",
       "rate2": "25.1",
       "rate3": "38.0"
@@ -68,6 +82,20 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "３着",
+        "traialTime": "3.39",
+        "raceTime": "3.474",
+        "st": "0.16"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -123,20 +151,6 @@
         "traialTime": "3.41",
         "raceTime": "3.481",
         "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/13",
-        "raceNo": 7,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.41",
-        "raceTime": "3.487",
-        "st": "0.18"
       }
     ],
     "latest10Result": {
@@ -149,57 +163,57 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.42",
-      "raceAveTime": "3.507",
-      "raceBestTime": "3.481"
+      "raceAveTime": "3.504",
+      "raceBestTime": "3.474"
     },
     "thisYearResult": {
       "winCount": "0",
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 40,
+      "runCount": 33,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.44",
-        "raceAveTime": "3.521",
+        "traialAveTime": "3.43",
+        "raceAveTime": "3.515",
         "stAve": "0.17"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.75",
-        "raceAveTime": "3.812",
+        "traialAveTime": "3.74",
+        "raceAveTime": "3.794",
         "stAve": "0.15"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "5.3",
-          "winRatio": "3/57"
+          "winRate": "5.7",
+          "winRatio": "3/53"
         },
         "rate2": {
-          "winRate": "14.0",
-          "winRatio": "8/57"
+          "winRate": "15.1",
+          "winRatio": "8/53"
         },
         "rate3": {
-          "winRate": "29.8",
-          "winRatio": "17/57"
+          "winRate": "32.1",
+          "winRatio": "17/53"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/15"
+          "winRatio": "0/14"
         },
         "rate2": {
-          "winRate": "20.0",
-          "winRatio": "3/15"
+          "winRate": "21.4",
+          "winRatio": "3/14"
         },
         "rate3": {
-          "winRate": "20.0",
-          "winRatio": "3/15"
+          "winRate": "21.4",
+          "winRatio": "3/14"
         }
       }
     },
@@ -207,13 +221,13 @@
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　普通開催　１２／１０～",
+        "title": "令和８年度飯塚市営　飯塚ミッドナイト　１２／１３～",
         "placeCode": 5,
         "placeKey": "iizuka",
         "placeName": "飯　塚",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
+        "periodStartDate": "2026-12-13",
+        "startDate": "12/13",
+        "endDate": "12/15",
         "status": ""
       },
       {

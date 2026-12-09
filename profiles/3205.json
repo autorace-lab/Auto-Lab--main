@@ -8,7 +8,7 @@
       "playerNameKana": "サトウ　ユウジ",
       "playerNameEn": "YUJI　SATO",
       "hometown": "福岡県",
-      "age": 41,
+      "age": 42,
       "graduationCode": "32",
       "graduation": "32期",
       "birthday": "1984-12-04",
@@ -56,7 +56,7 @@
       "countOf2th": 272,
       "countOf3th": 311,
       "rate1": "9.7",
-      "rate2": "24.6",
+      "rate2": "24.5",
       "rate3": "41.5"
     },
     "characteristics": {
@@ -67,6 +67,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/29",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "５着",
+        "traialTime": "3.33",
+        "raceTime": "3.416",
+        "st": "0.06"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -122,29 +136,15 @@
         "traialTime": "3.34",
         "raceTime": "3.443",
         "st": "0.20"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/24",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.36",
-        "raceTime": "3.444",
-        "st": "0.17"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 0,
       "countOf2th": 3,
       "countOf3th": 2,
-      "countOfOther": 4,
-      "rate2": "40.0",
-      "rate3": "60.0"
+      "countOfOther": 5,
+      "rate2": "30.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.35",
@@ -156,65 +156,53 @@
       "advanceFinalCount": 6
     },
     "latest90Result": {
-      "runCount": 41,
-      "advanceFinalCount": 2,
+      "runCount": 37,
+      "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.36",
-        "raceAveTime": "3.460",
+        "raceAveTime": "3.461",
         "stAve": "0.17"
       },
       "wetTrackTime": {
         "traialAveTime": "3.68",
-        "raceAveTime": "3.751",
+        "raceAveTime": "3.754",
         "stAve": "0.21"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "10.7",
-          "winRatio": "6/56"
+          "winRate": "9.3",
+          "winRatio": "5/54"
         },
         "rate2": {
-          "winRate": "26.8",
-          "winRatio": "15/56"
+          "winRate": "24.1",
+          "winRatio": "13/54"
         },
         "rate3": {
-          "winRate": "50.0",
-          "winRatio": "28/56"
+          "winRate": "48.1",
+          "winRatio": "26/54"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "14.3",
-          "winRatio": "2/14"
+          "winRate": "8.3",
+          "winRatio": "1/12"
         },
         "rate2": {
-          "winRate": "35.7",
-          "winRatio": "5/14"
+          "winRate": "33.3",
+          "winRatio": "4/12"
         },
         "rate3": {
-          "winRate": "64.3",
-          "winRatio": "9/14"
+          "winRate": "58.3",
+          "winRatio": "7/12"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　普通開催　１２／１０～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

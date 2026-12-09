@@ -42,11 +42,11 @@
     "winTitleList": [],
     "totalResult": {
       "winCount": 5,
-      "countOf1th": 249,
+      "countOf1th": 250,
       "countOf2th": 248,
       "countOf3th": 233,
       "rate1": "13.7",
-      "rate2": "27.2",
+      "rate2": "27.3",
       "rate3": "40.0"
     },
     "characteristics": {
@@ -57,6 +57,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/6",
+        "raceNo": 8,
+        "raceType": "優勝",
+        "order": "反因",
+        "traialTime": "3.54",
+        "raceTime": null,
+        "st": "0.06"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/5",
+        "raceNo": 7,
+        "raceType": "準決",
+        "order": "１着",
+        "traialTime": "3.33",
+        "raceTime": "3.446",
+        "st": "0.16"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -98,43 +126,15 @@
         "traialTime": "3.32",
         "raceTime": "3.405",
         "st": "0.14"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/21",
-        "raceNo": 6,
-        "raceType": "準々",
-        "order": "４着",
-        "traialTime": "3.36",
-        "raceTime": "3.423",
-        "st": "0.06"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/20",
-        "raceNo": 10,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.35",
-        "raceTime": "3.449",
-        "st": "0.15"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 2,
       "countOf2th": 0,
       "countOf3th": 0,
-      "countOfOther": 9,
-      "rate2": "10.0",
-      "rate3": "10.0"
+      "countOfOther": 7,
+      "rate2": "20.0",
+      "rate3": "20.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
@@ -143,17 +143,17 @@
     },
     "thisYearResult": {
       "winCount": "1",
-      "advanceFinalCount": 8
+      "advanceFinalCount": 9
     },
     "latest90Result": {
       "runCount": 37,
-      "advanceFinalCount": 0,
+      "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.34",
-        "raceAveTime": "3.447",
+        "raceAveTime": "3.446",
         "stAve": "0.13"
       },
       "wetTrackTime": {
@@ -183,28 +183,16 @@
           "winRatio": "1/14"
         },
         "rate2": {
-          "winRate": "42.9",
-          "winRatio": "6/14"
+          "winRate": "35.7",
+          "winRatio": "5/14"
         },
         "rate3": {
-          "winRate": "42.9",
-          "winRatio": "6/14"
+          "winRate": "35.7",
+          "winRatio": "5/14"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　普通開催　１２／１０～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

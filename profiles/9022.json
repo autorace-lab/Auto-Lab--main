@@ -64,10 +64,10 @@
       "winCount": 2,
       "countOf1th": 102,
       "countOf2th": 100,
-      "countOf3th": 69,
+      "countOf3th": 70,
       "rate1": "17.7",
-      "rate2": "35.1",
-      "rate3": "47.0"
+      "rate2": "35.0",
+      "rate3": "47.1"
     },
     "characteristics": {
       "startPower": "4",
@@ -77,6 +77,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/3",
+        "raceNo": 5,
+        "raceType": "一般",
+        "order": "３着",
+        "traialTime": "3.36",
+        "raceTime": "3.436",
+        "st": "0.19"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -132,33 +146,19 @@
         "traialTime": "3.33",
         "raceTime": "3.401",
         "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "11/24",
-        "raceNo": 5,
-        "raceType": "準決",
-        "order": "７着",
-        "traialTime": "3.82",
-        "raceTime": "3.910",
-        "st": "0.08"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
       "countOf2th": 0,
-      "countOf3th": 1,
-      "countOfOther": 6,
+      "countOf3th": 2,
+      "countOfOther": 5,
       "rate2": "20.0",
-      "rate3": "30.0"
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.425",
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.422",
       "raceBestTime": "3.401"
     },
     "thisYearResult": {
@@ -166,35 +166,35 @@
       "advanceFinalCount": 6
     },
     "latest90Result": {
-      "runCount": 29,
+      "runCount": 27,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.35",
-        "raceAveTime": "3.434",
-        "stAve": "0.12"
+        "traialAveTime": "3.34",
+        "raceAveTime": "3.433",
+        "stAve": "0.13"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.76",
-        "raceAveTime": "3.864",
-        "stAve": "0.14"
+        "traialAveTime": "3.74",
+        "raceAveTime": "3.826",
+        "stAve": "0.12"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "32.6",
-          "winRatio": "15/46"
+          "winRate": "33.3",
+          "winRatio": "15/45"
         },
         "rate2": {
-          "winRate": "54.3",
-          "winRatio": "25/46"
+          "winRate": "53.3",
+          "winRatio": "24/45"
         },
         "rate3": {
-          "winRate": "67.4",
-          "winRatio": "31/46"
+          "winRate": "68.9",
+          "winRatio": "31/45"
         }
       },
       "wetTrack": {

@@ -21,6 +21,16 @@
         "ＤＦ・タートル",
         "ＶＥＲタートル"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20200",
+          "motorcycleName": "ＤＦ・タートル"
+        },
+        {
+          "motorcycleCode": "20646",
+          "motorcycleName": "ＶＥＲタートル"
+        }
+      ],
       "height": "163.0",
       "weight": "60.5",
       "blood": "B",
@@ -73,6 +83,34 @@
         "placeCode": 5,
         "placeKey": "iizuka",
         "placeName": "飯　塚",
+        "raceDate": "11/26",
+        "raceNo": 9,
+        "raceType": "特一",
+        "order": "４着",
+        "traialTime": "3.38",
+        "raceTime": "3.482",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "11/25",
+        "raceNo": 9,
+        "raceType": "準決",
+        "order": "８着",
+        "traialTime": "3.38",
+        "raceTime": "3.497",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
         "raceDate": "11/24",
         "raceNo": 2,
         "raceType": "予選",
@@ -108,34 +146,6 @@
         "traialTime": "3.69",
         "raceTime": "3.796",
         "st": "0.26"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/16",
-        "raceNo": 4,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.42",
-        "raceTime": "3.469",
-        "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/9",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "７着",
-        "traialTime": "3.50",
-        "raceTime": "3.633",
-        "st": "0.24"
       }
     ],
     "latest10Result": {
@@ -147,24 +157,24 @@
       "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.42",
-      "raceAveTime": "3.520",
-      "raceBestTime": "3.500"
+      "traialAveTime": "3.41",
+      "raceAveTime": "3.515",
+      "raceBestTime": "3.482"
     },
     "thisYearResult": {
       "winCount": "0",
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 29,
+      "runCount": 26,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.42",
-        "raceAveTime": "3.519",
-        "stAve": "0.16"
+        "traialAveTime": "3.41",
+        "raceAveTime": "3.515",
+        "stAve": "0.17"
       },
       "wetTrackTime": {
         "traialAveTime": "3.65",
@@ -203,18 +213,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　普通開催　１２／１０～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-10",
-        "startDate": "12/10",
-        "endDate": "12/12",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
