@@ -22,8 +22,7 @@
         "ジキルＳ",
         "ジキルＲ",
         "サイファーＳ",
-        "サイファーＲ",
-        "Ｒレイジ"
+        "サイファーＲ"
       ],
       "motorcycleInfo": [
         {
@@ -45,10 +44,6 @@
         {
           "motorcycleCode": "20729",
           "motorcycleName": "サイファーＲ"
-        },
-        {
-          "motorcycleCode": "21348",
-          "motorcycleName": "Ｒレイジ"
         }
       ],
       "height": "160.0",
@@ -67,10 +62,10 @@
     "winTitleList": [],
     "totalResult": {
       "winCount": 20,
-      "countOf1th": 762,
-      "countOf2th": 757,
+      "countOf1th": 763,
+      "countOf2th": 758,
       "countOf3th": 602,
-      "rate1": "18.5",
+      "rate1": "18.6",
       "rate2": "37.0",
       "rate3": "51.6"
     },
@@ -82,6 +77,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/11",
+        "raceNo": 6,
+        "raceType": "準決",
+        "order": "２着",
+        "traialTime": "3.34",
+        "raceTime": "3.403",
+        "st": "0.11"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/10",
+        "raceNo": 2,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.74",
+        "raceTime": "3.790",
+        "st": "0.26"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -123,34 +146,6 @@
         "traialTime": "3.76",
         "raceTime": "3.834",
         "st": "0.36"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/3",
-        "raceNo": 7,
-        "raceType": "特選",
-        "order": "７着",
-        "traialTime": "3.35",
-        "raceTime": "3.468",
-        "st": "0.28"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/2",
-        "raceNo": 6,
-        "raceType": "準決",
-        "order": "４着",
-        "traialTime": "3.31",
-        "raceTime": "3.385",
-        "st": "0.01"
       }
     ],
     "latest10Result": {
@@ -163,57 +158,57 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.33",
-      "raceAveTime": "3.407",
+      "raceAveTime": "3.404",
       "raceBestTime": "3.372"
     },
     "thisYearResult": {
       "winCount": "0",
-      "advanceFinalCount": 7
+      "advanceFinalCount": 8
     },
     "latest90Result": {
-      "runCount": 40,
+      "runCount": 42,
       "advanceFinalCount": 3,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.435",
+        "raceAveTime": "3.434",
         "stAve": "0.15"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.67",
-        "raceAveTime": "3.742",
-        "stAve": "0.14"
+        "traialAveTime": "3.68",
+        "raceAveTime": "3.746",
+        "stAve": "0.15"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "17.0",
-          "winRatio": "9/53"
+          "winRate": "17.3",
+          "winRatio": "9/52"
         },
         "rate2": {
-          "winRate": "34.0",
-          "winRatio": "18/53"
+          "winRate": "36.5",
+          "winRatio": "19/52"
         },
         "rate3": {
-          "winRate": "50.9",
-          "winRatio": "27/53"
+          "winRate": "53.8",
+          "winRatio": "28/52"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "6.7",
-          "winRatio": "1/15"
+          "winRate": "12.5",
+          "winRatio": "2/16"
         },
         "rate2": {
-          "winRate": "26.7",
-          "winRatio": "4/15"
+          "winRate": "31.3",
+          "winRatio": "5/16"
         },
         "rate3": {
-          "winRate": "46.7",
-          "winRatio": "7/15"
+          "winRate": "50.0",
+          "winRatio": "8/16"
         }
       }
     },

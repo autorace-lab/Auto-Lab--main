@@ -42,12 +42,12 @@
     "winTitleList": [],
     "totalResult": {
       "winCount": 1,
-      "countOf1th": 82,
+      "countOf1th": 83,
       "countOf2th": 61,
-      "countOf3th": 72,
-      "rate1": "11.9",
-      "rate2": "20.8",
-      "rate3": "31.3"
+      "countOf3th": 73,
+      "rate1": "12.0",
+      "rate2": "20.9",
+      "rate3": "31.4"
     },
     "characteristics": {
       "startPower": "3",
@@ -57,6 +57,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/11",
+        "raceNo": 5,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.37",
+        "raceTime": "3.455",
+        "st": "0.10"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/10",
+        "raceNo": 1,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.74",
+        "raceTime": "3.840",
+        "st": "0.15"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -98,47 +126,19 @@
         "traialTime": "3.79",
         "raceTime": "3.894",
         "st": "0.11"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/3",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.34",
-        "raceTime": "3.433",
-        "st": "0.11"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/2",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "３着",
-        "traialTime": "3.36",
-        "raceTime": "3.439",
-        "st": "0.10"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
+      "countOf1th": 2,
       "countOf2th": 1,
-      "countOf3th": 2,
-      "countOfOther": 5,
-      "rate2": "22.2",
-      "rate3": "44.4"
+      "countOf3th": 3,
+      "countOfOther": 3,
+      "rate2": "33.3",
+      "rate3": "66.7"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.39",
-      "raceAveTime": "3.472",
+      "raceAveTime": "3.468",
       "raceBestTime": "3.433"
     },
     "thisYearResult": {
@@ -146,49 +146,49 @@
       "advanceFinalCount": 2
     },
     "latest90Result": {
-      "runCount": 29,
+      "runCount": 31,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.40",
-        "raceAveTime": "3.477",
+        "raceAveTime": "3.475",
         "stAve": "0.11"
       },
       "wetTrackTime": {
         "traialAveTime": "3.79",
-        "raceAveTime": "3.878",
-        "stAve": "0.11"
+        "raceAveTime": "3.874",
+        "stAve": "0.12"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "8.3",
-          "winRatio": "3/36"
+          "winRate": "8.1",
+          "winRatio": "3/37"
         },
         "rate2": {
-          "winRate": "13.9",
-          "winRatio": "5/36"
+          "winRate": "13.5",
+          "winRatio": "5/37"
         },
         "rate3": {
-          "winRate": "22.2",
-          "winRatio": "8/36"
+          "winRate": "24.3",
+          "winRatio": "9/37"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "0.0",
-          "winRatio": "0/13"
+          "winRate": "7.1",
+          "winRatio": "1/14"
         },
         "rate2": {
-          "winRate": "0.0",
-          "winRatio": "0/13"
+          "winRate": "7.1",
+          "winRatio": "1/14"
         },
         "rate3": {
-          "winRate": "0.0",
-          "winRatio": "0/13"
+          "winRate": "7.1",
+          "winRatio": "1/14"
         }
       }
     },

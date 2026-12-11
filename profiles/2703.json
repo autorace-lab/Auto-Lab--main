@@ -228,11 +228,11 @@
     ],
     "totalResult": {
       "winCount": 79,
-      "countOf1th": 1103,
+      "countOf1th": 1106,
       "countOf2th": 640,
       "countOf3th": 500,
       "rate1": "32.7",
-      "rate2": "51.6",
+      "rate2": "51.7",
       "rate3": "66.5"
     },
     "characteristics": {
@@ -243,6 +243,48 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/11",
+        "raceNo": 12,
+        "raceType": "準決",
+        "order": "１着",
+        "traialTime": "3.29",
+        "raceTime": "3.389",
+        "st": "0.07"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/10",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.62",
+        "raceTime": "3.691",
+        "st": "0.20"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/10",
+        "raceNo": 2,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.45",
+        "raceTime": "3.500",
+        "st": "0.14"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -270,111 +312,69 @@
         "traialTime": "3.32",
         "raceTime": "3.408",
         "st": "0.08"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/21",
-        "raceNo": 7,
-        "raceType": "準々",
-        "order": "１着",
-        "traialTime": "3.31",
-        "raceTime": "3.404",
-        "st": "0.17"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/20",
-        "raceNo": 3,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.32",
-        "raceTime": "3.428",
-        "st": "0.15"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 11,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.35",
-        "raceTime": "3.423",
-        "st": "0.17"
       }
     ],
     "latest10Result": {
-      "countOf1th": 3,
-      "countOf2th": 4,
+      "countOf1th": 5,
+      "countOf2th": 3,
       "countOf3th": 0,
-      "countOfOther": 3,
-      "rate2": "70.0",
-      "rate3": "70.0"
+      "countOfOther": 2,
+      "rate2": "80.0",
+      "rate3": "80.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.32",
-      "raceAveTime": "3.411",
+      "raceAveTime": "3.409",
       "raceBestTime": "3.374"
     },
     "thisYearResult": {
       "winCount": "3",
-      "advanceFinalCount": 14
+      "advanceFinalCount": 15
     },
     "latest90Result": {
-      "runCount": 32,
-      "advanceFinalCount": 6,
-      "winCount": 2,
+      "runCount": 33,
+      "advanceFinalCount": 5,
+      "winCount": 1,
       "latestWinDate": "2026-11-09",
       "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
         "traialAveTime": "3.32",
-        "raceAveTime": "3.414",
+        "raceAveTime": "3.411",
         "stAve": "0.15"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.60",
-        "raceAveTime": "3.653",
-        "stAve": "0.10"
+        "traialAveTime": "3.59",
+        "raceAveTime": "3.639",
+        "stAve": "0.12"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "35.7",
-          "winRatio": "15/42"
+          "winRate": "37.2",
+          "winRatio": "16/43"
         },
         "rate2": {
-          "winRate": "59.5",
-          "winRatio": "25/42"
+          "winRate": "60.5",
+          "winRatio": "26/43"
         },
         "rate3": {
-          "winRate": "64.3",
-          "winRatio": "27/42"
+          "winRate": "65.1",
+          "winRatio": "28/43"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "62.5",
-          "winRatio": "5/8"
+          "winRate": "70.0",
+          "winRatio": "7/10"
         },
         "rate2": {
-          "winRate": "87.5",
-          "winRatio": "7/8"
+          "winRate": "90.0",
+          "winRatio": "9/10"
         },
         "rate3": {
-          "winRate": "87.5",
-          "winRatio": "7/8"
+          "winRate": "90.0",
+          "winRatio": "9/10"
         }
       }
     },
