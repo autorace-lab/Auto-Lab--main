@@ -87,7 +87,7 @@
       "countOf2th": 153,
       "countOf3th": 167,
       "rate1": "22.8",
-      "rate2": "35.1",
+      "rate2": "35.0",
       "rate3": "48.4"
     },
     "characteristics": {
@@ -98,6 +98,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/13",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "５着",
+        "traialTime": "3.74",
+        "raceTime": "3.752",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/12",
+        "raceNo": 2,
+        "raceType": "一般",
+        "order": "６着",
+        "traialTime": "3.37",
+        "raceTime": "3.449",
+        "st": "0.15"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -139,48 +167,20 @@
         "traialTime": "3.36",
         "raceTime": "3.438",
         "st": "0.22"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/28",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "欠車",
-        "traialTime": null,
-        "raceTime": null,
-        "st": null
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/27",
-        "raceNo": 2,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.63",
-        "raceTime": "3.687",
-        "st": "0.11"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
-      "countOf2th": 2,
+      "countOf2th": 1,
       "countOf3th": 0,
-      "countOfOther": 7,
-      "rate2": "22.2",
-      "rate3": "22.2"
+      "countOfOther": 8,
+      "rate2": "11.1",
+      "rate3": "11.1"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.36",
-      "raceAveTime": "3.451",
-      "raceBestTime": "3.395"
+      "raceAveTime": "3.456",
+      "raceBestTime": "3.429"
     },
     "thisYearResult": {
       "winCount": "0",
@@ -195,57 +195,45 @@
       "goodTrackTime": {
         "traialAveTime": "3.35",
         "raceAveTime": "3.440",
-        "stAve": "0.12"
+        "stAve": "0.13"
       },
       "wetTrackTime": {
         "traialAveTime": "3.68",
-        "raceAveTime": "3.708",
-        "stAve": "0.13"
+        "raceAveTime": "3.714",
+        "stAve": "0.12"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "25.0",
-          "winRatio": "13/52"
+          "winRate": "24.5",
+          "winRatio": "13/53"
         },
         "rate2": {
-          "winRate": "46.2",
-          "winRatio": "24/52"
+          "winRate": "45.3",
+          "winRatio": "24/53"
         },
         "rate3": {
-          "winRate": "61.5",
-          "winRatio": "32/52"
+          "winRate": "60.4",
+          "winRatio": "32/53"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/11"
+          "winRatio": "0/12"
         },
         "rate2": {
-          "winRate": "18.2",
-          "winRatio": "2/11"
+          "winRate": "16.7",
+          "winRatio": "2/12"
         },
         "rate3": {
-          "winRate": "27.3",
-          "winRatio": "3/11"
+          "winRate": "25.0",
+          "winRatio": "3/12"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　飯塚ミッドナイト　１２／１３～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-13",
-        "startDate": "12/13",
-        "endDate": "12/15",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

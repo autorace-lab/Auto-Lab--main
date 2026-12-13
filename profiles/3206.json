@@ -8,7 +8,7 @@
       "playerNameKana": "スズキ　ケイイチロウ",
       "playerNameEn": "KEIICHIRO　SUZUKI",
       "hometown": "東京都",
-      "age": 31,
+      "age": 32,
       "graduationCode": "32",
       "graduation": "32期",
       "birthday": "1994-11-30",
@@ -23,6 +23,28 @@
         "カルマＳ５Ｋ",
         "カルマ",
         "カルマ３５１"
+      ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "19285",
+          "motorcycleName": "カルマ３Ｋ"
+        },
+        {
+          "motorcycleCode": "19493",
+          "motorcycleName": "カルマＳ４Ｋ"
+        },
+        {
+          "motorcycleCode": "19985",
+          "motorcycleName": "カルマＳ５Ｋ"
+        },
+        {
+          "motorcycleCode": "20146",
+          "motorcycleName": "カルマ"
+        },
+        {
+          "motorcycleCode": " 6198",
+          "motorcycleName": "カルマ３５１"
+        }
       ],
       "height": "160.6",
       "weight": "50.4",
@@ -234,7 +256,7 @@
     ],
     "totalResult": {
       "winCount": 93,
-      "countOf1th": 1045,
+      "countOf1th": 1046,
       "countOf2th": 308,
       "countOf3th": 170,
       "rate1": "58.6",
@@ -249,6 +271,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/13",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.26",
+        "raceTime": "3.350",
+        "st": "0.08"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 8,
+        "raceType": "一般",
+        "order": "欠責",
+        "traialTime": null,
+        "raceTime": null,
+        "st": null
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -290,43 +340,15 @@
         "traialTime": "3.28",
         "raceTime": "3.393",
         "st": "0.20"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.28",
-        "raceTime": "3.391",
-        "st": "0.12"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 12,
-        "raceType": "優勝",
-        "order": "４着",
-        "traialTime": "3.44",
-        "raceTime": "3.450",
-        "st": "0.09"
       }
     ],
     "latest10Result": {
       "countOf1th": 6,
-      "countOf2th": 2,
+      "countOf2th": 1,
       "countOf3th": 0,
       "countOfOther": 1,
-      "rate2": "80.0",
-      "rate3": "80.0"
+      "rate2": "77.8",
+      "rate3": "77.8"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.28",
@@ -338,35 +360,35 @@
       "advanceFinalCount": 24
     },
     "latest90Result": {
-      "runCount": 36,
-      "advanceFinalCount": 8,
+      "runCount": 29,
+      "advanceFinalCount": 6,
       "winCount": 1,
       "latestWinDate": "2026-09-15",
       "latestWinPlace": "浜　松",
       "goodTrackTime": {
         "traialAveTime": "3.30",
-        "raceAveTime": "3.394",
+        "raceAveTime": "3.393",
         "stAve": "0.11"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.57",
-        "raceAveTime": "3.658",
+        "traialAveTime": "3.55",
+        "raceAveTime": "3.645",
         "stAve": "0.10"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "70.2",
-          "winRatio": "33/47"
+          "winRate": "71.1",
+          "winRatio": "27/38"
         },
         "rate2": {
-          "winRate": "87.2",
-          "winRatio": "41/47"
+          "winRate": "89.5",
+          "winRatio": "34/38"
         },
         "rate3": {
-          "winRate": "93.6",
-          "winRatio": "44/47"
+          "winRate": "92.1",
+          "winRatio": "35/38"
         }
       },
       "wetTrack": {
@@ -385,18 +407,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度伊勢崎市営　普通開催　１２／１３～",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-13",
-        "startDate": "12/13",
-        "endDate": "12/15",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
