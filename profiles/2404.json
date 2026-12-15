@@ -221,6 +221,34 @@
         "placeCode": 3,
         "placeKey": "isesaki",
         "placeName": "伊勢崎",
+        "raceDate": "12/6",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "８着",
+        "traialTime": "3.34",
+        "raceTime": "3.463",
+        "st": "0.16"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/5",
+        "raceNo": 9,
+        "raceType": "準決",
+        "order": "４着",
+        "traialTime": "3.30",
+        "raceTime": "3.386",
+        "st": "0.16"
+      },
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
         "raceDate": "12/4",
         "raceNo": 7,
         "raceType": "準々",
@@ -256,47 +284,19 @@
         "traialTime": "3.28",
         "raceTime": "3.381",
         "st": "0.12"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/20",
-        "raceNo": 5,
-        "raceType": "予選",
-        "order": "欠車",
-        "traialTime": null,
-        "raceTime": null,
-        "st": null
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/19",
-        "raceNo": 1,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.32",
-        "raceTime": "3.413",
-        "st": "0.20"
       }
     ],
     "latest10Result": {
-      "countOf1th": 3,
+      "countOf1th": 2,
       "countOf2th": 2,
       "countOf3th": 2,
-      "countOfOther": 2,
-      "rate2": "55.6",
-      "rate3": "77.8"
+      "countOfOther": 3,
+      "rate2": "44.4",
+      "rate3": "66.7"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.32",
-      "raceAveTime": "3.408",
+      "raceAveTime": "3.403",
       "raceBestTime": "3.374"
     },
     "thisYearResult": {
@@ -304,35 +304,35 @@
       "advanceFinalCount": 10
     },
     "latest90Result": {
-      "runCount": 34,
-      "advanceFinalCount": 2,
+      "runCount": 32,
+      "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.34",
-        "raceAveTime": "3.427",
+        "traialAveTime": "3.33",
+        "raceAveTime": "3.426",
         "stAve": "0.18"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.64",
-        "raceAveTime": "3.704",
-        "stAve": "0.20"
+        "traialAveTime": "3.65",
+        "raceAveTime": "3.724",
+        "stAve": "0.18"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "25.6",
-          "winRatio": "10/39"
+          "winRate": "24.3",
+          "winRatio": "9/37"
         },
         "rate2": {
-          "winRate": "43.6",
-          "winRatio": "17/39"
+          "winRate": "40.5",
+          "winRatio": "15/37"
         },
         "rate3": {
-          "winRate": "64.1",
-          "winRatio": "25/39"
+          "winRate": "59.5",
+          "winRatio": "22/37"
         }
       },
       "wetTrack": {
@@ -352,15 +352,15 @@
     },
     "attendScheduleList": [
       {
-        "gradeCode": 2,
-        "gradeName": "ＧⅠレース",
-        "title": "第61回ＧⅠスピード王決定戦",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-16",
-        "startDate": "12/16",
-        "endDate": "12/20",
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度浜松市営　普通開催　１／１～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-01-01",
+        "startDate": "01/01",
+        "endDate": "01/03",
         "status": ""
       },
       {

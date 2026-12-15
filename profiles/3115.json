@@ -107,6 +107,20 @@
         "placeCode": 5,
         "placeKey": "iizuka",
         "placeName": "飯　塚",
+        "raceDate": "12/12",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "６着",
+        "traialTime": "3.37",
+        "raceTime": "3.443",
+        "st": "0.27"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
         "raceDate": "12/11",
         "raceNo": 1,
         "raceType": "一般",
@@ -156,20 +170,6 @@
         "traialTime": "3.33",
         "raceTime": "3.394",
         "st": "0.06"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/29",
-        "raceNo": 7,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.36",
-        "raceTime": "3.420",
-        "st": "0.16"
       }
     ],
     "latest10Result": {
@@ -182,7 +182,7 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.35",
-      "raceAveTime": "3.425",
+      "raceAveTime": "3.427",
       "raceBestTime": "3.394"
     },
     "thisYearResult": {
@@ -190,15 +190,15 @@
       "advanceFinalCount": 5
     },
     "latest90Result": {
-      "runCount": 37,
+      "runCount": 38,
       "advanceFinalCount": 1,
       "winCount": 1,
       "latestWinDate": "2026-10-03",
       "latestWinPlace": "山　陽",
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.426",
-        "stAve": "0.14"
+        "raceAveTime": "3.427",
+        "stAve": "0.15"
       },
       "wetTrackTime": {
         "traialAveTime": "3.63",
@@ -209,16 +209,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "15.4",
-          "winRatio": "8/52"
+          "winRate": "15.1",
+          "winRatio": "8/53"
         },
         "rate2": {
-          "winRate": "36.5",
-          "winRatio": "19/52"
+          "winRate": "35.8",
+          "winRatio": "19/53"
         },
         "rate3": {
-          "winRate": "63.5",
-          "winRatio": "33/52"
+          "winRate": "62.3",
+          "winRatio": "33/53"
         }
       },
       "wetTrack": {
@@ -238,18 +238,6 @@
     },
     "attendScheduleList": [
       {
-        "gradeCode": 2,
-        "gradeName": "ＧⅠレース",
-        "title": "第61回ＧⅠスピード王決定戦",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-16",
-        "startDate": "12/16",
-        "endDate": "12/20",
-        "status": ""
-      },
-      {
         "gradeCode": 0,
         "gradeName": "普通開催",
         "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１２／２４～",
@@ -259,6 +247,18 @@
         "periodStartDate": "2026-12-24",
         "startDate": "12/24",
         "endDate": "12/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１／３～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-01-03",
+        "startDate": "01/03",
+        "endDate": "01/06",
         "status": ""
       },
       {

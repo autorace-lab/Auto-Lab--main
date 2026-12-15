@@ -20,6 +20,12 @@
       "motorcycleList": [
         "トゥモロー・Ｓ"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "21713",
+          "motorcycleName": "トゥモロー・Ｓ"
+        }
+      ],
       "height": "171.1",
       "weight": "61.8",
       "blood": "AB",
@@ -37,11 +43,11 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 87,
-      "countOf2th": 54,
+      "countOf2th": 55,
       "countOf3th": 43,
       "rate1": "22.4",
-      "rate2": "36.3",
-      "rate3": "47.4"
+      "rate2": "36.5",
+      "rate3": "47.6"
     },
     "characteristics": {
       "startPower": "2",
@@ -51,6 +57,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 3,
+        "gradeName": "ＧⅡ",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "11/23",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.30",
+        "raceTime": "3.439",
+        "st": "0.20"
+      },
       {
         "gradeCode": 3,
         "gradeName": "ＧⅡ",
@@ -106,33 +126,19 @@
         "traialTime": "3.34",
         "raceTime": "3.498",
         "st": "0.11"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 10,
-        "raceType": "選抜",
-        "order": "４着",
-        "traialTime": "3.46",
-        "raceTime": "3.585",
-        "st": "0.12"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 1,
+      "countOf2th": 2,
       "countOf3th": 1,
       "countOfOther": 6,
-      "rate2": "20.0",
-      "rate3": "30.0"
+      "rate2": "30.0",
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.34",
-      "raceAveTime": "3.444",
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.441",
       "raceBestTime": "3.407"
     },
     "thisYearResult": {
@@ -140,77 +146,53 @@
       "advanceFinalCount": 7
     },
     "latest90Result": {
-      "runCount": 53,
+      "runCount": 43,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.36",
-        "raceAveTime": "3.454",
+        "traialAveTime": "3.35",
+        "raceAveTime": "3.447",
         "stAve": "0.14"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.65",
-        "raceAveTime": "3.705",
+        "traialAveTime": "3.64",
+        "raceAveTime": "3.702",
         "stAve": "0.14"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "18.2",
-          "winRatio": "12/66"
+          "winRate": "16.9",
+          "winRatio": "10/59"
         },
         "rate2": {
-          "winRate": "36.4",
-          "winRatio": "24/66"
+          "winRate": "37.3",
+          "winRatio": "22/59"
         },
         "rate3": {
-          "winRate": "53.0",
-          "winRatio": "35/66"
+          "winRate": "52.5",
+          "winRatio": "31/59"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "35.3",
-          "winRatio": "6/17"
+          "winRate": "40.0",
+          "winRatio": "6/15"
         },
         "rate2": {
-          "winRate": "52.9",
-          "winRatio": "9/17"
+          "winRate": "46.7",
+          "winRatio": "7/15"
         },
         "rate3": {
-          "winRate": "52.9",
-          "winRatio": "9/17"
+          "winRate": "46.7",
+          "winRatio": "7/15"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１２／７～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-07",
-        "startDate": "12/07",
-        "endDate": "12/09",
-        "status": ""
-      },
-      {
-        "gradeCode": 2,
-        "gradeName": "ＧⅠレース",
-        "title": "第61回ＧⅠスピード王決定戦",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-16",
-        "startDate": "12/16",
-        "endDate": "12/20",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

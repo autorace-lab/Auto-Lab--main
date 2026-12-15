@@ -19,12 +19,17 @@
       "placeName": "川　口",
       "motorcycleList": [
         "ペルセベラ２３",
+        "ペルセベラ",
         "ビッグ・グロー"
       ],
       "motorcycleInfo": [
         {
           "motorcycleCode": "20132",
           "motorcycleName": "ペルセベラ２３"
+        },
+        {
+          "motorcycleCode": "21790",
+          "motorcycleName": "ペルセベラ"
         },
         {
           "motorcycleCode": " 6384",
@@ -49,10 +54,10 @@
       "winCount": 0,
       "countOf1th": 39,
       "countOf2th": 38,
-      "countOf3th": 45,
-      "rate1": "16.7",
-      "rate2": "32.9",
-      "rate3": "52.1"
+      "countOf3th": 46,
+      "rate1": "16.6",
+      "rate2": "32.8",
+      "rate3": "52.3"
     },
     "characteristics": {
       "startPower": "2",
@@ -62,6 +67,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/12",
+        "raceNo": 4,
+        "raceType": "一般",
+        "order": "３着",
+        "traialTime": "3.32",
+        "raceTime": "3.438",
+        "st": "0.08"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -117,20 +136,6 @@
         "traialTime": "3.34",
         "raceTime": "3.481",
         "st": "0.12"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/7",
-        "raceNo": 3,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.75",
-        "raceTime": "3.817",
-        "st": "0.13"
       }
     ],
     "latest10Result": {
@@ -143,7 +148,7 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
-      "raceAveTime": "3.430",
+      "raceAveTime": "3.426",
       "raceBestTime": "3.400"
     },
     "thisYearResult": {
@@ -158,58 +163,46 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.453",
+        "raceAveTime": "3.452",
         "stAve": "0.12"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.72",
-        "raceAveTime": "3.794",
+        "traialAveTime": "3.71",
+        "raceAveTime": "3.790",
         "stAve": "0.13"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "10.8",
-          "winRatio": "4/37"
+          "winRate": "10.5",
+          "winRatio": "4/38"
         },
         "rate2": {
-          "winRate": "35.1",
-          "winRatio": "13/37"
+          "winRate": "34.2",
+          "winRatio": "13/38"
         },
         "rate3": {
-          "winRate": "48.6",
-          "winRatio": "18/37"
+          "winRate": "50.0",
+          "winRatio": "19/38"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "9.5",
-          "winRatio": "2/21"
+          "winRate": "10.0",
+          "winRatio": "2/20"
         },
         "rate2": {
-          "winRate": "14.3",
-          "winRatio": "3/21"
+          "winRate": "15.0",
+          "winRatio": "3/20"
         },
         "rate3": {
-          "winRate": "42.9",
-          "winRatio": "9/21"
+          "winRate": "45.0",
+          "winRatio": "9/20"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　川口ナイトレース　１２／１６～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-16",
-        "startDate": "12/16",
-        "endDate": "12/19",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
