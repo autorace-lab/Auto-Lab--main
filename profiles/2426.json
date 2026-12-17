@@ -100,7 +100,7 @@
     ],
     "totalResult": {
       "winCount": 23,
-      "countOf1th": 630,
+      "countOf1th": 631,
       "countOf2th": 618,
       "countOf3th": 539,
       "rate1": "16.0",
@@ -115,6 +115,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/17",
+        "raceNo": 1,
+        "raceType": "予選",
+        "order": "４着",
+        "traialTime": "3.75",
+        "raceTime": "3.729",
+        "st": "0.12"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/16",
+        "raceNo": 3,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.34",
+        "raceTime": "3.404",
+        "st": "0.04"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -156,47 +184,19 @@
         "traialTime": "3.73",
         "raceTime": "3.770",
         "st": "0.05"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/3",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.37",
-        "raceTime": "3.414",
-        "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/2",
-        "raceNo": 8,
-        "raceType": "準決",
-        "order": "６着",
-        "traialTime": "3.67",
-        "raceTime": "3.492",
-        "st": "0.11"
       }
     ],
     "latest10Result": {
-      "countOf1th": 1,
-      "countOf2th": 3,
+      "countOf1th": 2,
+      "countOf2th": 2,
       "countOf3th": 0,
       "countOfOther": 6,
       "rate2": "40.0",
       "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.427",
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.422",
       "raceBestTime": "3.403"
     },
     "thisYearResult": {
@@ -205,48 +205,48 @@
     },
     "latest90Result": {
       "runCount": 38,
-      "advanceFinalCount": 1,
-      "winCount": 1,
-      "latestWinDate": "2026-09-18",
-      "latestWinPlace": "川　口",
+      "advanceFinalCount": 0,
+      "winCount": 0,
+      "latestWinDate": null,
+      "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.38",
-        "raceAveTime": "3.451",
+        "raceAveTime": "3.449",
         "stAve": "0.12"
       },
       "wetTrackTime": {
         "traialAveTime": "3.72",
-        "raceAveTime": "3.774",
+        "raceAveTime": "3.771",
         "stAve": "0.13"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "8.5",
-          "winRatio": "4/47"
+          "winRate": "10.4",
+          "winRatio": "5/48"
         },
         "rate2": {
-          "winRate": "31.9",
-          "winRatio": "15/47"
+          "winRate": "33.3",
+          "winRatio": "16/48"
         },
         "rate3": {
-          "winRate": "48.9",
-          "winRatio": "23/47"
+          "winRate": "50.0",
+          "winRatio": "24/48"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "37.5",
-          "winRatio": "6/16"
+          "winRate": "35.3",
+          "winRatio": "6/17"
         },
         "rate2": {
-          "winRate": "50.0",
-          "winRatio": "8/16"
+          "winRate": "47.1",
+          "winRatio": "8/17"
         },
         "rate3": {
-          "winRate": "62.5",
-          "winRatio": "10/16"
+          "winRate": "58.8",
+          "winRatio": "10/17"
         }
       }
     },
