@@ -8,7 +8,7 @@
       "playerNameKana": "サイトウ　テツジ",
       "playerNameEn": "TETSUJI　SAITO",
       "hometown": "東京都",
-      "age": 48,
+      "age": 49,
       "graduationCode": "25",
       "graduation": "25期",
       "birthday": "1977-12-19",
@@ -103,6 +103,34 @@
         "placeCode": 6,
         "placeKey": "sanyou",
         "placeName": "山　陽",
+        "raceDate": "12/19",
+        "raceNo": 5,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.34",
+        "raceTime": "3.447",
+        "st": "0.21"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/18",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "５着",
+        "traialTime": "3.36",
+        "raceTime": "3.416",
+        "st": "0.18"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
         "raceDate": "12/17",
         "raceNo": 2,
         "raceType": "予選",
@@ -138,48 +166,20 @@
         "traialTime": "3.33",
         "raceTime": "3.441",
         "st": "0.21"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/3",
-        "raceNo": 5,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.33",
-        "raceTime": "3.435",
-        "st": "0.25"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/2",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "３着",
-        "traialTime": "3.31",
-        "raceTime": "3.435",
-        "st": "0.18"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 1,
-      "countOf3th": 2,
-      "countOfOther": 6,
-      "rate2": "20.0",
-      "rate3": "40.0"
+      "countOf2th": 0,
+      "countOf3th": 1,
+      "countOfOther": 8,
+      "rate2": "10.0",
+      "rate3": "20.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
-      "raceAveTime": "3.445",
-      "raceBestTime": "3.435"
+      "raceAveTime": "3.441",
+      "raceBestTime": "3.416"
     },
     "thisYearResult": {
       "winCount": "0",
@@ -193,13 +193,13 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.453",
+        "raceAveTime": "3.451",
         "stAve": "0.17"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.67",
-        "raceAveTime": "3.761",
-        "stAve": "0.16"
+        "traialAveTime": "3.68",
+        "raceAveTime": "3.769",
+        "stAve": "0.15"
       }
     },
     "latest180Result": {
@@ -219,16 +219,16 @@
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "18.8",
-          "winRatio": "3/16"
+          "winRate": "20.0",
+          "winRatio": "3/15"
         },
         "rate2": {
-          "winRate": "56.3",
-          "winRatio": "9/16"
+          "winRate": "53.3",
+          "winRatio": "8/15"
         },
         "rate3": {
-          "winRate": "75.0",
-          "winRatio": "12/16"
+          "winRate": "73.3",
+          "winRatio": "11/15"
         }
       }
     },

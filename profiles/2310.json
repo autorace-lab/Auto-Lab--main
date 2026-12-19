@@ -114,7 +114,7 @@
       "countOf1th": 936,
       "countOf2th": 847,
       "countOf3th": 773,
-      "rate1": "19.9",
+      "rate1": "19.8",
       "rate2": "37.8",
       "rate3": "54.2"
     },
@@ -126,6 +126,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/19",
+        "raceNo": 11,
+        "raceType": "準決",
+        "order": "６着",
+        "traialTime": "3.30",
+        "raceTime": "3.392",
+        "st": "0.12"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/18",
+        "raceNo": 11,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.30",
+        "raceTime": "3.389",
+        "st": "0.18"
+      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠ",
@@ -167,48 +195,20 @@
         "traialTime": "3.31",
         "raceTime": "3.429",
         "st": "0.34"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/11",
-        "raceNo": 5,
-        "raceType": "一般",
-        "order": "３着",
-        "traialTime": "3.36",
-        "raceTime": "3.417",
-        "st": "0.09"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/10",
-        "raceNo": 2,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.50",
-        "raceTime": "3.551",
-        "st": "0.05"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 2,
-      "countOf3th": 3,
-      "countOfOther": 5,
+      "countOf3th": 2,
+      "countOfOther": 6,
       "rate2": "20.0",
-      "rate3": "50.0"
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.32",
-      "raceAveTime": "3.420",
-      "raceBestTime": "3.391"
+      "traialAveTime": "3.31",
+      "raceAveTime": "3.408",
+      "raceBestTime": "3.389"
     },
     "thisYearResult": {
       "winCount": "0",
@@ -221,29 +221,29 @@
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.33",
-        "raceAveTime": "3.419",
+        "traialAveTime": "3.32",
+        "raceAveTime": "3.417",
         "stAve": "0.16"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.60",
-        "raceAveTime": "3.674",
-        "stAve": "0.11"
+        "traialAveTime": "3.61",
+        "raceAveTime": "3.677",
+        "stAve": "0.12"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "16.1",
-          "winRatio": "10/62"
+          "winRate": "15.6",
+          "winRatio": "10/64"
         },
         "rate2": {
-          "winRate": "33.9",
-          "winRatio": "21/62"
+          "winRate": "32.8",
+          "winRatio": "21/64"
         },
         "rate3": {
-          "winRate": "50.0",
-          "winRatio": "31/62"
+          "winRate": "48.4",
+          "winRatio": "31/64"
         }
       },
       "wetTrack": {
@@ -284,6 +284,18 @@
         "periodStartDate": "2027-01-04",
         "startDate": "01/04",
         "endDate": "01/06",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　普通開催　１／１２～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-01-12",
+        "startDate": "01/12",
+        "endDate": "01/14",
         "status": ""
       },
       {

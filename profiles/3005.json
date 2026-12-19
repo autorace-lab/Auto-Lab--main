@@ -63,8 +63,8 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 212,
-      "countOf2th": 272,
-      "countOf3th": 275,
+      "countOf2th": 273,
+      "countOf3th": 276,
       "rate1": "10.1",
       "rate2": "23.1",
       "rate3": "36.2"
@@ -77,6 +77,48 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/15",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "６着",
+        "traialTime": "3.35",
+        "raceTime": "3.435",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/14",
+        "raceNo": 8,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.50",
+        "raceTime": "3.601",
+        "st": "0.12"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/14",
+        "raceNo": 2,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.58",
+        "raceTime": "3.677",
+        "st": "0.25"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -104,61 +146,19 @@
         "traialTime": "3.36",
         "raceTime": "3.458",
         "st": "0.24"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/11",
-        "raceNo": 10,
-        "raceType": "準決",
-        "order": "８着",
-        "traialTime": "3.38",
-        "raceTime": "3.474",
-        "st": "0.24"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/10",
-        "raceNo": 1,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.56",
-        "raceTime": "3.567",
-        "st": "0.25"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/6",
-        "raceNo": 5,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.63",
-        "raceTime": "3.693",
-        "st": "0.16"
       }
     ],
     "latest10Result": {
       "countOf1th": 3,
-      "countOf2th": 0,
-      "countOf3th": 2,
+      "countOf2th": 1,
+      "countOf3th": 1,
       "countOfOther": 5,
-      "rate2": "30.0",
+      "rate2": "40.0",
       "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.37",
-      "raceAveTime": "3.459",
+      "traialAveTime": "3.36",
+      "raceAveTime": "3.456",
       "raceBestTime": "3.435"
     },
     "thisYearResult": {
@@ -166,35 +166,35 @@
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 43,
+      "runCount": 46,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.38",
-        "raceAveTime": "3.472",
+        "traialAveTime": "3.37",
+        "raceAveTime": "3.471",
         "stAve": "0.18"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.68",
-        "raceAveTime": "3.720",
+        "traialAveTime": "3.65",
+        "raceAveTime": "3.704",
         "stAve": "0.22"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "7.5",
-          "winRatio": "4/53"
+          "winRate": "7.7",
+          "winRatio": "4/52"
         },
         "rate2": {
-          "winRate": "17.0",
-          "winRatio": "9/53"
+          "winRate": "17.3",
+          "winRatio": "9/52"
         },
         "rate3": {
-          "winRate": "37.7",
-          "winRatio": "20/53"
+          "winRate": "38.5",
+          "winRatio": "20/52"
         }
       },
       "wetTrack": {
@@ -207,24 +207,12 @@
           "winRatio": "13/18"
         },
         "rate3": {
-          "winRate": "88.9",
-          "winRatio": "16/18"
+          "winRate": "94.4",
+          "winRatio": "17/18"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度飯塚市営　飯塚ミッドナイト　１２／２０～",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "periodStartDate": "2026-12-20",
-        "startDate": "12/20",
-        "endDate": "12/23",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

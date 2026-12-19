@@ -20,7 +20,8 @@
       "motorcycleList": [
         "フォーン",
         "リンゴ",
-        "Ａ・ミクル"
+        "Ａ・ミクル",
+        "シャチホコ・Ａ"
       ],
       "motorcycleInfo": [
         {
@@ -34,6 +35,10 @@
         {
           "motorcycleCode": "21371",
           "motorcycleName": "Ａ・ミクル"
+        },
+        {
+          "motorcycleCode": "21793",
+          "motorcycleName": "シャチホコ・Ａ"
         }
       ],
       "height": "168.5",
@@ -86,7 +91,7 @@
       "countOf3th": 353,
       "rate1": "20.8",
       "rate2": "34.0",
-      "rate3": "46.2"
+      "rate3": "46.1"
     },
     "characteristics": {
       "startPower": "3",
@@ -96,6 +101,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/19",
+        "raceNo": 8,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.36",
+        "raceTime": "3.437",
+        "st": "0.10"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "raceDate": "12/18",
+        "raceNo": 4,
+        "raceType": "一般",
+        "order": "４着",
+        "traialTime": "3.34",
+        "raceTime": "3.428",
+        "st": "0.15"
+      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠ",
@@ -137,47 +170,19 @@
         "traialTime": "3.36",
         "raceTime": "3.462",
         "st": "0.26"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/30",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.35",
-        "raceTime": "3.439",
-        "st": "0.24"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/29",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.34",
-        "raceTime": "3.443",
-        "st": "0.20"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 2,
-      "countOf3th": 1,
-      "countOfOther": 7,
+      "countOf3th": 0,
+      "countOfOther": 8,
       "rate2": "20.0",
-      "rate3": "30.0"
+      "rate3": "20.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.36",
-      "raceAveTime": "3.454",
+      "traialAveTime": "3.35",
+      "raceAveTime": "3.446",
       "raceBestTime": "3.417"
     },
     "thisYearResult": {
@@ -192,13 +197,13 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.445",
+        "raceAveTime": "3.443",
         "stAve": "0.18"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.74",
-        "raceAveTime": "3.846",
-        "stAve": "0.25"
+        "traialAveTime": "3.73",
+        "raceAveTime": "3.842",
+        "stAve": "0.24"
       }
     },
     "latest180Result": {
@@ -208,12 +213,12 @@
           "winRatio": "8/40"
         },
         "rate2": {
-          "winRate": "37.5",
-          "winRatio": "15/40"
+          "winRate": "35.0",
+          "winRatio": "14/40"
         },
         "rate3": {
-          "winRate": "52.5",
-          "winRatio": "21/40"
+          "winRate": "50.0",
+          "winRatio": "20/40"
         }
       },
       "wetTrack": {
