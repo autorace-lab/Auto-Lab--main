@@ -44,7 +44,7 @@
       "winCount": 5,
       "countOf1th": 251,
       "countOf2th": 248,
-      "countOf3th": 233,
+      "countOf3th": 234,
       "rate1": "13.7",
       "rate2": "27.3",
       "rate3": "40.0"
@@ -57,6 +57,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/21",
+        "raceNo": 7,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.54",
+        "raceTime": "3.644",
+        "st": "0.20"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/20",
+        "raceNo": 7,
+        "raceType": "予選",
+        "order": "３着",
+        "traialTime": "3.62",
+        "raceTime": "3.697",
+        "st": "0.21"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -98,43 +126,15 @@
         "traialTime": "3.55",
         "raceTime": "3.561",
         "st": "0.26"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/6",
-        "raceNo": 8,
-        "raceType": "優勝",
-        "order": "反因",
-        "traialTime": "3.54",
-        "raceTime": null,
-        "st": "0.06"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/5",
-        "raceNo": 7,
-        "raceType": "準決",
-        "order": "１着",
-        "traialTime": "3.33",
-        "raceTime": "3.446",
-        "st": "0.16"
       }
     ],
     "latest10Result": {
       "countOf1th": 3,
       "countOf2th": 0,
-      "countOf3th": 0,
-      "countOfOther": 6,
+      "countOf3th": 1,
+      "countOfOther": 5,
       "rate2": "30.0",
-      "rate3": "30.0"
+      "rate3": "40.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
@@ -153,13 +153,13 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.33",
-        "raceAveTime": "3.444",
+        "raceAveTime": "3.441",
         "stAve": "0.14"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.57",
-        "raceAveTime": "3.680",
-        "stAve": "0.13"
+        "traialAveTime": "3.56",
+        "raceAveTime": "3.669",
+        "stAve": "0.14"
       }
     },
     "latest180Result": {
@@ -179,16 +179,16 @@
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "7.7",
-          "winRatio": "1/13"
+          "winRate": "6.7",
+          "winRatio": "1/15"
         },
         "rate2": {
-          "winRate": "30.8",
-          "winRatio": "4/13"
+          "winRate": "26.7",
+          "winRatio": "4/15"
         },
         "rate3": {
-          "winRate": "30.8",
-          "winRatio": "4/13"
+          "winRate": "33.3",
+          "winRatio": "5/15"
         }
       }
     },
@@ -227,6 +227,42 @@
         "periodStartDate": "2027-01-24",
         "startDate": "01/24",
         "endDate": "01/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　飯塚ミッドナイト　２／１～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-01",
+        "startDate": "02/01",
+        "endDate": "02/04",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "第70回ＧⅠ開設記念レース",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-19",
+        "startDate": "02/19",
+        "endDate": "02/23",
         "status": ""
       }
     ]

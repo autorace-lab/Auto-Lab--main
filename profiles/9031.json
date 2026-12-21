@@ -8,7 +8,7 @@
       "playerNameKana": "サカモト　マナ",
       "playerNameEn": "MANA　SAKAMOTO",
       "hometown": "静岡県",
-      "age": 20,
+      "age": 21,
       "graduationCode": "38",
       "graduation": "38期",
       "birthday": "2005-12-21",
@@ -19,6 +19,7 @@
       "placeName": "浜　松",
       "motorcycleList": [
         "ナットウ７１０",
+        "コレモナットウ",
         "バヤシナットウ",
         "ザ・ナットウ",
         "ナットウ"
@@ -27,6 +28,10 @@
         {
           "motorcycleCode": "21765",
           "motorcycleName": "ナットウ７１０"
+        },
+        {
+          "motorcycleCode": "21796",
+          "motorcycleName": "コレモナットウ"
         },
         {
           "motorcycleCode": " 6348",
@@ -60,9 +65,9 @@
       "countOf1th": 8,
       "countOf2th": 3,
       "countOf3th": 8,
-      "rate1": "5.0",
-      "rate2": "6.9",
-      "rate3": "11.9"
+      "rate1": "4.9",
+      "rate2": "6.8",
+      "rate3": "11.7"
     },
     "characteristics": {
       "startPower": "1",
@@ -72,6 +77,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/21",
+        "raceNo": 3,
+        "raceType": "予選",
+        "order": "自落",
+        "traialTime": "3.69",
+        "raceTime": null,
+        "st": "0.28"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/6",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "５着",
+        "traialTime": "3.64",
+        "raceTime": "3.779",
+        "st": "0.26"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/5",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.39",
+        "raceTime": "3.534",
+        "st": "0.23"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -99,61 +146,19 @@
         "traialTime": "3.43",
         "raceTime": "3.516",
         "st": "0.45"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/22",
-        "raceNo": 6,
-        "raceType": "一般",
-        "order": "８着",
-        "traialTime": "3.43",
-        "raceTime": "3.545",
-        "st": "0.12"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/15",
-        "raceNo": 7,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.62",
-        "raceTime": "3.669",
-        "st": "0.18"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "11/14",
-        "raceNo": 5,
-        "raceType": "一般",
-        "order": "７着",
-        "traialTime": "3.70",
-        "raceTime": "3.777",
-        "st": "0.22"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
       "countOf2th": 0,
       "countOf3th": 0,
-      "countOfOther": 9,
+      "countOfOther": 8,
       "rate2": "10.0",
       "rate3": "10.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.44",
-      "raceAveTime": "3.535",
+      "raceAveTime": "3.534",
       "raceBestTime": "3.513"
     },
     "thisYearResult": {
@@ -161,65 +166,53 @@
       "advanceFinalCount": 1
     },
     "latest90Result": {
-      "runCount": 36,
+      "runCount": 31,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.46",
-        "raceAveTime": "3.540",
-        "stAve": "0.20"
+        "traialAveTime": "3.45",
+        "raceAveTime": "3.543",
+        "stAve": "0.21"
       },
       "wetTrackTime": {
         "traialAveTime": "3.73",
-        "raceAveTime": "3.806",
-        "stAve": "0.21"
+        "raceAveTime": "3.820",
+        "stAve": "0.22"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "6.8",
-          "winRatio": "3/44"
+          "winRate": "5.0",
+          "winRatio": "2/40"
         },
         "rate2": {
-          "winRate": "6.8",
-          "winRatio": "3/44"
+          "winRate": "5.0",
+          "winRatio": "2/40"
         },
         "rate3": {
-          "winRate": "15.9",
-          "winRatio": "7/44"
+          "winRate": "10.0",
+          "winRatio": "4/40"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "10.0",
-          "winRatio": "2/20"
+          "winRate": "9.5",
+          "winRatio": "2/21"
         },
         "rate2": {
-          "winRate": "10.0",
-          "winRatio": "2/20"
+          "winRate": "9.5",
+          "winRatio": "2/21"
         },
         "rate3": {
-          "winRate": "10.0",
-          "winRatio": "2/20"
+          "winRate": "9.5",
+          "winRatio": "2/21"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１２／２１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2026-12-21",
-        "startDate": "12/21",
-        "endDate": "12/23",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -242,6 +235,42 @@
         "periodStartDate": "2027-01-21",
         "startDate": "01/21",
         "endDate": "01/23",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　１／３０～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-01-30",
+        "startDate": "01/30",
+        "endDate": "02/02",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度浜松市営　普通開催　２／５～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-02-05",
+        "startDate": "02/05",
+        "endDate": "02/08",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　普通開催　２／１５～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-02-15",
+        "startDate": "02/15",
+        "endDate": "02/18",
         "status": ""
       }
     ]

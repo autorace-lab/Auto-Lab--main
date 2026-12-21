@@ -8,7 +8,7 @@
       "playerNameKana": "マツヤマ　シゲヤス",
       "playerNameEn": "SHIGEYASU　MATSUYAMA",
       "hometown": "静岡県",
-      "age": 47,
+      "age": 48,
       "graduationCode": "26",
       "graduation": "26期",
       "birthday": "1978-11-24",
@@ -22,17 +22,31 @@
         "ハラペコ",
         "クオン"
       ],
-      "height": "161.2",
-      "weight": "52.5",
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "20591",
+          "motorcycleName": "シゲリット２６"
+        },
+        {
+          "motorcycleCode": "20987",
+          "motorcycleName": "ハラペコ"
+        },
+        {
+          "motorcycleCode": "21731",
+          "motorcycleName": "クオン"
+        }
+      ],
+      "height": "161.3",
+      "weight": "54.4",
       "blood": "A",
       "constellation": "射手座",
       "hobbyList": [
         "マリンスポーツ",
         null
       ],
-      "currentRank": "A-13",
-      "lastRank": "A-15",
-      "point": "84.594",
+      "currentRank": "A-23",
+      "lastRank": "A-13",
+      "point": "83.400",
       "videoUrl": null
     },
     "winTitleList": [
@@ -74,132 +88,76 @@
         "placeCode": 4,
         "placeKey": "hamamatsu",
         "placeName": "浜　松",
-        "raceDate": "9/5",
-        "raceNo": 9,
-        "raceType": "準決",
-        "order": "２着",
-        "traialTime": "3.35",
-        "raceTime": "3.436",
-        "st": "0.25"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "9/4",
-        "raceNo": 2,
+        "raceDate": "12/21",
+        "raceNo": 11,
         "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.66",
-        "raceTime": "3.728",
-        "st": "0.30"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "9/1",
-        "raceNo": 11,
-        "raceType": "特選",
-        "order": "７着",
-        "traialTime": "3.38",
-        "raceTime": "3.490",
-        "st": "0.25"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "8/31",
-        "raceNo": 11,
-        "raceType": "準決",
         "order": "４着",
         "traialTime": "3.40",
-        "raceTime": "3.474",
-        "st": "0.10"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "8/30",
-        "raceNo": 7,
-        "raceType": "準々",
-        "order": "４着",
-        "traialTime": "3.42",
-        "raceTime": "3.479",
-        "st": "0.16"
+        "raceTime": "3.465",
+        "st": "0.19"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
-      "countOf2th": 1,
-      "countOf3th": 2,
-      "countOfOther": 7,
-      "rate2": "10.0",
-      "rate3": "30.0"
+      "countOf2th": 0,
+      "countOf3th": 0,
+      "countOfOther": 1,
+      "rate2": "0.0",
+      "rate3": "0.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.40",
-      "raceAveTime": "3.488",
-      "raceBestTime": "3.436"
+      "traialAveTime": "0.00",
+      "raceAveTime": "0.000",
+      "raceBestTime": "0.000"
     },
     "thisYearResult": {
       "winCount": "0",
       "advanceFinalCount": 4
     },
     "latest90Result": {
-      "runCount": 44,
-      "advanceFinalCount": 2,
+      "runCount": 1,
+      "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.39",
-        "raceAveTime": "3.468",
-        "stAve": "0.15"
+        "traialAveTime": "0.00",
+        "raceAveTime": "0.000",
+        "stAve": null
       },
       "wetTrackTime": {
-        "traialAveTime": "3.64",
-        "raceAveTime": "3.746",
-        "stAve": "0.21"
+        "traialAveTime": "0.00",
+        "raceAveTime": "0.000",
+        "stAve": null
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "10.8",
-          "winRatio": "7/65"
+          "winRate": "10.7",
+          "winRatio": "3/28"
         },
         "rate2": {
-          "winRate": "20.0",
-          "winRatio": "13/65"
+          "winRate": "25.0",
+          "winRatio": "7/28"
         },
         "rate3": {
-          "winRate": "33.8",
-          "winRatio": "22/65"
+          "winRate": "35.7",
+          "winRatio": "10/28"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "10.0",
-          "winRatio": "1/10"
+          "winRate": "16.7",
+          "winRatio": "1/6"
         },
         "rate2": {
-          "winRate": "20.0",
-          "winRatio": "2/10"
+          "winRate": "16.7",
+          "winRatio": "1/6"
         },
         "rate3": {
-          "winRate": "40.0",
-          "winRatio": "4/10"
+          "winRate": "50.0",
+          "winRatio": "3/6"
         }
       }
     },
@@ -207,49 +165,73 @@
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　９／１３～",
+        "title": "令和８年度浜松市営　普通開催　１／１～",
         "placeCode": 4,
         "placeKey": "hamamatsu",
         "placeName": "浜　松",
-        "periodStartDate": "2026-09-13",
-        "startDate": "09/13",
-        "endDate": "09/15",
-        "status": ""
-      },
-      {
-        "gradeCode": 2,
-        "gradeName": "ＧⅠレース",
-        "title": "特別ＧⅠ共同通信社杯プレミアムカップ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-09-19",
-        "startDate": "09/19",
-        "endDate": "09/23",
+        "periodStartDate": "2027-01-01",
+        "startDate": "01/01",
+        "endDate": "01/03",
         "status": ""
       },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　浜松アーリーレース　１０／１０～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2026-10-10",
-        "startDate": "10/10",
-        "endDate": "10/12",
-        "status": ""
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡレース",
-        "title": "ＧⅡオートレースメモリアル",
+        "title": "令和８年度伊勢崎市営　普通開催　１／１５～",
         "placeCode": 3,
         "placeKey": "isesaki",
         "placeName": "伊勢崎",
-        "periodStartDate": "2026-10-21",
-        "startDate": "10/21",
-        "endDate": "10/25",
+        "periodStartDate": "2027-01-15",
+        "startDate": "01/15",
+        "endDate": "01/17",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度浜松市営　普通開催　１／２１～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-01-21",
+        "startDate": "01/21",
+        "endDate": "01/23",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "ＧⅠスピード王決定戦",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-01-27",
+        "startDate": "01/27",
+        "endDate": "01/31",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "第70回ＧⅠ開設記念レース",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-19",
+        "startDate": "02/19",
+        "endDate": "02/23",
         "status": ""
       }
     ]

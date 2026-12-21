@@ -22,6 +22,20 @@
         "ザシャングリラ",
         "レジリエンス"
       ],
+      "motorcycleInfo": [
+        {
+          "motorcycleCode": "18175",
+          "motorcycleName": "モンテゴベイ"
+        },
+        {
+          "motorcycleCode": "20411",
+          "motorcycleName": "ザシャングリラ"
+        },
+        {
+          "motorcycleCode": "21770",
+          "motorcycleName": "レジリエンス"
+        }
+      ],
       "height": "154.4",
       "weight": "48.5",
       "blood": "A",
@@ -64,8 +78,8 @@
       "countOf2th": 436,
       "countOf3th": 477,
       "rate1": "9.0",
-      "rate2": "18.4",
-      "rate3": "28.6"
+      "rate2": "18.3",
+      "rate3": "28.5"
     },
     "characteristics": {
       "startPower": "1",
@@ -75,6 +89,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/21",
+        "raceNo": 3,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.69",
+        "raceTime": "3.774",
+        "st": "0.32"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "11/10",
+        "raceNo": 7,
+        "raceType": "一般",
+        "order": "８着",
+        "traialTime": "3.75",
+        "raceTime": "3.803",
+        "st": "0.19"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -116,34 +158,6 @@
         "traialTime": "3.44",
         "raceTime": "3.561",
         "st": "0.21"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "10/28",
-        "raceNo": 6,
-        "raceType": "一般",
-        "order": "６着",
-        "traialTime": "3.45",
-        "raceTime": "3.550",
-        "st": "0.28"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "10/27",
-        "raceNo": 7,
-        "raceType": "一般",
-        "order": "６着",
-        "traialTime": "3.44",
-        "raceTime": "3.548",
-        "st": "0.27"
       }
     ],
     "latest10Result": {
@@ -156,7 +170,7 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.46",
-      "raceAveTime": "3.566",
+      "raceAveTime": "3.568",
       "raceBestTime": "3.535"
     },
     "thisYearResult": {
@@ -164,52 +178,113 @@
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 32,
+      "runCount": 14,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.47",
-        "raceAveTime": "3.562",
-        "stAve": "0.26"
+        "traialAveTime": "3.46",
+        "raceAveTime": "3.568",
+        "stAve": "0.28"
       },
       "wetTrackTime": {
         "traialAveTime": "3.74",
-        "raceAveTime": "3.788",
-        "stAve": "0.22"
+        "raceAveTime": "3.772",
+        "stAve": "0.24"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/44"
+          "winRatio": "0/33"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/44"
+          "winRatio": "0/33"
         },
         "rate3": {
-          "winRate": "4.5",
-          "winRatio": "2/44"
+          "winRate": "6.1",
+          "winRatio": "2/33"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/16"
+          "winRatio": "0/17"
         },
         "rate2": {
           "winRate": "0.0",
-          "winRatio": "0/16"
+          "winRatio": "0/17"
         },
         "rate3": {
-          "winRate": "12.5",
-          "winRatio": "2/16"
+          "winRate": "11.8",
+          "winRatio": "2/17"
         }
       }
     },
-    "attendScheduleList": []
+    "attendScheduleList": [
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度浜松市営　普通開催　１／１～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-01-01",
+        "startDate": "01/01",
+        "endDate": "01/03",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　１／１５～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-01-15",
+        "startDate": "01/15",
+        "endDate": "01/17",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　普通開催　１／２４～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-01-24",
+        "startDate": "01/24",
+        "endDate": "01/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度浜松市営　普通開催　２／５～",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "periodStartDate": "2027-02-05",
+        "startDate": "02/05",
+        "endDate": "02/08",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度浜松市営　山陽ミッドナイト　２／２１～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-02-21",
+        "startDate": "02/21",
+        "endDate": "02/24",
+        "status": ""
+      }
+    ]
   }
 }

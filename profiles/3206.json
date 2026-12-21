@@ -255,13 +255,13 @@
       }
     ],
     "totalResult": {
-      "winCount": 93,
-      "countOf1th": 1046,
+      "winCount": 94,
+      "countOf1th": 1049,
       "countOf2th": 308,
       "countOf3th": 170,
-      "rate1": "58.6",
+      "rate1": "58.7",
       "rate2": "75.9",
-      "rate3": "85.4"
+      "rate3": "85.5"
     },
     "characteristics": {
       "startPower": "5",
@@ -271,6 +271,48 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/21",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.28",
+        "raceTime": "3.373",
+        "st": "0.09"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/15",
+        "raceNo": 12,
+        "raceType": "優勝",
+        "order": "１着",
+        "traialTime": "3.25",
+        "raceTime": "3.349",
+        "st": "0.08"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/14",
+        "raceNo": 12,
+        "raceType": "準決",
+        "order": "１着",
+        "traialTime": "3.50",
+        "raceTime": "3.572",
+        "st": "0.12"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -298,53 +340,11 @@
         "traialTime": null,
         "raceTime": null,
         "st": null
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/22",
-        "raceNo": 12,
-        "raceType": "準決",
-        "order": "落妨",
-        "traialTime": "3.27",
-        "raceTime": null,
-        "st": "0.11"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/21",
-        "raceNo": 12,
-        "raceType": "準々",
-        "order": "１着",
-        "traialTime": "3.27",
-        "raceTime": "3.365",
-        "st": "0.08"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/20",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.28",
-        "raceTime": "3.393",
-        "st": "0.20"
       }
     ],
     "latest10Result": {
-      "countOf1th": 6,
-      "countOf2th": 1,
+      "countOf1th": 7,
+      "countOf2th": 0,
       "countOf3th": 0,
       "countOfOther": 1,
       "rate2": "77.8",
@@ -352,73 +352,61 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.28",
-      "raceAveTime": "3.375",
-      "raceBestTime": "3.359"
+      "raceAveTime": "3.370",
+      "raceBestTime": "3.349"
     },
     "thisYearResult": {
-      "winCount": "4",
-      "advanceFinalCount": 24
+      "winCount": "5",
+      "advanceFinalCount": 25
     },
     "latest90Result": {
-      "runCount": 29,
+      "runCount": 27,
       "advanceFinalCount": 6,
       "winCount": 1,
-      "latestWinDate": "2026-09-15",
-      "latestWinPlace": "浜　松",
+      "latestWinDate": "2026-12-15",
+      "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
-        "traialAveTime": "3.30",
-        "raceAveTime": "3.393",
+        "traialAveTime": "3.29",
+        "raceAveTime": "3.389",
         "stAve": "0.11"
       },
       "wetTrackTime": {
         "traialAveTime": "3.55",
-        "raceAveTime": "3.645",
-        "stAve": "0.10"
+        "raceAveTime": "3.640",
+        "stAve": "0.12"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "71.1",
-          "winRatio": "27/38"
+          "winRate": "73.0",
+          "winRatio": "27/37"
         },
         "rate2": {
-          "winRate": "89.5",
-          "winRatio": "34/38"
+          "winRate": "91.9",
+          "winRatio": "34/37"
         },
         "rate3": {
-          "winRate": "92.1",
-          "winRatio": "35/38"
+          "winRate": "94.6",
+          "winRatio": "35/37"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "50.0",
-          "winRatio": "7/14"
+          "winRate": "53.3",
+          "winRatio": "8/15"
         },
         "rate2": {
-          "winRate": "71.4",
-          "winRatio": "10/14"
+          "winRate": "73.3",
+          "winRatio": "11/15"
         },
         "rate3": {
-          "winRate": "71.4",
-          "winRatio": "10/14"
+          "winRate": "73.3",
+          "winRatio": "11/15"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１２／２１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2026-12-21",
-        "startDate": "12/21",
-        "endDate": "12/23",
-        "status": ""
-      },
       {
         "gradeCode": 1,
         "gradeName": "ＳＧレース",
@@ -477,6 +465,30 @@
         "periodStartDate": "2027-01-27",
         "startDate": "01/27",
         "endDate": "01/31",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "第70回ＧⅠ開設記念レース",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-19",
+        "startDate": "02/19",
+        "endDate": "02/23",
         "status": ""
       }
     ]
