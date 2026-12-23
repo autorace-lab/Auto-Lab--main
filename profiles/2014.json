@@ -83,6 +83,20 @@
         "placeCode": 5,
         "placeKey": "iizuka",
         "placeName": "飯　塚",
+        "raceDate": "12/12",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "４着",
+        "traialTime": "3.37",
+        "raceTime": "3.470",
+        "st": "0.22"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
         "raceDate": "12/11",
         "raceNo": 6,
         "raceType": "一般",
@@ -132,20 +146,6 @@
         "traialTime": "3.38",
         "raceTime": "3.497",
         "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "11/24",
-        "raceNo": 2,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.60",
-        "raceTime": "3.661",
-        "st": "0.30"
       }
     ],
     "latest10Result": {
@@ -158,8 +158,8 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.41",
-      "raceAveTime": "3.515",
-      "raceBestTime": "3.482"
+      "raceAveTime": "3.510",
+      "raceBestTime": "3.470"
     },
     "thisYearResult": {
       "winCount": "0",
@@ -173,8 +173,8 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.41",
-        "raceAveTime": "3.516",
-        "stAve": "0.17"
+        "raceAveTime": "3.514",
+        "stAve": "0.18"
       },
       "wetTrackTime": {
         "traialAveTime": "3.63",
@@ -185,16 +185,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "23.5",
-          "winRatio": "8/34"
+          "winRate": "21.9",
+          "winRatio": "7/32"
         },
         "rate2": {
-          "winRate": "35.3",
-          "winRatio": "12/34"
+          "winRate": "34.4",
+          "winRatio": "11/32"
         },
         "rate3": {
-          "winRate": "38.2",
-          "winRatio": "13/34"
+          "winRate": "34.4",
+          "winRatio": "11/32"
         }
       },
       "wetTrack": {
@@ -213,18 +213,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度伊勢崎市営　普通開催　１２／２４～",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-24",
-        "startDate": "12/24",
-        "endDate": "12/26",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -259,6 +247,30 @@
         "periodStartDate": "2027-01-24",
         "startDate": "01/24",
         "endDate": "01/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度飯塚市営　飯塚ミッドナイト　２／１～",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-01",
+        "startDate": "02/01",
+        "endDate": "02/04",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　普通開催　２／１５～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-02-15",
+        "startDate": "02/15",
+        "endDate": "02/18",
         "status": ""
       }
     ]

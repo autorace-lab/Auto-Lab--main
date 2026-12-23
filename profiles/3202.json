@@ -78,6 +78,20 @@
         "placeCode": 6,
         "placeKey": "sanyou",
         "placeName": "山　陽",
+        "raceDate": "12/20",
+        "raceNo": 8,
+        "raceType": "一般",
+        "order": "６着",
+        "traialTime": "3.58",
+        "raceTime": "3.688",
+        "st": "0.12"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
         "raceDate": "12/19",
         "raceNo": 6,
         "raceType": "一般",
@@ -127,29 +141,15 @@
         "traialTime": "3.50",
         "raceTime": "3.486",
         "st": "0.13"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "12/9",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.50",
-        "raceTime": "3.449",
-        "st": "0.18"
       }
     ],
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 4,
-      "countOf3th": 2,
-      "countOfOther": 4,
+      "countOf3th": 1,
+      "countOfOther": 5,
       "rate2": "40.0",
-      "rate3": "60.0"
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.34",
@@ -161,65 +161,53 @@
       "advanceFinalCount": 3
     },
     "latest90Result": {
-      "runCount": 43,
+      "runCount": 42,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.439",
+        "raceAveTime": "3.437",
         "stAve": "0.15"
       },
       "wetTrackTime": {
         "traialAveTime": "3.60",
-        "raceAveTime": "3.656",
+        "raceAveTime": "3.659",
         "stAve": "0.13"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "23.6",
-          "winRatio": "13/55"
+          "winRate": "24.1",
+          "winRatio": "13/54"
         },
         "rate2": {
-          "winRate": "38.2",
-          "winRatio": "21/55"
+          "winRate": "38.9",
+          "winRatio": "21/54"
         },
         "rate3": {
-          "winRate": "54.5",
-          "winRatio": "30/55"
+          "winRate": "55.6",
+          "winRatio": "30/54"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "17.6",
-          "winRatio": "3/17"
+          "winRate": "11.8",
+          "winRatio": "2/17"
         },
         "rate2": {
-          "winRate": "29.4",
-          "winRatio": "5/17"
+          "winRate": "23.5",
+          "winRatio": "4/17"
         },
         "rate3": {
-          "winRate": "35.3",
-          "winRatio": "6/17"
+          "winRate": "29.4",
+          "winRatio": "5/17"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　１２／２４～",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "periodStartDate": "2026-12-24",
-        "startDate": "12/24",
-        "endDate": "12/26",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -242,6 +230,30 @@
         "periodStartDate": "2027-01-18",
         "startDate": "01/18",
         "endDate": "01/22",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　山陽ミッドナイト　２／５～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-02-05",
+        "startDate": "02/05",
+        "endDate": "02/08",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度山陽小野田市営　普通開催　２／１５～",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
+        "periodStartDate": "2027-02-15",
+        "startDate": "02/15",
+        "endDate": "02/18",
         "status": ""
       }
     ]

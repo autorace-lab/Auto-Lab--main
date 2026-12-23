@@ -102,6 +102,20 @@
         "placeCode": 6,
         "placeKey": "sanyou",
         "placeName": "山　陽",
+        "raceDate": "12/20",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.68",
+        "raceTime": "3.795",
+        "st": "0.23"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
         "raceDate": "12/19",
         "raceNo": 5,
         "raceType": "一般",
@@ -151,20 +165,6 @@
         "traialTime": "3.38",
         "raceTime": "3.702",
         "st": "0.11"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/6",
-        "raceNo": 1,
-        "raceType": "一般",
-        "order": "６着",
-        "traialTime": "3.68",
-        "raceTime": "3.696",
-        "st": "0.20"
       }
     ],
     "latest10Result": {
@@ -185,65 +185,53 @@
       "advanceFinalCount": 1
     },
     "latest90Result": {
-      "runCount": 39,
+      "runCount": 37,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.37",
-        "raceAveTime": "3.470",
-        "stAve": "0.17"
+        "raceAveTime": "3.471",
+        "stAve": "0.18"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.63",
-        "raceAveTime": "3.742",
-        "stAve": "0.16"
+        "traialAveTime": "3.62",
+        "raceAveTime": "3.744",
+        "stAve": "0.18"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "4.5",
-          "winRatio": "2/44"
+          "winRate": "4.7",
+          "winRatio": "2/43"
         },
         "rate2": {
-          "winRate": "11.4",
-          "winRatio": "5/44"
+          "winRate": "11.6",
+          "winRatio": "5/43"
         },
         "rate3": {
-          "winRate": "27.3",
-          "winRatio": "12/44"
+          "winRate": "25.6",
+          "winRatio": "11/43"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/22"
+          "winRatio": "0/21"
         },
         "rate2": {
-          "winRate": "4.5",
-          "winRatio": "1/22"
+          "winRate": "4.8",
+          "winRatio": "1/21"
         },
         "rate3": {
-          "winRate": "13.6",
-          "winRatio": "3/22"
+          "winRate": "9.5",
+          "winRatio": "2/21"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度伊勢崎市営　普通開催　１２／２４～",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-24",
-        "startDate": "12/24",
-        "endDate": "12/26",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",
@@ -266,6 +254,42 @@
         "periodStartDate": "2027-01-15",
         "startDate": "01/15",
         "endDate": "01/17",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　普通開催　２／１～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-02-01",
+        "startDate": "02/01",
+        "endDate": "02/04",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "第70回ＧⅠ開設記念レース",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-19",
+        "startDate": "02/19",
+        "endDate": "02/23",
         "status": ""
       }
     ]

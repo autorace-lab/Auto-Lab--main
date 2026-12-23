@@ -68,10 +68,10 @@
     "totalResult": {
       "winCount": 8,
       "countOf1th": 249,
-      "countOf2th": 264,
+      "countOf2th": 265,
       "countOf3th": 329,
       "rate1": "14.2",
-      "rate2": "29.2",
+      "rate2": "29.3",
       "rate3": "48.0"
     },
     "characteristics": {
@@ -82,6 +82,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/15",
+        "raceNo": 12,
+        "raceType": "優勝",
+        "order": "４着",
+        "traialTime": "3.28",
+        "raceTime": "3.381",
+        "st": "0.18"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/14",
+        "raceNo": 11,
+        "raceType": "準決",
+        "order": "２着",
+        "traialTime": "3.51",
+        "raceTime": "3.607",
+        "st": "0.09"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -123,113 +151,73 @@
         "traialTime": "3.35",
         "raceTime": "3.420",
         "st": "0.13"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/7",
-        "raceNo": 1,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.77",
-        "raceTime": "3.799",
-        "st": "0.09"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "11/29",
-        "raceNo": 12,
-        "raceType": "優勝",
-        "order": "２着",
-        "traialTime": "3.26",
-        "raceTime": "3.346",
-        "st": "0.12"
       }
     ],
     "latest10Result": {
-      "countOf1th": 5,
-      "countOf2th": 3,
-      "countOf3th": 1,
-      "countOfOther": 1,
+      "countOf1th": 4,
+      "countOf2th": 4,
+      "countOf3th": 0,
+      "countOfOther": 2,
       "rate2": "80.0",
-      "rate3": "90.0"
+      "rate3": "80.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.31",
-      "raceAveTime": "3.410",
+      "raceAveTime": "3.408",
       "raceBestTime": "3.346"
     },
     "thisYearResult": {
       "winCount": "2",
-      "advanceFinalCount": 13
+      "advanceFinalCount": 14
     },
     "latest90Result": {
-      "runCount": 40,
-      "advanceFinalCount": 6,
+      "runCount": 36,
+      "advanceFinalCount": 7,
       "winCount": 1,
       "latestWinDate": "2026-10-25",
       "latestWinPlace": "伊勢崎",
       "goodTrackTime": {
-        "traialAveTime": "3.32",
-        "raceAveTime": "3.415",
+        "traialAveTime": "3.31",
+        "raceAveTime": "3.412",
         "stAve": "0.14"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.64",
-        "raceAveTime": "3.695",
-        "stAve": "0.12"
+        "traialAveTime": "3.63",
+        "raceAveTime": "3.688",
+        "stAve": "0.13"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "21.3",
-          "winRatio": "10/47"
+          "winRate": "21.7",
+          "winRatio": "10/46"
         },
         "rate2": {
-          "winRate": "53.2",
-          "winRatio": "25/47"
+          "winRate": "50.0",
+          "winRatio": "23/46"
         },
         "rate3": {
-          "winRate": "68.1",
-          "winRatio": "32/47"
+          "winRate": "65.2",
+          "winRatio": "30/46"
         }
       },
       "wetTrack": {
         "rate1": {
           "winRate": "50.0",
-          "winRatio": "12/24"
+          "winRatio": "11/22"
         },
         "rate2": {
-          "winRate": "54.2",
-          "winRatio": "13/24"
+          "winRate": "59.1",
+          "winRatio": "13/22"
         },
         "rate3": {
-          "winRate": "75.0",
-          "winRatio": "18/24"
+          "winRate": "77.3",
+          "winRatio": "17/22"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度伊勢崎市営　普通開催　１２／２４～",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "periodStartDate": "2026-12-24",
-        "startDate": "12/24",
-        "endDate": "12/26",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -276,6 +264,30 @@
         "periodStartDate": "2027-01-21",
         "startDate": "01/21",
         "endDate": "01/23",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠレース",
+        "title": "第70回ＧⅠ開設記念レース",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "periodStartDate": "2027-02-19",
+        "startDate": "02/19",
+        "endDate": "02/23",
         "status": ""
       }
     ]
