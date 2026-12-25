@@ -109,9 +109,9 @@
     ],
     "totalResult": {
       "winCount": 13,
-      "countOf1th": 379,
+      "countOf1th": 380,
       "countOf2th": 379,
-      "countOf3th": 399,
+      "countOf3th": 400,
       "rate1": "15.7",
       "rate2": "31.3",
       "rate3": "47.8"
@@ -124,6 +124,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/25",
+        "raceNo": 11,
+        "raceType": "準決",
+        "order": "４着",
+        "traialTime": "3.62",
+        "raceTime": "3.686",
+        "st": "0.14"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/24",
+        "raceNo": 8,
+        "raceType": "予選",
+        "order": "３着",
+        "traialTime": "3.35",
+        "raceTime": "3.417",
+        "st": "0.23"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/24",
+        "raceNo": 1,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.50",
+        "raceTime": "3.578",
+        "st": "0.26"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -151,56 +193,14 @@
         "traialTime": "3.53",
         "raceTime": "3.597",
         "st": "0.16"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/13",
-        "raceNo": 7,
-        "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.33",
-        "raceTime": "3.448",
-        "st": "0.24"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "12/9",
-        "raceNo": 9,
-        "raceType": "優勝",
-        "order": "４着",
-        "traialTime": "3.29",
-        "raceTime": "3.397",
-        "st": "0.29"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 6,
-        "placeKey": "sanyou",
-        "placeName": "山　陽",
-        "raceDate": "12/8",
-        "raceNo": 8,
-        "raceType": "準決",
-        "order": "１着",
-        "traialTime": "3.59",
-        "raceTime": "3.655",
-        "st": "0.18"
       }
     ],
     "latest10Result": {
-      "countOf1th": 3,
+      "countOf1th": 4,
       "countOf2th": 1,
-      "countOf3th": 3,
+      "countOf3th": 2,
       "countOfOther": 3,
-      "rate2": "40.0",
+      "rate2": "50.0",
       "rate3": "70.0"
     },
     "latest10GoodTrackResult": {
@@ -213,7 +213,7 @@
       "advanceFinalCount": 6
     },
     "latest90Result": {
-      "runCount": 40,
+      "runCount": 42,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
@@ -224,24 +224,24 @@
         "stAve": "0.16"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.58",
-        "raceAveTime": "3.671",
-        "stAve": "0.18"
+        "traialAveTime": "3.57",
+        "raceAveTime": "3.667",
+        "stAve": "0.19"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "6.8",
-          "winRatio": "3/44"
+          "winRate": "7.0",
+          "winRatio": "3/43"
         },
         "rate2": {
-          "winRate": "18.2",
-          "winRatio": "8/44"
+          "winRate": "18.6",
+          "winRatio": "8/43"
         },
         "rate3": {
-          "winRate": "31.8",
-          "winRatio": "14/44"
+          "winRate": "32.6",
+          "winRatio": "14/43"
         }
       },
       "wetTrack": {
@@ -254,8 +254,8 @@
           "winRatio": "8/18"
         },
         "rate3": {
-          "winRate": "77.8",
-          "winRatio": "14/18"
+          "winRate": "72.2",
+          "winRatio": "13/18"
         }
       }
     },
