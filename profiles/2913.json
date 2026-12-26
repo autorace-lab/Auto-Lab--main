@@ -176,6 +176,20 @@
         "placeCode": 6,
         "placeKey": "sanyou",
         "placeName": "山　陽",
+        "raceDate": "12/20",
+        "raceNo": 12,
+        "raceType": "優勝",
+        "order": "４着",
+        "traialTime": "3.53",
+        "raceTime": "3.594",
+        "st": "0.16"
+      },
+      {
+        "gradeCode": 2,
+        "gradeName": "ＧⅠ",
+        "placeCode": 6,
+        "placeKey": "sanyou",
+        "placeName": "山　陽",
         "raceDate": "12/19",
         "raceNo": 9,
         "raceType": "準決",
@@ -225,20 +239,6 @@
         "traialTime": "3.32",
         "raceTime": "3.388",
         "st": "0.16"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/6",
-        "raceNo": 12,
-        "raceType": "優勝",
-        "order": "６着",
-        "traialTime": "3.33",
-        "raceTime": "3.395",
-        "st": "0.06"
       }
     ],
     "latest10Result": {
@@ -259,65 +259,53 @@
       "advanceFinalCount": 18
     },
     "latest90Result": {
-      "runCount": 42,
-      "advanceFinalCount": 7,
+      "runCount": 38,
+      "advanceFinalCount": 8,
       "winCount": 1,
       "latestWinDate": "2026-10-03",
       "latestWinPlace": "浜　松",
       "goodTrackTime": {
         "traialAveTime": "3.33",
-        "raceAveTime": "3.409",
+        "raceAveTime": "3.408",
         "stAve": "0.12"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.59",
-        "raceAveTime": "3.667",
-        "stAve": "0.09"
+        "traialAveTime": "3.57",
+        "raceAveTime": "3.650",
+        "stAve": "0.11"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "40.8",
-          "winRatio": "20/49"
+          "winRate": "40.4",
+          "winRatio": "19/47"
         },
         "rate2": {
-          "winRate": "55.1",
-          "winRatio": "27/49"
+          "winRate": "55.3",
+          "winRatio": "26/47"
         },
         "rate3": {
-          "winRate": "67.3",
-          "winRatio": "33/49"
+          "winRate": "68.1",
+          "winRatio": "32/47"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "41.2",
-          "winRatio": "7/17"
+          "winRate": "40.0",
+          "winRatio": "6/15"
         },
         "rate2": {
-          "winRate": "58.8",
-          "winRatio": "10/17"
+          "winRate": "60.0",
+          "winRatio": "9/15"
         },
         "rate3": {
-          "winRate": "82.4",
-          "winRatio": "14/17"
+          "winRate": "86.7",
+          "winRatio": "13/15"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧレース",
-        "title": "スーパースターフェスタ",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-27",
-        "startDate": "12/27",
-        "endDate": "12/31",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",
@@ -352,6 +340,18 @@
         "periodStartDate": "2027-01-27",
         "startDate": "01/27",
         "endDate": "01/31",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
         "status": ""
       }
     ]

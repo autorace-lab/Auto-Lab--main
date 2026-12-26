@@ -45,9 +45,9 @@
       "countOf1th": 83,
       "countOf2th": 62,
       "countOf3th": 74,
-      "rate1": "12.0",
+      "rate1": "11.9",
       "rate2": "20.9",
-      "rate3": "31.6"
+      "rate3": "31.5"
     },
     "characteristics": {
       "startPower": "3",
@@ -57,6 +57,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/19",
+        "raceNo": 6,
+        "raceType": "選抜",
+        "order": "５着",
+        "traialTime": "3.35",
+        "raceTime": "3.439",
+        "st": "0.18"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/18",
+        "raceNo": 6,
+        "raceType": "準決",
+        "order": "４着",
+        "traialTime": "3.36",
+        "raceTime": "3.439",
+        "st": "0.04"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -98,47 +126,19 @@
         "traialTime": "3.37",
         "raceTime": "3.439",
         "st": "0.08"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/11",
-        "raceNo": 5,
-        "raceType": "準決",
-        "order": "３着",
-        "traialTime": "3.37",
-        "raceTime": "3.455",
-        "st": "0.10"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/10",
-        "raceNo": 1,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.74",
-        "raceTime": "3.840",
-        "st": "0.15"
       }
     ],
     "latest10Result": {
-      "countOf1th": 2,
+      "countOf1th": 1,
       "countOf2th": 2,
-      "countOf3th": 3,
-      "countOfOther": 3,
-      "rate2": "40.0",
-      "rate3": "70.0"
+      "countOf3th": 2,
+      "countOfOther": 5,
+      "rate2": "30.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.38",
-      "raceAveTime": "3.457",
+      "traialAveTime": "3.37",
+      "raceAveTime": "3.449",
       "raceBestTime": "3.433"
     },
     "thisYearResult": {
@@ -153,28 +153,28 @@
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.39",
-        "raceAveTime": "3.464",
+        "raceAveTime": "3.462",
         "stAve": "0.11"
       },
       "wetTrackTime": {
         "traialAveTime": "3.75",
-        "raceAveTime": "3.820",
+        "raceAveTime": "3.824",
         "stAve": "0.11"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "8.1",
-          "winRatio": "3/37"
+          "winRate": "7.9",
+          "winRatio": "3/38"
         },
         "rate2": {
-          "winRate": "13.5",
-          "winRatio": "5/37"
+          "winRate": "13.2",
+          "winRatio": "5/38"
         },
         "rate3": {
-          "winRate": "27.0",
-          "winRatio": "10/37"
+          "winRate": "26.3",
+          "winRatio": "10/38"
         }
       },
       "wetTrack": {
@@ -193,18 +193,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧレース",
-        "title": "スーパースターフェスタ",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-27",
-        "startDate": "12/27",
-        "endDate": "12/31",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -239,6 +227,30 @@
         "periodStartDate": "2027-01-23",
         "startDate": "01/23",
         "endDate": "01/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　１／３０～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-01-30",
+        "startDate": "01/30",
+        "endDate": "02/02",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　伊勢崎アフター５　２／１５～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-02-15",
+        "startDate": "02/15",
+        "endDate": "02/17",
         "status": ""
       }
     ]

@@ -255,12 +255,12 @@
       }
     ],
     "totalResult": {
-      "winCount": 94,
-      "countOf1th": 1049,
+      "winCount": 95,
+      "countOf1th": 1051,
       "countOf2th": 308,
       "countOf3th": 170,
       "rate1": "58.7",
-      "rate2": "75.9",
+      "rate2": "76.0",
       "rate3": "85.5"
     },
     "characteristics": {
@@ -271,6 +271,34 @@
       "course": "3"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/23",
+        "raceNo": 12,
+        "raceType": "優勝",
+        "order": "１着",
+        "traialTime": "3.26",
+        "raceTime": "3.362",
+        "st": "0.04"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/22",
+        "raceNo": 12,
+        "raceType": "準決",
+        "order": "１着",
+        "traialTime": "3.27",
+        "raceTime": "3.362",
+        "st": "0.11"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -312,63 +340,35 @@
         "traialTime": "3.50",
         "raceTime": "3.572",
         "st": "0.12"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/13",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.26",
-        "raceTime": "3.350",
-        "st": "0.08"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/23",
-        "raceNo": 8,
-        "raceType": "一般",
-        "order": "欠責",
-        "traialTime": null,
-        "raceTime": null,
-        "st": null
       }
     ],
     "latest10Result": {
-      "countOf1th": 7,
+      "countOf1th": 8,
       "countOf2th": 0,
       "countOf3th": 0,
-      "countOfOther": 1,
-      "rate2": "77.8",
-      "rate3": "77.8"
+      "countOfOther": 0,
+      "rate2": "88.9",
+      "rate3": "88.9"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.28",
-      "raceAveTime": "3.370",
+      "traialAveTime": "3.27",
+      "raceAveTime": "3.366",
       "raceBestTime": "3.349"
     },
     "thisYearResult": {
-      "winCount": "5",
-      "advanceFinalCount": 25
+      "winCount": "6",
+      "advanceFinalCount": 26
     },
     "latest90Result": {
-      "runCount": 27,
+      "runCount": 29,
       "advanceFinalCount": 6,
-      "winCount": 1,
-      "latestWinDate": "2026-12-15",
-      "latestWinPlace": "伊勢崎",
+      "winCount": 2,
+      "latestWinDate": "2026-12-23",
+      "latestWinPlace": "浜　松",
       "goodTrackTime": {
         "traialAveTime": "3.29",
-        "raceAveTime": "3.389",
-        "stAve": "0.11"
+        "raceAveTime": "3.386",
+        "stAve": "0.10"
       },
       "wetTrackTime": {
         "traialAveTime": "3.55",
@@ -379,16 +379,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "73.0",
-          "winRatio": "27/37"
+          "winRate": "73.7",
+          "winRatio": "28/38"
         },
         "rate2": {
-          "winRate": "91.9",
-          "winRatio": "34/37"
+          "winRate": "92.1",
+          "winRatio": "35/38"
         },
         "rate3": {
-          "winRate": "94.6",
-          "winRatio": "35/37"
+          "winRate": "94.7",
+          "winRatio": "36/38"
         }
       },
       "wetTrack": {
@@ -407,18 +407,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧレース",
-        "title": "スーパースターフェスタ",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-27",
-        "startDate": "12/27",
-        "endDate": "12/31",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

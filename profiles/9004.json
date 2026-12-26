@@ -53,11 +53,11 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 217,
-      "countOf2th": 176,
+      "countOf2th": 177,
       "countOf3th": 164,
       "rate1": "13.8",
       "rate2": "25.0",
-      "rate3": "35.4"
+      "rate3": "35.5"
     },
     "characteristics": {
       "startPower": "3",
@@ -67,6 +67,20 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/12",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "２着",
+        "traialTime": "3.37",
+        "raceTime": "3.415",
+        "st": "0.11"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -122,20 +136,6 @@
         "traialTime": "3.61",
         "raceTime": "3.641",
         "st": "0.08"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/7",
-        "raceNo": 11,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.84",
-        "raceTime": "3.862",
-        "st": "0.15"
       }
     ],
     "latest10Result": {
@@ -148,7 +148,7 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.38",
-      "raceAveTime": "3.449",
+      "raceAveTime": "3.444",
       "raceBestTime": "3.410"
     },
     "thisYearResult": {
@@ -156,20 +156,20 @@
       "advanceFinalCount": 2
     },
     "latest90Result": {
-      "runCount": 36,
+      "runCount": 32,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.38",
-        "raceAveTime": "3.456",
+        "raceAveTime": "3.451",
         "stAve": "0.16"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.80",
-        "raceAveTime": "3.850",
-        "stAve": "0.16"
+        "traialAveTime": "3.79",
+        "raceAveTime": "3.847",
+        "stAve": "0.15"
       }
     },
     "latest180Result": {
@@ -179,12 +179,12 @@
           "winRatio": "2/21"
         },
         "rate2": {
-          "winRate": "28.6",
-          "winRatio": "6/21"
+          "winRate": "33.3",
+          "winRatio": "7/21"
         },
         "rate3": {
-          "winRate": "47.6",
-          "winRatio": "10/21"
+          "winRate": "52.4",
+          "winRatio": "11/21"
         }
       },
       "wetTrack": {
@@ -203,18 +203,6 @@
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧレース",
-        "title": "スーパースターフェスタ",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-27",
-        "startDate": "12/27",
-        "endDate": "12/31",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -261,6 +249,42 @@
         "periodStartDate": "2027-01-23",
         "startDate": "01/23",
         "endDate": "01/26",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　伊勢崎アフター５　２／９～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/11",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　２／１８～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-18",
+        "startDate": "02/18",
+        "endDate": "02/20",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　２／２５～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-25",
+        "startDate": "02/25",
+        "endDate": "02/28",
         "status": ""
       }
     ]

@@ -59,10 +59,10 @@
       "winCount": 5,
       "countOf1th": 148,
       "countOf2th": 104,
-      "countOf3th": 124,
-      "rate1": "16.3",
-      "rate2": "27.7",
-      "rate3": "41.3"
+      "countOf3th": 126,
+      "rate1": "16.2",
+      "rate2": "27.6",
+      "rate3": "41.4"
     },
     "characteristics": {
       "startPower": "4",
@@ -72,6 +72,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/23",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "３着",
+        "traialTime": "3.32",
+        "raceTime": "3.407",
+        "st": "0.06"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/22",
+        "raceNo": 10,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.32",
+        "raceTime": "3.419",
+        "st": "0.19"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -113,47 +141,19 @@
         "traialTime": "3.35",
         "raceTime": "3.411",
         "st": "0.16"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/10",
-        "raceNo": 4,
-        "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.76",
-        "raceTime": "3.793",
-        "st": "0.18"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/9",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "２着",
-        "traialTime": "3.82",
-        "raceTime": "3.787",
-        "st": "0.23"
       }
     ],
     "latest10Result": {
-      "countOf1th": 3,
+      "countOf1th": 2,
       "countOf2th": 2,
-      "countOf3th": 1,
-      "countOfOther": 4,
-      "rate2": "50.0",
-      "rate3": "60.0"
+      "countOf3th": 3,
+      "countOfOther": 3,
+      "rate2": "40.0",
+      "rate3": "70.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.33",
-      "raceAveTime": "3.409",
+      "raceAveTime": "3.411",
       "raceBestTime": "3.388"
     },
     "thisYearResult": {
@@ -161,65 +161,53 @@
       "advanceFinalCount": 6
     },
     "latest90Result": {
-      "runCount": 41,
+      "runCount": 42,
       "advanceFinalCount": 1,
       "winCount": 1,
       "latestWinDate": "2026-10-25",
       "latestWinPlace": "浜　松",
       "goodTrackTime": {
-        "traialAveTime": "3.36",
-        "raceAveTime": "3.447",
+        "traialAveTime": "3.35",
+        "raceAveTime": "3.444",
         "stAve": "0.13"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.66",
-        "raceAveTime": "3.697",
-        "stAve": "0.12"
+        "traialAveTime": "3.65",
+        "raceAveTime": "3.687",
+        "stAve": "0.13"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "22.2",
-          "winRatio": "12/54"
+          "winRate": "21.4",
+          "winRatio": "12/56"
         },
         "rate2": {
-          "winRate": "27.8",
-          "winRatio": "15/54"
+          "winRate": "26.8",
+          "winRatio": "15/56"
         },
         "rate3": {
-          "winRate": "33.3",
-          "winRatio": "18/54"
+          "winRate": "35.7",
+          "winRatio": "20/56"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "17.4",
-          "winRatio": "4/23"
+          "winRate": "21.1",
+          "winRatio": "4/19"
         },
         "rate2": {
-          "winRate": "30.4",
-          "winRatio": "7/23"
+          "winRate": "36.8",
+          "winRatio": "7/19"
         },
         "rate3": {
-          "winRate": "60.9",
-          "winRatio": "14/23"
+          "winRate": "57.9",
+          "winRatio": "11/19"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 1,
-        "gradeName": "ＳＧレース",
-        "title": "スーパースターフェスタ",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2026-12-27",
-        "startDate": "12/27",
-        "endDate": "12/31",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
