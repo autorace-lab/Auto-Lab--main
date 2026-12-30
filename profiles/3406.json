@@ -58,7 +58,7 @@
     "totalResult": {
       "winCount": 5,
       "countOf1th": 148,
-      "countOf2th": 104,
+      "countOf2th": 105,
       "countOf3th": 126,
       "rate1": "16.2",
       "rate2": "27.6",
@@ -72,6 +72,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧ",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/30",
+        "raceNo": 5,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.33",
+        "raceTime": "3.420",
+        "st": "0.10"
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧ",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/29",
+        "raceNo": 5,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.34",
+        "raceTime": "3.417",
+        "st": "0.13"
+      },
       {
         "gradeCode": 1,
         "gradeName": "ＳＧ",
@@ -113,43 +141,15 @@
         "traialTime": "3.32",
         "raceTime": "3.407",
         "st": "0.06"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "12/22",
-        "raceNo": 10,
-        "raceType": "準決",
-        "order": "３着",
-        "traialTime": "3.32",
-        "raceTime": "3.419",
-        "st": "0.19"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "12/21",
-        "raceNo": 2,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.57",
-        "raceTime": "3.605",
-        "st": "0.20"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 2,
+      "countOf2th": 1,
       "countOf3th": 3,
-      "countOfOther": 4,
-      "rate2": "30.0",
-      "rate3": "60.0"
+      "countOfOther": 5,
+      "rate2": "20.0",
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.33",
@@ -161,14 +161,14 @@
       "advanceFinalCount": 6
     },
     "latest90Result": {
-      "runCount": 44,
+      "runCount": 45,
       "advanceFinalCount": 1,
       "winCount": 1,
       "latestWinDate": "2026-10-25",
       "latestWinPlace": "浜　松",
       "goodTrackTime": {
         "traialAveTime": "3.35",
-        "raceAveTime": "3.443",
+        "raceAveTime": "3.439",
         "stAve": "0.13"
       },
       "wetTrackTime": {
@@ -180,16 +180,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "20.7",
-          "winRatio": "12/58"
+          "winRate": "20.0",
+          "winRatio": "12/60"
         },
         "rate2": {
-          "winRate": "25.9",
-          "winRatio": "15/58"
+          "winRate": "26.7",
+          "winRatio": "16/60"
         },
         "rate3": {
-          "winRate": "34.5",
-          "winRatio": "20/58"
+          "winRate": "35.0",
+          "winRatio": "21/60"
         }
       },
       "wetTrack": {

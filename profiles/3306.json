@@ -63,11 +63,11 @@
     "totalResult": {
       "winCount": 8,
       "countOf1th": 189,
-      "countOf2th": 209,
+      "countOf2th": 211,
       "countOf3th": 218,
       "rate1": "13.8",
-      "rate2": "29.1",
-      "rate3": "45.0"
+      "rate2": "29.2",
+      "rate3": "45.1"
     },
     "characteristics": {
       "startPower": "3",
@@ -77,6 +77,34 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/30",
+        "raceNo": 8,
+        "raceType": "準決",
+        "order": "２着",
+        "traialTime": "3.51",
+        "raceTime": "3.637",
+        "st": "0.09"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/29",
+        "raceNo": 5,
+        "raceType": "予選",
+        "order": "２着",
+        "traialTime": "3.32",
+        "raceTime": "3.403",
+        "st": "0.14"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -118,97 +146,69 @@
         "traialTime": "3.32",
         "raceTime": "3.400",
         "st": "0.21"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/22",
-        "raceNo": 6,
-        "raceType": "準決",
-        "order": "６着",
-        "traialTime": "3.31",
-        "raceTime": "3.412",
-        "st": "0.16"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/21",
-        "raceNo": 8,
-        "raceType": "予選",
-        "order": "１着",
-        "traialTime": "3.54",
-        "raceTime": "3.601",
-        "st": "0.21"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
-      "countOf2th": 2,
-      "countOf3th": 2,
+      "countOf2th": 3,
+      "countOf3th": 1,
       "countOfOther": 4,
-      "rate2": "40.0",
+      "rate2": "50.0",
       "rate3": "60.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.31",
+      "traialAveTime": "3.32",
       "raceAveTime": "3.403",
       "raceBestTime": "3.377"
     },
     "thisYearResult": {
       "winCount": "1",
-      "advanceFinalCount": 6
+      "advanceFinalCount": 7
     },
     "latest90Result": {
-      "runCount": 47,
+      "runCount": 49,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.33",
-        "raceAveTime": "3.426",
+        "raceAveTime": "3.425",
         "stAve": "0.16"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.56",
-        "raceAveTime": "3.616",
-        "stAve": "0.22"
+        "traialAveTime": "3.55",
+        "raceAveTime": "3.618",
+        "stAve": "0.21"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "12.3",
-          "winRatio": "7/57"
+          "winRate": "12.1",
+          "winRatio": "7/58"
         },
         "rate2": {
-          "winRate": "17.5",
-          "winRatio": "10/57"
+          "winRate": "19.0",
+          "winRatio": "11/58"
         },
         "rate3": {
-          "winRate": "38.6",
-          "winRatio": "22/57"
+          "winRate": "39.7",
+          "winRatio": "23/58"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "30.4",
-          "winRatio": "7/23"
+          "winRate": "29.2",
+          "winRatio": "7/24"
         },
         "rate2": {
-          "winRate": "60.9",
-          "winRatio": "14/23"
+          "winRate": "62.5",
+          "winRatio": "15/24"
         },
         "rate3": {
-          "winRate": "65.2",
-          "winRatio": "15/23"
+          "winRate": "66.7",
+          "winRatio": "16/24"
         }
       }
     },

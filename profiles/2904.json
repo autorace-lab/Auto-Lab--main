@@ -48,10 +48,10 @@
     "totalResult": {
       "winCount": 2,
       "countOf1th": 235,
-      "countOf2th": 239,
+      "countOf2th": 240,
       "countOf3th": 230,
       "rate1": "10.1",
-      "rate2": "20.3",
+      "rate2": "20.4",
       "rate3": "30.2"
     },
     "characteristics": {
@@ -62,6 +62,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/30",
+        "raceNo": 4,
+        "raceType": "一般",
+        "order": "２着",
+        "traialTime": "3.41",
+        "raceTime": "3.494",
+        "st": "0.18"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 5,
+        "placeKey": "iizuka",
+        "placeName": "飯　塚",
+        "raceDate": "12/29",
+        "raceNo": 6,
+        "raceType": "予選",
+        "order": "７着",
+        "traialTime": "3.42",
+        "raceTime": "3.529",
+        "st": "0.18"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -103,46 +131,18 @@
         "traialTime": "3.38",
         "raceTime": "3.478",
         "st": "0.22"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/14",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "１着",
-        "traialTime": "3.59",
-        "raceTime": "3.674",
-        "st": "0.24"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/13",
-        "raceNo": 6,
-        "raceType": "予選",
-        "order": "６着",
-        "traialTime": "3.73",
-        "raceTime": "3.797",
-        "st": "0.24"
       }
     ],
     "latest10Result": {
       "countOf1th": 1,
-      "countOf2th": 1,
+      "countOf2th": 2,
       "countOf3th": 0,
-      "countOfOther": 8,
-      "rate2": "20.0",
-      "rate3": "20.0"
+      "countOfOther": 7,
+      "rate2": "30.0",
+      "rate3": "30.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.43",
+      "traialAveTime": "3.42",
       "raceAveTime": "3.508",
       "raceBestTime": "3.478"
     },
@@ -151,14 +151,14 @@
       "advanceFinalCount": 1
     },
     "latest90Result": {
-      "runCount": 35,
+      "runCount": 37,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.43",
-        "raceAveTime": "3.519",
+        "raceAveTime": "3.520",
         "stAve": "0.19"
       },
       "wetTrackTime": {
@@ -170,16 +170,16 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "2.6",
-          "winRatio": "1/39"
+          "winRate": "2.5",
+          "winRatio": "1/40"
         },
         "rate2": {
-          "winRate": "15.4",
-          "winRatio": "6/39"
+          "winRate": "15.0",
+          "winRatio": "6/40"
         },
         "rate3": {
-          "winRate": "23.1",
-          "winRatio": "9/39"
+          "winRate": "22.5",
+          "winRatio": "9/40"
         }
       },
       "wetTrack": {
