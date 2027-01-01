@@ -68,6 +68,20 @@
         "placeCode": 3,
         "placeKey": "isesaki",
         "placeName": "伊勢崎",
+        "raceDate": "12/26",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "欠責",
+        "traialTime": null,
+        "raceTime": null,
+        "st": null
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
         "raceDate": "12/25",
         "raceNo": 10,
         "raceType": "準決",
@@ -117,29 +131,15 @@
         "traialTime": "3.51",
         "raceTime": "3.612",
         "st": "0.18"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/13",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "２着",
-        "traialTime": "3.30",
-        "raceTime": "3.399",
-        "st": "0.17"
       }
     ],
     "latest10Result": {
-      "countOf1th": 4,
+      "countOf1th": 3,
       "countOf2th": 1,
       "countOf3th": 1,
       "countOfOther": 3,
-      "rate2": "55.6",
-      "rate3": "66.7"
+      "rate2": "50.0",
+      "rate3": "62.5"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.31",
@@ -147,69 +147,57 @@
       "raceBestTime": "3.392"
     },
     "thisYearResult": {
-      "winCount": "1",
-      "advanceFinalCount": 5
+      "winCount": "0",
+      "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 33,
+      "runCount": 28,
       "advanceFinalCount": 2,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.33",
-        "raceAveTime": "3.431",
-        "stAve": "0.17"
+        "traialAveTime": "3.32",
+        "raceAveTime": "3.422",
+        "stAve": "0.16"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.66",
-        "raceAveTime": "3.754",
-        "stAve": "0.18"
+        "traialAveTime": "3.65",
+        "raceAveTime": "3.737",
+        "stAve": "0.22"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "20.8",
-          "winRatio": "10/48"
+          "winRate": "21.7",
+          "winRatio": "10/46"
         },
         "rate2": {
-          "winRate": "31.3",
-          "winRatio": "15/48"
+          "winRate": "32.6",
+          "winRatio": "15/46"
         },
         "rate3": {
-          "winRate": "41.7",
-          "winRatio": "20/48"
+          "winRate": "43.5",
+          "winRatio": "20/46"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "7.7",
-          "winRatio": "1/13"
+          "winRate": "9.1",
+          "winRatio": "1/11"
         },
         "rate2": {
-          "winRate": "23.1",
-          "winRatio": "3/13"
+          "winRate": "18.2",
+          "winRatio": "2/11"
         },
         "rate3": {
-          "winRate": "53.8",
-          "winRatio": "7/13"
+          "winRate": "54.5",
+          "winRatio": "6/11"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　普通開催　１／２～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2027-01-02",
-        "startDate": "01/02",
-        "endDate": "01/04",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",

@@ -69,7 +69,7 @@
       "winCount": 8,
       "countOf1th": 467,
       "countOf2th": 479,
-      "countOf3th": 550,
+      "countOf3th": 551,
       "rate1": "12.7",
       "rate2": "25.7",
       "rate3": "40.6"
@@ -88,6 +88,48 @@
         "placeCode": 4,
         "placeKey": "hamamatsu",
         "placeName": "浜　松",
+        "raceDate": "1/1",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "３着",
+        "traialTime": "3.35",
+        "raceTime": "3.417",
+        "st": "0.21"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/23",
+        "raceNo": 10,
+        "raceType": "選抜",
+        "order": "７着",
+        "traialTime": "3.35",
+        "raceTime": "3.433",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/22",
+        "raceNo": 11,
+        "raceType": "準決",
+        "order": "５着",
+        "traialTime": "3.33",
+        "raceTime": "3.425",
+        "st": "0.18"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
         "raceDate": "12/21",
         "raceNo": 11,
         "raceType": "予選",
@@ -100,30 +142,30 @@
     "latest10Result": {
       "countOf1th": 0,
       "countOf2th": 0,
-      "countOf3th": 0,
-      "countOfOther": 1,
+      "countOf3th": 1,
+      "countOfOther": 3,
       "rate2": "0.0",
-      "rate3": "0.0"
+      "rate3": "25.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "0.00",
-      "raceAveTime": "0.000",
-      "raceBestTime": "0.000"
+      "traialAveTime": "3.33",
+      "raceAveTime": "3.425",
+      "raceBestTime": "3.425"
     },
     "thisYearResult": {
       "winCount": "0",
-      "advanceFinalCount": 4
+      "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 1,
+      "runCount": 4,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "0.00",
-        "raceAveTime": "0.000",
-        "stAve": null
+        "traialAveTime": "3.33",
+        "raceAveTime": "3.425",
+        "stAve": "0.16"
       },
       "wetTrackTime": {
         "traialAveTime": "0.00",
@@ -138,42 +180,30 @@
           "winRatio": "3/28"
         },
         "rate2": {
-          "winRate": "25.0",
-          "winRatio": "7/28"
+          "winRate": "21.4",
+          "winRatio": "6/28"
         },
         "rate3": {
-          "winRate": "35.7",
-          "winRatio": "10/28"
+          "winRate": "32.1",
+          "winRatio": "9/28"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "16.7",
-          "winRatio": "1/6"
+          "winRate": "25.0",
+          "winRatio": "1/4"
         },
         "rate2": {
-          "winRate": "16.7",
-          "winRatio": "1/6"
+          "winRate": "25.0",
+          "winRatio": "1/4"
         },
         "rate3": {
-          "winRate": "50.0",
-          "winRatio": "3/6"
+          "winRate": "75.0",
+          "winRatio": "3/4"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１／１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2027-01-01",
-        "startDate": "01/01",
-        "endDate": "01/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

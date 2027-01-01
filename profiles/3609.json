@@ -67,12 +67,12 @@
     ],
     "totalResult": {
       "winCount": 7,
-      "countOf1th": 94,
+      "countOf1th": 95,
       "countOf2th": 58,
-      "countOf3th": 72,
-      "rate1": "18.5",
+      "countOf3th": 73,
+      "rate1": "18.6",
       "rate2": "29.9",
-      "rate3": "44.1"
+      "rate3": "44.2"
     },
     "characteristics": {
       "startPower": "3",
@@ -82,6 +82,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "1/1",
+        "raceNo": 2,
+        "raceType": "予選",
+        "order": "１着",
+        "traialTime": "3.42",
+        "raceTime": "3.725",
+        "st": "0.30"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/19",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "５着",
+        "traialTime": "3.31",
+        "raceTime": "3.407",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/18",
+        "raceNo": 5,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.30",
+        "raceTime": "3.385",
+        "st": "0.08"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -109,127 +151,73 @@
         "traialTime": "3.32",
         "raceTime": "3.401",
         "st": "0.25"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/12",
-        "raceNo": 5,
-        "raceType": "一般",
-        "order": "３着",
-        "traialTime": "3.31",
-        "raceTime": "3.420",
-        "st": "0.32"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/11",
-        "raceNo": 5,
-        "raceType": "準決",
-        "order": "７着",
-        "traialTime": "3.32",
-        "raceTime": "3.428",
-        "st": "0.17"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/10",
-        "raceNo": 1,
-        "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.76",
-        "raceTime": "3.810",
-        "st": "0.16"
       }
     ],
     "latest10Result": {
-      "countOf1th": 0,
-      "countOf2th": 2,
+      "countOf1th": 1,
+      "countOf2th": 1,
       "countOf3th": 4,
-      "countOfOther": 3,
+      "countOfOther": 4,
       "rate2": "20.0",
       "rate3": "60.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.32",
-      "raceAveTime": "3.410",
+      "traialAveTime": "3.31",
+      "raceAveTime": "3.402",
       "raceBestTime": "3.358"
     },
     "thisYearResult": {
-      "winCount": "2",
-      "advanceFinalCount": 4
+      "winCount": "0",
+      "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 46,
+      "runCount": 41,
       "advanceFinalCount": 2,
       "winCount": 2,
       "latestWinDate": "2026-11-23",
       "latestWinPlace": "浜　松",
       "goodTrackTime": {
-        "traialAveTime": "3.34",
-        "raceAveTime": "3.438",
+        "traialAveTime": "3.33",
+        "raceAveTime": "3.427",
         "stAve": "0.17"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.63",
-        "raceAveTime": "3.716",
-        "stAve": "0.13"
+        "traialAveTime": "3.61",
+        "raceAveTime": "3.698",
+        "stAve": "0.16"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "15.5",
-          "winRatio": "9/58"
+          "winRate": "16.4",
+          "winRatio": "9/55"
         },
         "rate2": {
-          "winRate": "29.3",
-          "winRatio": "17/58"
+          "winRate": "30.9",
+          "winRatio": "17/55"
         },
         "rate3": {
-          "winRate": "50.0",
-          "winRatio": "29/58"
+          "winRate": "54.5",
+          "winRatio": "30/55"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "5.3",
-          "winRatio": "1/19"
+          "winRate": "10.5",
+          "winRatio": "2/19"
         },
         "rate2": {
-          "winRate": "21.1",
-          "winRatio": "4/19"
+          "winRate": "26.3",
+          "winRatio": "5/19"
         },
         "rate3": {
-          "winRate": "36.8",
-          "winRatio": "7/19"
+          "winRate": "42.1",
+          "winRatio": "8/19"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１／１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2027-01-01",
-        "startDate": "01/01",
-        "endDate": "01/03",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",
@@ -240,6 +228,30 @@
         "periodStartDate": "2027-01-27",
         "startDate": "01/27",
         "endDate": "01/31",
+        "status": ""
+      },
+      {
+        "gradeCode": 1,
+        "gradeName": "ＳＧレース",
+        "title": "第40回ＳＧ全日本選抜オートレース",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-09",
+        "startDate": "02/09",
+        "endDate": "02/14",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　２／１８～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-18",
+        "startDate": "02/18",
+        "endDate": "02/20",
         "status": ""
       }
     ]

@@ -79,7 +79,7 @@
       "winCount": 3,
       "countOf1th": 357,
       "countOf2th": 476,
-      "countOf3th": 508,
+      "countOf3th": 509,
       "rate1": "9.5",
       "rate2": "22.2",
       "rate3": "35.7"
@@ -92,6 +92,48 @@
       "course": "1"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "1/1",
+        "raceNo": 7,
+        "raceType": "予選",
+        "order": "４着",
+        "traialTime": "3.39",
+        "raceTime": "3.494",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/23",
+        "raceNo": 9,
+        "raceType": "一般",
+        "order": "６着",
+        "traialTime": "3.39",
+        "raceTime": "3.462",
+        "st": "0.09"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/22",
+        "raceNo": 1,
+        "raceType": "一般",
+        "order": "３着",
+        "traialTime": "3.42",
+        "raceTime": "3.478",
+        "st": "0.04"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -119,48 +161,6 @@
         "traialTime": "3.64",
         "raceTime": "3.706",
         "st": "0.07"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/5",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "５着",
-        "traialTime": "3.40",
-        "raceTime": "3.484",
-        "st": "0.05"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/4",
-        "raceNo": 8,
-        "raceType": "準々",
-        "order": "７着",
-        "traialTime": "3.41",
-        "raceTime": "3.458",
-        "st": "0.06"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/3",
-        "raceNo": 5,
-        "raceType": "予選",
-        "order": "４着",
-        "traialTime": "3.39",
-        "raceTime": "3.452",
-        "st": "0.08"
       }
     ],
     "latest10Result": {
@@ -172,8 +172,8 @@
       "rate3": "30.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.38",
-      "raceAveTime": "3.459",
+      "traialAveTime": "3.39",
+      "raceAveTime": "3.460",
       "raceBestTime": "3.439"
     },
     "thisYearResult": {
@@ -181,19 +181,19 @@
       "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 41,
+      "runCount": 37,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.40",
-        "raceAveTime": "3.480",
-        "stAve": "0.13"
+        "raceAveTime": "3.473",
+        "stAve": "0.12"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.73",
-        "raceAveTime": "3.801",
+        "traialAveTime": "3.72",
+        "raceAveTime": "3.795",
         "stAve": "0.10"
       }
     },
@@ -204,8 +204,8 @@
           "winRatio": "7/64"
         },
         "rate2": {
-          "winRate": "23.4",
-          "winRatio": "15/64"
+          "winRate": "21.9",
+          "winRatio": "14/64"
         },
         "rate3": {
           "winRate": "42.2",
@@ -214,32 +214,20 @@
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "20.0",
-          "winRatio": "3/15"
+          "winRate": "15.4",
+          "winRatio": "2/13"
         },
         "rate2": {
-          "winRate": "46.7",
-          "winRatio": "7/15"
+          "winRate": "46.2",
+          "winRatio": "6/13"
         },
         "rate3": {
-          "winRate": "60.0",
-          "winRatio": "9/15"
+          "winRate": "61.5",
+          "winRatio": "8/13"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１／１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2027-01-01",
-        "startDate": "01/01",
-        "endDate": "01/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",

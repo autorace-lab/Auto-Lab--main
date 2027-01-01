@@ -8,7 +8,7 @@
       "playerNameKana": "オチアイ　ジュン",
       "playerNameEn": "JUN　OCHIAI",
       "hometown": "茨城県",
-      "age": 45,
+      "age": 46,
       "graduationCode": "29",
       "graduation": "29期",
       "birthday": "1980-12-26",
@@ -80,6 +80,34 @@
       {
         "gradeCode": 4,
         "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "1/1",
+        "raceNo": 12,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.41",
+        "raceTime": "3.489",
+        "st": "0.17"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "raceDate": "12/26",
+        "raceNo": 11,
+        "raceType": "特選",
+        "order": "７着",
+        "traialTime": "3.37",
+        "raceTime": "3.448",
+        "st": "0.13"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
         "placeCode": 3,
         "placeKey": "isesaki",
         "placeName": "伊勢崎",
@@ -118,43 +146,15 @@
         "traialTime": "3.34",
         "raceTime": "3.426",
         "st": "0.07"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/14",
-        "raceNo": 10,
-        "raceType": "準決",
-        "order": "１着",
-        "traialTime": "3.57",
-        "raceTime": "3.621",
-        "st": "0.05"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 3,
-        "placeKey": "isesaki",
-        "placeName": "伊勢崎",
-        "raceDate": "12/13",
-        "raceNo": 8,
-        "raceType": "予選",
-        "order": "３着",
-        "traialTime": "3.36",
-        "raceTime": "3.429",
-        "st": "0.09"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
       "countOf2th": 1,
-      "countOf3th": 3,
-      "countOfOther": 4,
+      "countOf3th": 2,
+      "countOfOther": 5,
       "rate2": "30.0",
-      "rate3": "60.0"
+      "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.35",
@@ -163,10 +163,10 @@
     },
     "thisYearResult": {
       "winCount": "0",
-      "advanceFinalCount": 4
+      "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 39,
+      "runCount": 37,
       "advanceFinalCount": 1,
       "winCount": 0,
       "latestWinDate": null,
@@ -177,54 +177,42 @@
         "stAve": "0.11"
       },
       "wetTrackTime": {
-        "traialAveTime": "3.61",
-        "raceAveTime": "3.684",
-        "stAve": "0.13"
+        "traialAveTime": "3.59",
+        "raceAveTime": "3.653",
+        "stAve": "0.10"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
           "winRate": "0.0",
-          "winRatio": "0/56"
+          "winRatio": "0/53"
         },
         "rate2": {
-          "winRate": "3.6",
-          "winRatio": "2/56"
+          "winRate": "3.8",
+          "winRatio": "2/53"
         },
         "rate3": {
-          "winRate": "23.2",
-          "winRatio": "13/56"
+          "winRate": "24.5",
+          "winRatio": "13/53"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "23.5",
-          "winRatio": "4/17"
+          "winRate": "25.0",
+          "winRatio": "4/16"
         },
         "rate2": {
-          "winRate": "52.9",
-          "winRatio": "9/17"
+          "winRate": "56.3",
+          "winRatio": "9/16"
         },
         "rate3": {
-          "winRate": "76.5",
-          "winRatio": "13/17"
+          "winRate": "81.3",
+          "winRatio": "13/16"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１／１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2027-01-01",
-        "startDate": "01/01",
-        "endDate": "01/03",
-        "status": ""
-      },
       {
         "gradeCode": 2,
         "gradeName": "ＧⅠレース",

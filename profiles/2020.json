@@ -73,8 +73,8 @@
     "totalResult": {
       "winCount": 23,
       "countOf1th": 615,
-      "countOf2th": 681,
-      "countOf3th": 613,
+      "countOf2th": 682,
+      "countOf3th": 614,
       "rate1": "13.4",
       "rate2": "28.2",
       "rate3": "41.6"
@@ -87,6 +87,34 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/19",
+        "raceNo": 7,
+        "raceType": "特選",
+        "order": "２着",
+        "traialTime": "3.34",
+        "raceTime": "3.419",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "raceDate": "12/18",
+        "raceNo": 6,
+        "raceType": "準決",
+        "order": "３着",
+        "traialTime": "3.35",
+        "raceTime": "3.424",
+        "st": "0.09"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -128,62 +156,34 @@
         "traialTime": "3.75",
         "raceTime": "3.804",
         "st": "0.15"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/8",
-        "raceNo": 4,
-        "raceType": "一般",
-        "order": "４着",
-        "traialTime": "3.41",
-        "raceTime": "3.492",
-        "st": "0.16"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "raceDate": "12/7",
-        "raceNo": 12,
-        "raceType": "予選",
-        "order": "５着",
-        "traialTime": "3.76",
-        "raceTime": "3.821",
-        "st": "0.08"
       }
     ],
     "latest10Result": {
       "countOf1th": 2,
-      "countOf2th": 3,
-      "countOf3th": 0,
+      "countOf2th": 2,
+      "countOf3th": 1,
       "countOfOther": 5,
-      "rate2": "50.0",
+      "rate2": "40.0",
       "rate3": "50.0"
     },
     "latest10GoodTrackResult": {
-      "traialAveTime": "3.35",
-      "raceAveTime": "3.436",
+      "traialAveTime": "3.34",
+      "raceAveTime": "3.428",
       "raceBestTime": "3.412"
     },
     "thisYearResult": {
       "winCount": "0",
-      "advanceFinalCount": 2
+      "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 31,
+      "runCount": 33,
       "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
-        "traialAveTime": "3.37",
-        "raceAveTime": "3.456",
+        "traialAveTime": "3.36",
+        "raceAveTime": "3.453",
         "stAve": "0.15"
       },
       "wetTrackTime": {
@@ -195,46 +195,34 @@
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "15.0",
-          "winRatio": "6/40"
+          "winRate": "15.4",
+          "winRatio": "6/39"
         },
         "rate2": {
-          "winRate": "37.5",
-          "winRatio": "15/40"
+          "winRate": "41.0",
+          "winRatio": "16/39"
         },
         "rate3": {
-          "winRate": "47.5",
-          "winRatio": "19/40"
+          "winRate": "51.3",
+          "winRatio": "20/39"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "42.9",
-          "winRatio": "6/14"
+          "winRate": "46.2",
+          "winRatio": "6/13"
         },
         "rate2": {
-          "winRate": "57.1",
-          "winRatio": "8/14"
+          "winRate": "61.5",
+          "winRatio": "8/13"
         },
         "rate3": {
-          "winRate": "71.4",
-          "winRatio": "10/14"
+          "winRate": "76.9",
+          "winRatio": "10/13"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度川口市営　普通開催　１／２～",
-        "placeCode": 2,
-        "placeKey": "kawaguchi",
-        "placeName": "川　口",
-        "periodStartDate": "2027-01-02",
-        "startDate": "01/02",
-        "endDate": "01/04",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
@@ -257,6 +245,42 @@
         "periodStartDate": "2027-01-18",
         "startDate": "01/18",
         "endDate": "01/20",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　１／３０～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-01-30",
+        "startDate": "01/30",
+        "endDate": "02/02",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度伊勢崎市営　伊勢崎アフター５　２／１５～",
+        "placeCode": 3,
+        "placeKey": "isesaki",
+        "placeName": "伊勢崎",
+        "periodStartDate": "2027-02-15",
+        "startDate": "02/15",
+        "endDate": "02/17",
+        "status": ""
+      },
+      {
+        "gradeCode": 0,
+        "gradeName": "普通開催",
+        "title": "令和８年度川口市営　川口ナイトレース　２／２５～",
+        "placeCode": 2,
+        "placeKey": "kawaguchi",
+        "placeName": "川　口",
+        "periodStartDate": "2027-02-25",
+        "startDate": "02/25",
+        "endDate": "02/28",
         "status": ""
       }
     ]

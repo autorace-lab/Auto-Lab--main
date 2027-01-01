@@ -65,9 +65,9 @@
       "countOf1th": 8,
       "countOf2th": 3,
       "countOf3th": 8,
-      "rate1": "4.9",
-      "rate2": "6.8",
-      "rate3": "11.7"
+      "rate1": "4.8",
+      "rate2": "6.7",
+      "rate3": "11.5"
     },
     "characteristics": {
       "startPower": "1",
@@ -77,6 +77,48 @@
       "course": "2"
     },
     "latest5ResultList": [
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "1/1",
+        "raceNo": 4,
+        "raceType": "予選",
+        "order": "６着",
+        "traialTime": "3.71",
+        "raceTime": "3.677",
+        "st": "0.10"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/23",
+        "raceNo": 3,
+        "raceType": "一般",
+        "order": "５着",
+        "traialTime": "3.42",
+        "raceTime": "3.503",
+        "st": "0.15"
+      },
+      {
+        "gradeCode": 4,
+        "gradeName": "普通",
+        "placeCode": 4,
+        "placeKey": "hamamatsu",
+        "placeName": "浜　松",
+        "raceDate": "12/22",
+        "raceNo": 8,
+        "raceType": "一般",
+        "order": "７着",
+        "traialTime": "3.49",
+        "raceTime": "3.581",
+        "st": "0.26"
+      },
       {
         "gradeCode": 4,
         "gradeName": "普通",
@@ -104,48 +146,6 @@
         "traialTime": "3.64",
         "raceTime": "3.779",
         "st": "0.26"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/5",
-        "raceNo": 3,
-        "raceType": "一般",
-        "order": "７着",
-        "traialTime": "3.39",
-        "raceTime": "3.534",
-        "st": "0.23"
-      },
-      {
-        "gradeCode": 4,
-        "gradeName": "普通",
-        "placeCode": 5,
-        "placeKey": "iizuka",
-        "placeName": "飯　塚",
-        "raceDate": "12/4",
-        "raceNo": 7,
-        "raceType": "予選",
-        "order": "７着",
-        "traialTime": "3.40",
-        "raceTime": "3.581",
-        "st": "0.26"
-      },
-      {
-        "gradeCode": 3,
-        "gradeName": "ＧⅡ",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "raceDate": "11/23",
-        "raceNo": 7,
-        "raceType": "一般",
-        "order": "８着",
-        "traialTime": "3.43",
-        "raceTime": "3.516",
-        "st": "0.45"
       }
     ],
     "latest10Result": {
@@ -158,73 +158,61 @@
     },
     "latest10GoodTrackResult": {
       "traialAveTime": "3.44",
-      "raceAveTime": "3.534",
-      "raceBestTime": "3.513"
+      "raceAveTime": "3.536",
+      "raceBestTime": "3.503"
     },
     "thisYearResult": {
       "winCount": "0",
-      "advanceFinalCount": 1
+      "advanceFinalCount": 0
     },
     "latest90Result": {
-      "runCount": 31,
-      "advanceFinalCount": 1,
+      "runCount": 28,
+      "advanceFinalCount": 0,
       "winCount": 0,
       "latestWinDate": null,
       "latestWinPlace": null,
       "goodTrackTime": {
         "traialAveTime": "3.45",
-        "raceAveTime": "3.543",
-        "stAve": "0.21"
+        "raceAveTime": "3.542",
+        "stAve": "0.22"
       },
       "wetTrackTime": {
         "traialAveTime": "3.73",
-        "raceAveTime": "3.820",
-        "stAve": "0.22"
+        "raceAveTime": "3.801",
+        "stAve": "0.21"
       }
     },
     "latest180Result": {
       "goodTrack": {
         "rate1": {
-          "winRate": "5.0",
-          "winRatio": "2/40"
+          "winRate": "4.8",
+          "winRatio": "2/42"
         },
         "rate2": {
-          "winRate": "5.0",
-          "winRatio": "2/40"
+          "winRate": "4.8",
+          "winRatio": "2/42"
         },
         "rate3": {
-          "winRate": "10.0",
-          "winRatio": "4/40"
+          "winRate": "9.5",
+          "winRatio": "4/42"
         }
       },
       "wetTrack": {
         "rate1": {
-          "winRate": "9.5",
-          "winRatio": "2/21"
+          "winRate": "11.1",
+          "winRatio": "2/18"
         },
         "rate2": {
-          "winRate": "9.5",
-          "winRatio": "2/21"
+          "winRate": "11.1",
+          "winRatio": "2/18"
         },
         "rate3": {
-          "winRate": "9.5",
-          "winRatio": "2/21"
+          "winRate": "11.1",
+          "winRatio": "2/18"
         }
       }
     },
     "attendScheduleList": [
-      {
-        "gradeCode": 0,
-        "gradeName": "普通開催",
-        "title": "令和８年度浜松市営　普通開催　１／１～",
-        "placeCode": 4,
-        "placeKey": "hamamatsu",
-        "placeName": "浜　松",
-        "periodStartDate": "2027-01-01",
-        "startDate": "01/01",
-        "endDate": "01/03",
-        "status": ""
-      },
       {
         "gradeCode": 0,
         "gradeName": "普通開催",
